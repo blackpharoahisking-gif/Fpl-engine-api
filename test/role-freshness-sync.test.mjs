@@ -7,7 +7,7 @@ const loader=fs.readFileSync(new URL('../app.js',import.meta.url),'utf8');
 const core=fs.readFileSync(new URL('../app-core.js',import.meta.url),'utf8');
 
 test('role freshness remains downstream of the proven live/core startup path',()=>{
-  const live=loader.indexOf('app-live-points.js?v=2026.09.07.1-live');
+  const live=loader.indexOf('app-live-points.js?v=2026.09.20.1-live');
   const role=loader.indexOf('role-freshness-sync.js?v=2026.09.07.1-role-freshness');
   assert.ok(live>=0);
   assert.ok(role>live);
@@ -51,7 +51,8 @@ test('existing applyScoutReport remains the single downstream invalidation path'
 
 test('transfer planner fingerprints projection inputs so role changes invalidate old routes',()=>{
   assert.match(core,/function transferPlanIsStale\(last=S\.transfer\?\.last\)/);
-  assert.match(core,/return last\.verdictFingerprint!==verdictPlannerFingerprint\(\)/);
+  assert.match(core,/transferPlannerInputsMatch\(last\.verdictInputs,transferPlannerPayload\(\)\)/);
+  assert.match(core,/return !current\|\|last\.verdictFingerprint!==current/);
   assert.match(core,/function transferPlannerPayload\(\).*project\(p,g\).*minuteDetail\(p\)/s);
 });
 

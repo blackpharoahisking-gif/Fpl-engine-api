@@ -975,7 +975,7 @@ function transferGameweeks(){const out=[],n=clamp(num(document.getElementById('t
 function syncTransferSettings(){const get=id=>document.getElementById(id);S.transfer.free=clamp(num(get('tpFree')?.value,1),1,5);S.transfer.horizon=clamp(num(get('tpHorizon')?.value,6),2,8);S.transfer.maxMoves=clamp(num(get('tpMaxMoves')?.value,2),1,2);S.transfer.maxHit=clamp(num(get('tpMaxHit')?.value,4),0,8);S.transfer.threshold=clamp(num(get('tpThreshold')?.value,.25),0,4);S.transfer.decay=clamp(num(get('tpDecay')?.value,.90),.75,1);S.transfer.ftScale=clamp(num(get('tpFtScale')?.value,1),.5,1.5);S.transfer.useFriction=clamp(num(get('tpFriction')?.value,.20),0,1);S.transfer.itbValue=clamp(num(get('tpItbValue')?.value,.08),0,.5);S.transfer.sensitivityRuns=clamp(num(get('tpStress')?.value,0),0,20);S.transfer.bank=Math.max(0,num(get('tpBank')?.value,bank()));saveUserState()}
 function initTransferControls(){const vals={tpStrategyStyle:S.transfer.style||'value',tpFree:S.transfer.free,tpHorizon:S.transfer.horizon,tpMaxMoves:S.transfer.maxMoves,tpMaxHit:S.transfer.maxHit,tpThreshold:S.transfer.threshold,tpDecay:S.transfer.decay,tpFtScale:S.transfer.ftScale,tpFriction:S.transfer.useFriction,tpItbValue:S.transfer.itbValue,tpStress:S.transfer.sensitivityRuns,tpBank:Number.isFinite(+S.transfer.bank)?(+S.transfer.bank).toFixed(1):Math.max(0,bank()).toFixed(1)};for(const [id,v] of Object.entries(vals)){const e=document.getElementById(id);if(e)e.value=String(v)}}
 function renderTransferPrices(){const host=document.getElementById('transferPrices');if(!host)return;const ps=squadPlayers();if(!ps.length){host.innerHTML='<div class="help">Build or load a squad first.</div>';return}let saleTotal=0;const rows=ps.slice().sort((a,b)=>['GK','DEF','MID','FWD'].indexOf(a.p)-['GK','DEF','MID','FWD'].indexOf(b.p)||a.c-b.c).map(p=>{const bought=transferBoughtPrice(p),sale=fplSellingPrice(p,bought);saleTotal+=sale;return`<div class="transfer-econ-row"><span class="player">${esc(p.n)} <span style="color:var(--muted)">${esc(p.t)} · ${p.p}</span></span><span class="mono">£${p.c.toFixed(1)}</span><input type="number" min="3.5" max="25" step="0.1" value="${bought.toFixed(1)}" data-buy-key="${esc(stableKey(p))}" aria-label="Price paid for ${esc(p.n)}"><span class="mono" data-sale-for="${esc(stableKey(p))}">£${sale.toFixed(1)}</span></div>`}).join('');const b=Math.max(0,num(document.getElementById('tpBank')?.value,bank()));host.innerHTML=`<div class="transfer-summary"><div class="transfer-kpi"><div class="k">Selling value</div><div class="v">£${saleTotal.toFixed(1)}</div></div><div class="transfer-kpi"><div class="k">Planner bank</div><div class="v">£${b.toFixed(1)}</div></div><div class="transfer-kpi"><div class="k">Total funds</div><div class="v">£${(saleTotal+b).toFixed(1)}</div></div></div><div class="transfer-econ"><div class="transfer-econ-head"><span>Player</span><span>Now</span><span>Bought</span><span>Sell</span></div>${rows}</div>`}
-function renderTransferPlanner(){const guard=document.getElementById('transferGuard'),btn=document.getElementById('btnPlanTransfers');if(!guard||!btn)return;const ready=productionDataReady(),full=S.squad.length===15&&legal(squadPlayers()),ok=ready&&full;guard.className='data-guard '+(ok?'ready':'');guard.innerHTML=!ready?'<b>Planner locked.</b> Refresh or import validated 2026/27 data.':!full?'<b>Complete a legal 15-player squad.</b> The planner needs 2 GK, 5 DEF, 5 MID and 3 FWD.':'<b>Transfer planning ready.</b> Purchase prices and bank can now be reviewed.';btn.disabled=!ok;renderTransferPrices()}
+function renderTransferPlanner(){const guard=document.getElementById('transferGuard'),btn=document.getElementById('btnPlanTransfers');if(!guard||!btn)return;const ready=productionDataReady(),full=S.squad.length===15&&legal(squadPlayers()),ok=ready&&full;guard.className='data-guard '+(ok?'ready':'');guard.innerHTML=!ready?'<b>Planner locked.</b> Refresh or import validated 2026/27 data.':!full?'<b>Complete a legal 15-player squad.</b> The planner needs 2 GK, 5 DEF, 5 MID and 3 FWD.':'<b>Transfer planning ready.</b> Purchase prices and bank can now be reviewed.';btn.disabled=!ok||!!ACTIVE_TRANSFER_WORKER||TRANSFER_RETRY_TIMER!==null;renderTransferPrices()}
 function transferCandidatePool(gws){const current=squadPlayers(),out=[];for(const pos of ['GK','DEF','MID','FWD']){const all=POOL.filter(p=>p.p===pos&&TEAMS[p.t]&&availability(p)>.02).map(p=>({p,total:gws.reduce((a,g)=>a+project(p,g).x,0)})),byPts=[...all].sort((a,b)=>b.total-a.total).slice(0,38),byVal=[...all].sort((a,b)=>b.total/b.p.c-a.total/a.p.c).slice(0,26),byCheap=[...all].sort((a,b)=>a.p.c-b.p.c).slice(0,10),m=new Map;[...byPts,...byVal,...byCheap,...current.filter(p=>p.p===pos).map(p=>({p,total:0}))].forEach(o=>m.set(o.p.id,o.p));out.push(...m.values())}return[...new Map(out.map(p=>[p.id,p])).values()]}
 function verdictPlannerFingerprint(payload=null){
   /* Hash the exact semantic payload sent to the transfer worker. Retrieval times
@@ -984,10 +984,39 @@ function verdictPlannerFingerprint(payload=null){
      Any change that can alter the route changes the payload and therefore the hash. */
   try{return 'tp2:'+accuracyHashValue(['transfer-planner-v2',payload||transferPlannerPayload()])}catch(e){return ''}
 }
+function transferPlannerInputsMatch(before,after){
+  /* Keep the exact payload hash for provenance, but do not use byte equality
+     as a freshness test. Role evidence decays with Date.now(): rebuilding the
+     same inputs seconds later changes pAppear (and uncached projections).
+     Compare forecasts to the ORIGINAL sent snapshot with small absolute
+     tolerances, not rounded hashes or a moving baseline. Economics, controls,
+     candidate membership and discrete confidence changes remain exact. */
+  if(!before||!after)return false;
+  const tolerances={mean:.001,baseUtility:.001,utility:.001,sd:.001,pAppear:.0001};
+  const ordered=p=>({...p,players:p.players.slice().sort((a,b)=>a.id-b.id),
+    squadIds:p.squadIds.slice().sort((a,b)=>a-b),lockedIds:p.lockedIds.slice().sort((a,b)=>a-b)});
+  const same=(a,b,path=[])=>{
+    if(typeof a==='number'||typeof b==='number'){
+      if(!Number.isFinite(a)||!Number.isFinite(b))return false;
+      const forecast=path.length===5&&path[0]==='players'&&path[2]==='gw',
+        tolerance=forecast?(tolerances[path[4]]||0):0;
+      return Math.abs(a-b)<=tolerance;
+    }
+    if(a===b)return true;
+    if(!a||!b||typeof a!=='object'||typeof b!=='object'||Array.isArray(a)!==Array.isArray(b))return false;
+    const ka=Object.keys(a).sort(),kb=Object.keys(b).sort();
+    return ka.length===kb.length&&ka.every((k,i)=>k===kb[i]&&same(a[k],b[k],path.concat(k)));
+  };
+  try{return same(ordered(before),ordered(after))}catch(e){return false}
+}
 function transferPlanIsStale(last=S.transfer?.last){
   if(!last?.plan?.length)return false;
+  if(last.verdictInputs){
+    try{return !productionDataReady()||!transferPlannerInputsMatch(last.verdictInputs,transferPlannerPayload())}catch(e){return true}
+  }
   if(!last.verdictFingerprint)return true;
-  return last.verdictFingerprint!==verdictPlannerFingerprint();
+  const current=verdictPlannerFingerprint();
+  return !current||last.verdictFingerprint!==current;
 }
 function transferPlannerPayload(){
   syncTransferSettings();
@@ -1009,15 +1038,22 @@ function transferPlannerPayload(){
 }
 function combinedWorkerSource(id){const common=document.getElementById('workerCommonSource')?.textContent||'',specific=document.getElementById(id)?.textContent||'';return common&&specific?common+'\n'+specific:''}
 function createTransferWorker(){const source=combinedWorkerSource('transferWorkerSource');if(!source||typeof Worker!=='function')return null;const url=URL.createObjectURL(new Blob([source],{type:'text/javascript'})),w=new Worker(url);w.__url=url;return w}
-let ACTIVE_TRANSFER_WORKER=null,TRANSFER_RUN=0;
-function stopTransferPlanner(message=''){if(ACTIVE_TRANSFER_WORKER){try{ACTIVE_TRANSFER_WORKER.terminate();if(ACTIVE_TRANSFER_WORKER.__url)URL.revokeObjectURL(ACTIVE_TRANSFER_WORKER.__url)}catch(e){}ACTIVE_TRANSFER_WORKER=null}document.getElementById('btnCancelTransferPlan')?.classList.add('hide-control');const btn=document.getElementById('btnPlanTransfers');if(btn)btn.disabled=!(productionDataReady()&&S.squad.length===15&&legal(squadPlayers()));if(message)document.getElementById('transferPlanOut').innerHTML=`<div class="verdict warn">${esc(message)}</div>`}
+let ACTIVE_TRANSFER_WORKER=null,TRANSFER_RUN=0,TRANSFER_TIMER=null,TRANSFER_RETRY_TIMER=null;
+function stopTransferPlanner(message=''){
+  TRANSFER_RUN++;
+  clearTimeout(TRANSFER_TIMER);clearTimeout(TRANSFER_RETRY_TIMER);TRANSFER_TIMER=TRANSFER_RETRY_TIMER=null;
+  if(ACTIVE_TRANSFER_WORKER){try{ACTIVE_TRANSFER_WORKER.terminate();if(ACTIVE_TRANSFER_WORKER.__url)URL.revokeObjectURL(ACTIVE_TRANSFER_WORKER.__url)}catch(e){}ACTIVE_TRANSFER_WORKER=null}
+  document.getElementById('btnCancelTransferPlan')?.classList.add('hide-control');
+  const btn=document.getElementById('btnPlanTransfers');if(btn)btn.disabled=!(productionDataReady()&&S.squad.length===15&&legal(squadPlayers()));
+  if(message)document.getElementById('transferPlanOut').innerHTML=`<div class="verdict warn">${esc(message)}</div>`;
+}
 function transferPlanText(result){return[`OTB ${APP_RELEASE} Hybrid Transfer Route`,...result.plan.map(w=>{const move=w.moves.length?w.moves.map(m=>`${m.outName} → ${m.inName}`).join('; '):(w.chip==='FH'?'Free Hit — permanent squad held':'Roll transfer');return`GW${w.gw}${w.chip?' '+w.chip:''}: ${move} | hit ${w.hit?'-'+w.hit:'0'} | FT ${w.ftBefore}→${w.ftAfter} | bank £${w.bankAfter.toFixed(1)}m`})].join('\n')}
 function transferFirstActionText(plan){const w=plan?.[0];if(!w)return'No route';if(w.chip)return`${w.chip} in GW${w.gw}`;if(!w.moves?.length)return`Roll in GW${w.gw}`;return w.moves.map(m=>`${m.outName} → ${m.inName}`).join('; ')}
 function transferRouteText(plan){if(!Array.isArray(plan)||!plan.length)return'No route';const parts=[];for(const w of plan){if(w.chip){parts.push(`GW${w.gw} ${w.chip}`);continue}if(!w.moves?.length)continue;parts.push(`GW${w.gw} ${w.moves.map(m=>`${m.outName} → ${m.inName}`).join('; ')}`)}return parts.length?parts.join(' · '):`Roll through GW${plan[plan.length-1]?.gw??'—'}`}
 function projectionStressHTML(stress){if(!stress||!stress.table?.length)return'';const survived=Math.round(num(stress.consensus)*num(stress.runs)),pct=Math.round(100*num(stress.consensus)),tone=pct>=70?'': 'warn',rows=stress.table.slice(0,4).map(x=>`<div class="lrow"><span>${esc(x.label)}</span><span class="mono">${num(x.count)}/${num(stress.runs)} · ${Math.round(100*num(x.share))}%</span></div>`).join('');return`<div class="verdict ${tone}"><b>Input stress ${survived}/${num(stress.runs)}:</b> the selected first action retained the highest score in ${pct}% of reproducible uncertainty draws across ${num(stress.candidateCount)} fixed primary-search route candidates. This isolates projection movement; it is not the probability that the transfer will succeed.</div><div class="stress-table"><div class="test-cat-lab">FIRST ACTIONS ACROSS FIXED-CANDIDATE INPUT RE-SCORES</div>${rows}</div>`}
 function transferStressSummary(result){if(result.stress)return` · <b>input stress ${Math.round(num(result.stress.consensus)*num(result.stress.runs))}/${num(result.stress.runs)}</b>`;if(result.stressSkipped)return` · <b>input stress skipped:</b> ${esc(result.stressSkipped)}`;return num(S.transfer.sensitivityRuns)>1?' · <b>input stress unavailable</b>':' · input stress off'}
-function renderTransferResult(result,t0,plannerFingerprint=''){
-  result.verdictFingerprint=plannerFingerprint||verdictPlannerFingerprint();result.verdictGeneratedAt=Date.now();S.transfer.last=result;
+function renderTransferResult(result,t0,plannerFingerprint='',plannerInputs=null){
+  result.verdictFingerprint=plannerFingerprint||verdictPlannerFingerprint();result.verdictInputs=plannerInputs;result.verdictGeneratedAt=Date.now();S.transfer.last=result;
   const by=new Map(POOL.map(p=>[p.id,p])),rob=result.robustness||{},objectiveShare=num(rob.agreement)/Math.max(1,num(rob.total,1)),inputShare=result.stress?num(result.stress.consensus):null,weakest=inputShare==null?objectiveShare:Math.min(objectiveShare,inputShare),combinedLabel=inputShare==null?`${String(rob.label||'UNRATED')} OBJECTIVE STABILITY`:weakest>=.70?'STRONG ROBUSTNESS':weakest>=.50?'MIXED ROBUSTNESS':'FRAGILE ROBUSTNESS',stability=inputShare==null?String(rob.label||'—').toLowerCase():weakest>=.70?'high':weakest>=.50?'medium':'low';
   const opp=result.opportunity,oppMarkup=opp&&result.plan?.[0]&&!result.plan[0].moves?.length?`<div class="hybrid-opportunity"><b>Best transfer opportunity considered:</b> ${esc(opp.moves.map(m=>`${m.outName} → ${m.inName}`).join('; '))}. OTB searched ${num(opp.candidateCount)} legal candidate route${num(opp.candidateCount)===1?'':'s'}; this move changed the raw route score by ${signed(opp.gross,2)} but finished ${signed(opp.net,2)} versus rolling after FT value, hits, friction and bank flexibility. Required threshold: ${signed(opp.threshold,2)}.<div class="op-meta"><span>Raw ${signed(opp.gross,2)}</span><span>Adjusted ${signed(opp.net,2)}</span><span>Hit ${opp.hit?'-'+opp.hit:'0'}</span><span>FT after ${num(opp.ftAfter)}</span></div></div>`:'';
   const altMarkup=(result.alternatives||[]).map((a,i)=>`<div class="hybrid-alt"><b>Alternative route ${i+1}:</b> ${esc(transferRouteText(a.plan))} · ${num(a.gap).toFixed(2)} hybrid points behind.</div>`).join('');
@@ -1034,18 +1070,21 @@ function runTransferPlanner(retryCount=0){
   stopTransferPlanner('');
   /* Build once, after controls are normalised, then fingerprint and send that
      same immutable snapshot. This removes the pre-normalisation race. */
-  const payload=transferPlannerPayload(),plannerFingerprint=verdictPlannerFingerprint(payload),
-    out=document.getElementById('transferPlanOut'),cancel=document.getElementById('btnCancelTransferPlan'),
+  let payload;
+  try{payload=transferPlannerPayload()}catch(e){stopTransferPlanner('Could not prepare transfer inputs. Refresh the data and try again.');return}
+  const plannerFingerprint=verdictPlannerFingerprint(payload),
+    out=document.getElementById('transferPlanOut'),cancel=document.getElementById('btnCancelTransferPlan'),btn=document.getElementById('btnPlanTransfers'),
     run=++TRANSFER_RUN,t0=performance.now();
   out.innerHTML='<div class="optimiser-progress"><b>Planning transfers…</b><div class="progress-track"><div class="progress-fill" id="tpProgress"></div></div><div class="progress-meta"><span id="tpDetail">Preparing candidate routes</span><span id="tpPct">0%</span></div></div>';
   cancel.classList.remove('hide-control');
-  cancel.onclick=()=>{TRANSFER_RUN++;stopTransferPlanner('Transfer planning cancelled.')};
+  btn.disabled=true;
+  cancel.onclick=()=>stopTransferPlanner('Transfer planning cancelled.');
   let w;try{w=createTransferWorker()}catch(e){w=null}
   if(!w){stopTransferPlanner('This browser does not support the background transfer planner.');return}
   ACTIVE_TRANSFER_WORKER=w;
   /* RC5.0.10: the worker now enforces its own secondary-analysis budget and always returns the primary route, so this timeout is a true failsafe for a genuinely wedged worker rather than the normal completion path. Target ~10-20s, 30s as the degradation threshold. */
-  const secondaryBudgetMs=S.transfer.sensitivityRuns>1?14000:9000,timeoutMs=30000,
-    timer=setTimeout(()=>{if(run===TRANSFER_RUN){TRANSFER_RUN++;stopTransferPlanner(`Transfer planning exceeded ${Math.round(timeoutMs/1000)} seconds and was stopped.`)}},timeoutMs);
+  const secondaryBudgetMs=S.transfer.sensitivityRuns>1?14000:9000,timeoutMs=30000;
+  TRANSFER_TIMER=setTimeout(()=>{if(run===TRANSFER_RUN)stopTransferPlanner(`Transfer planning exceeded ${Math.round(timeoutMs/1000)} seconds and was stopped.`)},timeoutMs);
   w.onmessage=e=>{
     if(run!==TRANSFER_RUN)return;
     const d=e.data||{};
@@ -1054,22 +1093,28 @@ function runTransferPlanner(retryCount=0){
         lab=document.getElementById('tpPct'),det=document.getElementById('tpDetail');
       if(bar)bar.style.width=pct+'%';if(lab)lab.textContent=pct+'%';if(det)det.textContent=d.detail||'Planning'
     }else if(d.type==='result'){
-      clearTimeout(timer);stopTransferPlanner('');
-      const currentFingerprint=verdictPlannerFingerprint();
-      if(currentFingerprint!==plannerFingerprint){
+      let currentInputs;
+      try{
+        if(!productionDataReady()||S.squad.length!==15||!legal(squadPlayers()))throw new Error('invalid inputs');
+        currentInputs=transferPlannerPayload();
+      }catch(e){stopTransferPlanner('A complete legal squad and validated data are required. Refresh the data and re-run the planner.');return}
+      stopTransferPlanner('');
+      if(!transferPlannerInputsMatch(payload,currentInputs)){
         if(retryCount<1){
           out.innerHTML='<div class="optimiser-progress"><b>Inputs refreshed during planning — recalculating once…</b></div>';
-          setTimeout(()=>runTransferPlanner(retryCount+1),0)
+          btn.disabled=true;cancel.classList.remove('hide-control');
+          const retryRun=TRANSFER_RUN;
+          TRANSFER_RETRY_TIMER=setTimeout(()=>{if(retryRun===TRANSFER_RUN)runTransferPlanner(retryCount+1)},0)
         }else stopTransferPlanner('Planner inputs changed again while the route was running. Wait for live refreshes to finish, then re-run once.');
         return
       }
-      renderTransferResult(d.result,t0,plannerFingerprint)
+      renderTransferResult(d.result,t0,plannerFingerprint,payload)
     }else if(d.type==='error'){
-      clearTimeout(timer);stopTransferPlanner(d.error||'Transfer planner failed.')
+      stopTransferPlanner(d.error||'Transfer planner failed.')
     }
   };
-  w.onerror=e=>{clearTimeout(timer);stopTransferPlanner('Background transfer planner failed.')};
-  w.postMessage({type:'run',payload:{...payload,secondaryBudgetMs}})
+  w.onerror=e=>{if(run===TRANSFER_RUN)stopTransferPlanner('Background transfer planner failed.')};
+  try{w.postMessage({type:'run',payload:{...payload,secondaryBudgetMs}})}catch(e){stopTransferPlanner('Could not start the background transfer planner. Please try again.')}
 }
 
 const STRATEGY_PROFILES={
@@ -1163,7 +1208,7 @@ function plannerExperimentVerdict(rows){if(!rows?.length)return'No comparable ro
 function plannerExperimentDependencyCheck(){const missing=[];if(typeof window.__otbRunTransferPayloadOnce!=='function')missing.push('transfer runner');if(typeof plannerExperimentSummary!=='function')missing.push('summary');if(typeof plannerExperimentVerdict!=='function')missing.push('verdict');return missing}
 async function runPlannerStyleExperiment(){const deps=plannerExperimentDependencyCheck();if(deps.length){const h=document.getElementById('plannerExperimentOut');if(h)h.innerHTML=`<div class="verdict warn"><b>Experiment unavailable.</b> Missing ${esc(deps.join(', '))}. Reload the latest RC4.4.3 file.</div>`;return}const host=document.getElementById('plannerExperimentOut');if(!host)return;if(!productionDataReady()||S.squad.length!==15||!legal(squadPlayers())){flash('A complete legal squad and validated live data are required.');host.innerHTML='<div class="verdict warn">Complete a legal 15-player squad before running the planner-style experiment.</div>';return}syncTransferSettings();const base=transferPlannerPayload(),profiles=Object.entries(PLANNER_STYLE_PROFILES).map(([key,v])=>({key,...v})),rows=[];document.getElementById('btnPlannerExperiment').disabled=true;host.innerHTML='<div class="planner-experiment"><div class="planner-experiment-head"><b>Planner Style Experiment</b><span>0 / 6</span></div><div class="experiment-progress">Preparing identical comparison payloads…</div></div>';try{for(let i=0;i<profiles.length;i++){const profile=profiles[i],payload=JSON.parse(JSON.stringify(base));payload.threshold=profile.threshold;payload.hybrid={...payload.hybrid,...profile.hybrid};const meta=host.querySelector('.planner-experiment-head span'),progress=host.querySelector('.experiment-progress');if(meta)meta.textContent=`${i+1} / 6`;if(progress)progress.textContent=`Running ${profile.label}…`;const result=await window.__otbRunTransferPayloadOnce(payload,profile.label,(detail,p)=>{if(progress)progress.textContent=`${profile.label}: ${detail} · ${Math.round(100*num(p))}%`});rows.push(plannerExperimentSummary(result,payload,profile))}const bestObjective=Math.max(...rows.map(r=>r.objective)),cards=rows.map(r=>`<div class="style-result ${Math.abs(r.objective-bestObjective)<1e-6?'best':''}"><div class="sr-name">${esc(r.label)}</div><div class="sr-action">${esc(r.firstAction)}</div><div class="sr-meta">Moves ${r.totalMoves} · Rolls ${r.rolls} · Hits ${r.totalHits?'-'+r.totalHits:'0'}<br>Final FT ${r.finalFt} · Bank £${r.finalBank.toFixed(1)}<br>Objective ${r.objective.toFixed(2)}</div><div class="sr-new"><b>Newcastle ${r.initialNew} → ${r.finalNew}</b><br>${r.newIns.length?`In: ${esc(r.newIns.map(m=>m.inName).join(', '))}`:'No Newcastle purchase'}${r.newOuts.length?`<br>Out: ${esc(r.newOuts.map(m=>m.outName).join(', '))}`:''}</div></div>`).join('');host.innerHTML=`<div class="planner-experiment"><div class="planner-experiment-head"><b>Planner Style Experiment</b><span>COMPLETE</span></div><div class="style-experiment-grid">${cards}</div><div class="experiment-verdict"><b>Experiment verdict:</b> ${esc(plannerExperimentVerdict(rows))}</div><div class="help" style="margin:8px 0 0">All six routes used the same squad, prices, player forecasts, planning window and legal constraints. Only transfer-conservation coefficients changed. Highest objective is highlighted, but objectives are profile-specific and should not be compared as universal truth.</div></div>`}catch(e){host.innerHTML=`<div class="verdict warn"><b>Experiment failed.</b> ${esc(e.message)}</div>`}finally{document.getElementById('btnPlannerExperiment').disabled=false}}
 
-function applyFirstTransferStep(){const result=S.transfer.last,row=result?.plan?.[0];if(!row?.moves?.length||row.chip==='FH')return;if(!confirm(`Apply ${row.moves.length} permanent transfer${row.moves.length===1?'':'s'} for GW${row.gw}?`))return;for(const m of row.moves){S.squad=S.squad.map(id=>id===m.outId?m.inId:id);const op=byId(m.outId),ip=byId(m.inId);if(op)delete S.transfer.purchase[stableKey(op)];if(ip)S.transfer.purchase[stableKey(ip)]=ip.c}S.transfer.bank=num(row.bankAfter,0);S.transfer.free=num(row.ftAfter,S.transfer.free);const ps=squadPlayers();S.budget=Math.round((moneyTenths(moneyTotal(ps))+moneyTenths(S.transfer.bank)))/10;S.start.clear();S.cap=S.vice=null;autoXI();bumpCache();initControls();initTransferControls();render();saveUserState();flash(`Applied GW${row.gw} transfer step.`)}
+function applyFirstTransferStep(){const result=S.transfer.last,row=result?.plan?.[0];if(!row?.moves?.length||row.chip==='FH')return;if(transferPlanIsStale(result)){flash('Planner inputs have changed. Find a fresh transfer route before applying it.');return}if(!confirm(`Apply ${row.moves.length} permanent transfer${row.moves.length===1?'':'s'} for GW${row.gw}?`))return;for(const m of row.moves){S.squad=S.squad.map(id=>id===m.outId?m.inId:id);const op=byId(m.outId),ip=byId(m.inId);if(op)delete S.transfer.purchase[stableKey(op)];if(ip)S.transfer.purchase[stableKey(ip)]=ip.c}S.transfer.bank=num(row.bankAfter,0);S.transfer.free=num(row.ftAfter,S.transfer.free);const ps=squadPlayers();S.budget=Math.round((moneyTenths(moneyTotal(ps))+moneyTenths(S.transfer.bank)))/10;S.start.clear();S.cap=S.vice=null;autoXI();bumpCache();initControls();initTransferControls();render();saveUserState();flash(`Applied GW${row.gw} transfer step.`)}
 function validationFatalIssues(v=DATA.validation){return [...(v?.structural||[]),...(v?.season||[]),...(v?.topology||[])]}
 function validationLoadBlockingIssues(v=DATA.validation){return [...(v?.structural||[]),...(v?.season||[])]}
 function historyCodeSet(meta,names){const out=new Set;for(const name of names){const rows=meta?.[name];if(!Array.isArray(rows))continue;for(const value of rows){const code=typeof value==='object'?value?.code??value?.player_code??value?.id:value;if(code!==null&&code!==undefined&&String(code).trim())out.add(String(code))}}return out}
@@ -3276,7 +3321,7 @@ try{const old={...S.chips};S.chips.BB1=String(S.gw);const chip=chipStateForGw(S.
 catch(e){add('One saved per-GW chip state drives Bench Boost scoring',false,e.message,'engineering')}
 
 try{const payload={players:[{id:1,gw:{1:{mean:5,utility:5,pAppear:.9,sd:1,confidence:80}}}],gws:[1],squadIds:[1],purchase:{1:5},bank:0,free:1,maxMoves:1,maxHit:4,threshold:.25,lockedIds:[],chips:{},hybrid:{},sensitivity:null},same=JSON.parse(JSON.stringify(payload)),changed=JSON.parse(JSON.stringify(payload));changed.players[0].gw[1].mean=5.1;const a=verdictPlannerFingerprint(payload),b=verdictPlannerFingerprint(same),c=verdictPlannerFingerprint(changed);add('Transfer staleness hashes semantic worker inputs',a===b&&a!==c&&a.startsWith('tp2:'),'stable refreshes preserve route · projection changes invalidate it','engineering')}catch(e){add('Transfer staleness hashes semantic worker inputs',false,e.message,'engineering')}
-try{const src=String(runTransferPlanner);add('Transfer planner fingerprints the exact sent snapshot and guards in-flight changes',src.includes('payload=transferPlannerPayload()')&&src.includes('verdictPlannerFingerprint(payload)')&&src.includes('currentFingerprint!==plannerFingerprint'),'one snapshot · one guarded retry','engineering')}catch(e){add('Transfer planner fingerprints the exact sent snapshot and guards in-flight changes',false,e.message,'engineering')}
+try{const src=String(runTransferPlanner);add('Transfer planner fingerprints the exact sent snapshot and guards in-flight changes',src.includes('payload=transferPlannerPayload()')&&src.includes('verdictPlannerFingerprint(payload)')&&src.includes('transferPlannerInputsMatch(payload,currentInputs)'),'one snapshot · bounded forecast drift · one guarded retry','engineering')}catch(e){add('Transfer planner fingerprints the exact sent snapshot and guards in-flight changes',false,e.message,'engineering')}
 
 /* ═══ RC5.0.0 — Verdict Brain acceptance tests ═══════════════════════════════
    These exist because the Verdict page now issues decisions rather than

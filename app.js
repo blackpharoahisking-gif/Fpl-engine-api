@@ -1,4 +1,4 @@
-/* OTB 2026.09.07.1 — Responsive role updates and player ranking setup.
+/* OTB 2026.09.20.1 — Stable transfer planning during live role refreshes.
    Preserves the proven live/core-first startup contract and every existing
    decision/model layer. The repair is a bounded post-core layer: it fixes
    predictive-mixture variance propagation, shared horizon uncertainty,
@@ -6,10 +6,10 @@
    while recording the 2026.08.28.1 legacy-vs-repaired probe on identical
    frozen inputs before the XI fallback changes can affect the comparison. */
 (function loadOtbProductionLayers(){
-  const BUILD='2026.09.07.1';
+  const BUILD='2026.09.20.1';
   document.documentElement.dataset.build=BUILD;
   const meta=document.querySelector('meta[name="otb-build"]');if(meta)meta.content=BUILD;
-  const badge=document.getElementById('buildBadge');if(badge)badge.textContent='BUILD 09.07.1';
+  const badge=document.getElementById('buildBadge');if(badge)badge.textContent='BUILD 09.20.1';
 
   const append=(src,label)=>{
     const script=document.createElement('script');
@@ -24,7 +24,7 @@
 
   /* Last-known-good startup contract: live/core first. */
   const live=document.createElement('script');
-  live.src='app-live-points.js?v=2026.09.07.1-live';
+  live.src='app-live-points.js?v=2026.09.20.1-live';
   live.async=false;
   live.onload=()=>{
     /* Every layer below waits for core globals and therefore cannot block or
@@ -39,7 +39,7 @@
     append('decision-interface-integrity.js?v=2026.08.27.1-decision-integrity','decision-interface integrity');
 
     /* Identity correction remains deliberately late and non-critical. */
-    append('release-identity.js?v=2026.09.07.1-release','release-identity helper');
+    append('release-identity.js?v=2026.09.20.1-release','release-identity helper');
 
     /* Bounded live-season variance repair. It retains direct references to the
        loaded 08.28.1 core functions, so its frozen probe executes the actual
