@@ -11,6 +11,7 @@ on:
       - 'nba_trial/tests/**'
       - 'nba_trial/dashboard/build.py'
       - 'nba_trial/dashboard/index.html'
+      - 'nba_trial/dashboard/odds_feed.py'
 permissions:
   contents: write
 concurrency:
@@ -35,6 +36,11 @@ jobs:
         run: python -m nba_trial.pipeline
       - name: Build public dashboard JSON
         run: python -m nba_trial.dashboard.build
+      - name: Update optional bookmaker quotes from The Odds API
+        env:
+          THE_ODDS_API_KEY: ${{ secrets.THE_ODDS_API_KEY }}
+          ODDS_REGION: us
+        run: python -m nba_trial.dashboard.odds_feed
       - name: Reject forecasts too close to tipoff
         run: python -m nba_trial.validate_before_commit
       - name: Commit immutable records and dashboard
@@ -42,7 +48,7 @@ jobs:
           set -euo pipefail
           git config user.name 'nba-300-trial[bot]'
           git config user.email 'nba-300-trial[bot]@users.noreply.github.com'
-          git add nba_trial/data nba_trial/dashboard/data.json
+          git add nba_trial/data nba_trial/dashboard/data.json nba_trial/dashboard/odds.json
           if git diff --cached --quiet; then
             echo "No new public evidence"
             exit 0
