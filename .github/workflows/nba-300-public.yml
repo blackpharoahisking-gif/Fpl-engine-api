@@ -32,6 +32,10 @@ jobs:
           python-version: '3.12'
       - name: Verify fixed model code and archive safety
         run: python -m unittest discover -s nba_trial/tests -v
+      - name: Validate public dashboard JavaScript syntax
+        run: |
+          python -c "from pathlib import Path; p=Path('nba_trial/dashboard/index.html').read_text(); assert p.count('<script>')==1; Path('/tmp/nba_dashboard_check.js').write_text(p.split('<script>',1)[1].split('</script>',1)[0])"
+          node --check /tmp/nba_dashboard_check.js
       - name: Fetch NBA box scores; predict only before tipoff; score archived matches
         run: python -m nba_trial.pipeline
       - name: Build public dashboard JSON
