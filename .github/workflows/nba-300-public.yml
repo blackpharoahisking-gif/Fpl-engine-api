@@ -59,34 +59,3 @@ jobs:
           done
           echo "Unable to publish verified NBA evidence after retries"
           exit 1
-  pages:
-    needs: forecast
-    if: needs.forecast.result == 'success'
-    runs-on: ubuntu-latest
-    timeout-minutes: 10
-    permissions:
-      contents: read
-      pages: write
-      id-token: write
-    environment:
-      name: github-pages
-    steps:
-      - uses: actions/checkout@v4
-        with:
-          ref: main
-      - name: Create dedicated NBA site path
-        run: |
-          mkdir -p _site/nba-trial
-          cp nba_trial/dashboard/index.html _site/nba-trial/index.html
-          cp nba_trial/dashboard/data.json _site/nba-trial/data.json
-          touch _site/.nojekyll
-      - name: Configure Pages
-        uses: actions/configure-pages@v5
-        with:
-          enablement: true
-      - name: Upload static website
-        uses: actions/upload-pages-artifact@v3
-        with:
-          path: _site
-      - name: Deploy GitHub Pages
-        uses: actions/deploy-pages@v4
