@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="theme-color" content="#0b1424">
+<title>NBA 300 | Prospective Model Trial</title>
+<style>
+:root{color-scheme:dark;--bg:#091120;--panel:#101e31;--panel2:#14253c;--border:#2b4057;--txt:#eaf2fa;--muted:#a0b4c8;--cyan:#70d8e8;--green:#65dab4;--amber:#ffc786;--purple:#baa0fe}
+*{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 75% 0%,#183e53 0%,transparent 36%),var(--bg);color:var(--txt);font:15px/1.48 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
+.wrap{max-width:1120px;margin:auto;padding:26px 20px 66px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--green);font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800}.pulse{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 14px #65dab477}h1{font-size:clamp(2.1rem,5.5vw,4.3rem);line-height:1.06;margin:16px 0 10px;letter-spacing:-.045em;font-weight:790}.lede{color:var(--muted);max-width:690px;font-size:1.05rem;margin:0 0 12px}.status{display:flex;flex-wrap:wrap;gap:14px;align-items:center;color:var(--muted);font-size:.86rem}.status strong{color:var(--txt)}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:30px 0 24px}.stat{background:linear-gradient(150deg,#132840,#0f1c2e);border:1px solid var(--border);border-radius:18px;padding:20px}.stat .label{color:var(--muted);font-size:.83rem}.stat .num{font-weight:780;line-height:1.3;font-size:clamp(1.6rem,3.5vw,2.5rem);letter-spacing:-.04em;margin:5px 0}.stat .sub{font-size:.76rem;color:var(--muted)}.stat.accent .num{color:var(--green)}.progress{height:7px;background:#2a3d52;border-radius:30px;overflow:hidden;margin-top:12px}.progress>div{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--green));transition:width .5s}
+.panel{background:linear-gradient(145deg,#0f1e31,#0d192a);border:1px solid var(--border);border-radius:18px;padding:22px;margin-top:18px}.panel h2{margin:0 0 6px;font-size:1.15rem;letter-spacing:-.02em}.hint{margin:0 0 16px;color:var(--muted);font-size:.86rem}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:700px}th{text-align:right;font-size:.73rem;text-transform:uppercase;letter-spacing:.09em;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border);padding:12px 11px}th:first-child,td:first-child{text-align:left}td{padding:15px 11px;text-align:right;border-bottom:1px solid #21334a}tr:last-child td{border-bottom:0}td strong{display:block;font-weight:680}td small{display:block;color:var(--muted);font-size:.78rem}.pct{font-variant-numeric:tabular-nums;font-weight:700}.pct.focus{color:var(--green)}.pill{background:#203348;border:1px solid #39536d;color:var(--txt);display:inline-flex;align-items:center;border-radius:30px;padding:3px 10px;font-size:.72rem;white-space:nowrap}.pill.future{color:var(--cyan);border-color:#285d73}.pill.done{color:var(--green);border-color:#295e54}.pill.alert{color:var(--amber);border-color:#795232}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.model{display:grid;grid-template-columns:1fr auto auto;gap:12px;border-bottom:1px solid #29405a;padding:12px 0;align-items:center}.model:last-child{border:0}.model span:first-child{color:var(--txt)}.model span:nth-child(2){font-variant-numeric:tabular-nums;color:var(--muted);font-size:.85rem}.small{font-size:.85rem;color:var(--muted)}footer{margin-top:26px;font-size:.83rem;color:var(--muted)}.err{color:var(--amber)}button{border:1px solid #4c7690;border-radius:10px;background:#1b384e;color:var(--txt);cursor:pointer;padding:8px 12px;font:inherit;font-weight:600}button:hover{background:#26506b}@media(max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}@media(max-width:500px){.wrap{padding:20px 13px 45px}.stat{padding:15px}.grid{gap:9px}.panel{padding:15px}.status{font-size:.78rem}}
+</style>
+</head>
+<body><main class="wrap">
+<div class="eyebrow"><span class="pulse"></span> NBA research laboratory · Public live viewer</div>
+<h1>300 games.<br>Three frozen models.</h1>
+<p class="lede">A prospective, timestamped NBA experiment. The models are evaluated against outcomes <em>only</em> when forecasts were archived before tipoff. No retroactive predictions.</p>
+<div class="status"><span id="health"><strong>Loading verified archive...</strong></span><span id="last">Checking latest snapshot</span><button onclick="load()">Refresh</button></div>
+<div class="grid">
+<div class="stat accent"><div class="label">Verified scored games</div><div class="num" id="scored">—</div><div class="sub">Target: 300 completed games<div class="progress"><div id="bar"></div></div></div></div>
+<div class="stat"><div class="label">Pretip forecasts archived</div><div class="num" id="forecasts">—</div><div class="sub">Immutable per-game predictions</div></div>
+<div class="stat"><div class="label">Historical box scores</div><div class="num" id="boxes">—</div><div class="sub">Prior-game dataset</div></div>
+<div class="stat"><div class="label">Data integrity</div><div class="num" id="integrity">—</div><div class="sub" id="integrity-sub">Reading published run status</div></div>
+</div>
+<section class="panel"><h2>Game-by-game model probabilities</h2><p class="hint">Percentages are the probability of a <strong>home win</strong>. Times are Saint Lucia local time (AST, UTC−4). Hover over a probability to see the corresponding away probability.</p>
+<div class="scroll"><table><thead><tr><th>Fixture</th><th>Tipoff</th><th>V2 Eight Factors</th><th>V3 Recency</th><th>V3 Shot Profile</th><th>State</th></tr></thead><tbody id="games"><tr><td colspan="6">Loading archived forecasts...</td></tr></tbody></table></div>
+</section>
+<div class="two">
+<section class="panel"><h2>Verified model performance</h2><p class="hint">Actual results only; smaller Brier and log loss values are better.</p><div id="performance"><p class="small">Awaiting first scored game.</p></div></section>
+<section class="panel"><h2>Trial safeguards</h2><p class="hint">Frozen coefficients and a single consistent sampling rule.</p><div class="model"><span>V2 Eight Factors</span><span>Frozen</span><span class="pill done">Locked</span></div><div class="model"><span>V3 Recency</span><span>Frozen</span><span class="pill done">Locked</span></div><div class="model"><span>V3 Shot Profile</span><span>Frozen</span><span class="pill done">Locked</span></div><div class="model"><span>Numerical injury penalty</span><span>OFF</span><span class="pill done">Locked</span></div><p class="small">Milestones: 50, 100, 200 and 300 distinct completed eligible games. Unarchived or late forecasts do not count.</p></section>
+</div>
+<footer>Data: public archived NBA trial records. <a href="https://github.com/blackpharoahisking-gif/Fpl-engine-api/tree/main/nba_trial" target="_blank" rel="noopener">Source and evidence</a>. This is a scientific probability comparison, not betting advice.</footer>
+</main>
+<script>
+const RAW='https://raw.githubusercontent.com/blackpharoahisking-gif/Fpl-engine-api/main/nba_trial/dashboard/data.json';
+const el=id=>document.getElementById(id);
+function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function pct(p){return (Number(p)*100).toFixed(1)+'%';}
+function num(v){return Number(v||0).toLocaleString('en-US');}
+const local=t=>new Date(t).toLocaleString('en-US',{timeZone:'America/St_Lucia',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+async function load(){
+el('health').textContent='Checking published evidence…';
+try{
+const response=await fetch(RAW+'?v='+Date.now(),{cache:'no-store'});
+if(!response.ok)throw Error('HTTP '+response.status);
+const d=await response.json();
+const m=d.metrics||{};const scored=Number(m.eligible_completed_games||0);const games=d.games||[];
+el('scored').textContent=num(scored)+' / 300';el('bar').style.width=Math.min(100,scored/3)+'%';
+el('forecasts').textContent=num(d.count_forecasts||games.length);
+el('boxes').textContent=num(d.count_boxes);
+const bad=(d.warnings||[]).length+(d.missing_boxes||[]).length;
+el('integrity').textContent=d.status==='ok'&&bad===0?'PASS':'CHECK';
+el('integrity-sub').textContent=bad?bad+' warning(s) in last run':'Last run reported no warnings';
+el('health').textContent='Archive: '+(d.status||'unknown').toUpperCase()+' · '+games.length+' published forecasts';
+el('last').textContent='Last successful run: '+(d.run_at_utc?local(d.run_at_utc):'not yet recorded')+' AST';
+const now=Date.now();games.sort((a,b)=>new Date(b.tipoff_utc)-new Date(a.tipoff_utc));
+el('games').innerHTML=games.length?games.map(g=>{
+const p=g.probability_home||{};const tip=new Date(g.tipoff_utc).getTime();const isDone=!!g.outcome;const isLive=tip<=now&&!isDone;const label=isDone?'Result recorded':isLive?'Pending result':'Pretip archived';const cls=isDone?'done':isLive?'alert':'future';
+const cell=k=>'<td class="pct '+(Number(p[k])>=.5?'focus':'')+'" title="Away win: '+pct(1-Number(p[k]))+'">'+(p[k]==null?'—':pct(p[k]))+'</td>';
+return '<tr><td><strong>'+esc(g.away)+' at '+esc(g.home)+'</strong><small>Game ID '+esc(g.game_id)+(g.outcome?' · '+esc(g.outcome.winner||'final'):'')+'</small></td><td>'+esc(local(g.tipoff_utc))+'</td>'+cell('v2')+cell('v3_recency')+cell('v3_shot')+'<td><span class="pill '+cls+'">'+label+'</span></td></tr>';
+}).join(''):'<tr><td colspan="6">No verified archived forecasts yet.</td></tr>';
+const models=m.models||{};
+const modelRows=[['V2 Eight Factors','v2'],['V3 Recency','v3_recency'],['V3 Shot Profile','v3_shot']];
+el('performance').innerHTML=scored?modelRows.map(([name,k])=>{const v=models[k]||{};return '<div class="model"><span>'+name+'</span><span>Accuracy '+(v.accuracy==null?'—':pct(v.accuracy))+' · Brier '+(v.brier==null?'—':Number(v.brier).toFixed(3))+'</span></div>';}).join(''):'<p class="small">No eligible completed games have been scored yet. Performance will appear automatically once archived forecasts meet final results.</p>';
+}catch(err){el('health').innerHTML='<span class="err">Public feed unavailable: '+esc(err.message)+'</span>';el('last').textContent='The publisher may still be initializing. Try refresh.';}
+}
+load();setInterval(load,300000);
+</script>
+</body></html>
