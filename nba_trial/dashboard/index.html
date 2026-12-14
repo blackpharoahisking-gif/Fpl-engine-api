@@ -25,6 +25,18 @@
 .yahoo-tip{color:var(--muted);font-size:.82rem;margin:12px 0 0}
 .yahoo-state{font-weight:700;color:var(--amber)}
 @media(max-width:650px){.yahoo-form{grid-template-columns:1fr}.yahoo-value-grid{grid-template-columns:1fr 1fr}.yahoo-value:last-child{grid-column:1 / -1}}
+
+/* Public, time-stamped sportsbook quotations and user-triggered research */
+.odds-status{margin:8px 0 12px;color:var(--muted);font-size:.86rem}
+.odds-status.warn{color:var(--amber)}
+.odds-actions{display:flex;gap:12px;flex-wrap:wrap;align-items:center;margin:12px 0}
+.odds-btn{background:#16344b;color:var(--txt);border:1px solid #416c84;border-radius:10px;padding:9px 11px;font-size:.85rem}
+.odds-btn:hover{background:#23526e}
+.odds-note{color:var(--muted);font-size:.83rem;margin-top:14px}
+.odds-small{font-size:.73rem;color:var(--muted)}
+.odds-tiny{font-size:.76rem;color:var(--muted);display:block;margin:3px 0}
+.odds-price{font-weight:750;font-variant-numeric:tabular-nums}
+.odds-tag{font-size:.7rem;color:var(--amber);font-weight:700}
 </style>
 </head>
 <body><main class="wrap">
@@ -46,10 +58,10 @@
 <h2>Yahoo Sports · Preferred moneyline reference</h2>
 <p class="hint">Use <strong>Yahoo Sports</strong> as the standard comparison price, then verify your actual bookmaker's offered odds before betting. Yahoo prices are not automatically imported here. Enter the displayed American moneyline to calculate the theoretical difference against the three frozen models.</p>
 <a class="yahoo-link" href="https://sports.yahoo.com/nba/odds/" target="_blank" rel="noopener noreferrer">Open Yahoo NBA moneyline odds ↗</a>
-<div class="yahoo-form">
+<div class="odds-small" id="odds-origin">Yahoo Sports is the preferred manual price reference.</div><div class="yahoo-form">
 <div><label for="yahoo-game">Game</label><select id="yahoo-game"><option value="">Loading archived games…</option></select></div>
 <div><label for="yahoo-side">Pick</label><select id="yahoo-side"><option value="home">Home team</option><option value="away">Away team</option></select></div>
-<div><label for="yahoo-price">Yahoo American moneyline</label><input id="yahoo-price" type="text" inputmode="text" autocomplete="off" placeholder="e.g. -150 or +130"></div>
+<div><label for="yahoo-price">American moneyline (Yahoo or a named bookmaker)</label><input id="yahoo-price" type="text" inputmode="text" autocomplete="off" placeholder="e.g. -150 or +130"></div>
 </div>
 <div class="yahoo-value-grid">
 <div class="yahoo-value"><div class="key">Yahoo implied win probability</div><div class="kv" id="yahoo-implied">—</div></div>
@@ -58,6 +70,23 @@
 </div>
 <p class="yahoo-tip" id="yahoo-note">Choose a game and enter the actual Yahoo price to see the comparison. No moneyline is assumed.</p>
 <p class="yahoo-tip"><span class="yahoo-state">Experimental models:</span> until the 300-game prospective trial provides calibration evidence, a positive model edge is not proof of a profitable bet. This calculator does not construct or submit wagers.</p>
+</section>
+
+<section class="panel" id="automated-bookmaker-odds">
+<h2>Verified bookmaker odds feed</h2>
+<p class="hint">Optional automated reference from <a href="https://the-odds-api.com/sports/nba-odds.html" target="_blank" rel="noopener">The Odds API</a> (not Yahoo). Each quote identifies the bookmaker and source update time. Prices are never invented; older quotes are marked stale and cannot pass the value gate.</p>
+<div id="odds-feed-status" class="odds-status warn">Checking live odds connection…</div>
+<div class="scroll"><table><thead><tr><th>Fixture</th><th>Best observed home moneyline</th><th>Best observed away moneyline</th><th>Source freshness</th></tr></thead><tbody id="odds-feed-rows"><tr><td colspan="4">Checking bookmaker feed…</td></tr></tbody></table></div>
+<p class="odds-note">Best observed prices may come from different sportsbooks, may not be available in Saint Lucia, and are not guaranteed executable. The API polling interval and bookmaker update time are shown separately. Verify your own bookmaker's price before constructing a ticket.</p>
+</section>
+<section class="panel" id="chatgpt-odds-search">
+<h2>Ask ChatGPT to verify current odds</h2>
+<p class="hint">Opens ChatGPT with the selected matchup and the three archived model probabilities prefilled for a fresh bookmaker search. You may need to press Send. This does not automatically search from the webpage or access this private conversation.</p>
+<div class="odds-actions">
+<a id="odds-chatgpt-link" class="odds-btn" href="https://chatgpt.com/" target="_blank" rel="noopener noreferrer">Open ChatGPT odds check ↗</a>
+<button id="copy-odds-prompt" class="odds-btn" type="button">Copy research request</button>
+</div>
+<div class="odds-small" id="odds-chatgpt-selection">Use the game selector in the value calculator above to choose a matchup.</div>
 </section>
 <div class="two">
 <section class="panel"><h2>Verified model performance</h2><p class="hint">Actual results only; smaller Brier and log loss values are better.</p><div id="performance"><p class="small">Awaiting first scored game.</p></div></section>
@@ -83,6 +112,7 @@ function moneylineToDecimal(text){
   return a>0?1+a/100:1+100/Math.abs(a);
 }
 function updateYahooValue(){
+ refreshChatGPTLink();
  const g=yahooGames.find(v=>String(v.game_id)===el('yahoo-game').value);
  const side=el('yahoo-side').value;
  const dec=moneylineToDecimal(el('yahoo-price').value);
@@ -96,7 +126,7 @@ function updateYahooValue(){
  el('yahoo-conservative').textContent=conservative!=null?pct(conservative):"—";
  el('yahoo-edge').textContent=edge!=null?(edge>0?"+":"")+edge.toFixed(1)+" pp":"—";
  el('yahoo-edge').style.color=edge==null?'var(--txt)':edge>0?'var(--green)':'var(--amber)';
- el('yahoo-note').textContent=!g?"No archived game selected":!el('yahoo-price').value.trim()?"Enter Yahoo's displayed moneyline for "+team+" (example: -150 or +130).":!dec?"Enter a valid American moneyline, such as -120 or +145.":conservative==null?"Incomplete frozen-model probabilities; no comparison.":"For "+team+", Yahoo's entered odds are "+(dec.toFixed(3))+" decimal. "+(edge>0?"The unvalidated model estimate exceeds the break-even probability; verify the price and all slip gates.":"The conservative model does not show an edge at this price.");
+ el('yahoo-note').textContent=!g?"No archived game selected":!el('yahoo-price').value.trim()?"Enter a verified reference moneyline for "+team+" (example: -150 or +130).":!dec?"Enter a valid American moneyline, such as -120 or +145.":conservative==null?"Incomplete frozen-model probabilities; no comparison.":"For "+team+", The entered reference odds are "+(dec.toFixed(3))+" decimal. "+(edge>0?"The unvalidated model estimate exceeds the break-even probability; verify the price and all slip gates.":"The conservative model does not show an edge at this price.");
 }
 function setYahooGames(games){
  yahooGames=(games||[]).slice().sort((a,b)=>new Date(a.tipoff_utc)-new Date(b.tipoff_utc));
@@ -105,6 +135,74 @@ function setYahooGames(games){
  el('yahoo-game').innerHTML='<option value="">Choose a game</option>'+opts;
  if(yahooGames.some(g=>String(g.game_id)===current))el('yahoo-game').value=current;
  updateYahooValue();
+}
+
+
+const ODDS_RAW='https://raw.githubusercontent.com/blackpharoahisking-gif/Fpl-engine-api/main/nba_trial/dashboard/odds.json';
+const ODDS_FRESH_MS=90*60*1000;
+let savedResearchPrompt='';
+function amPrice(n){return Number(n)>0?'+'+Number(n):String(Number(n));}
+function quoteFresh(quote){
+ const when=Date.parse(quote.market_updated_at_utc||'');
+ return Number.isFinite(when) && Date.now()>=when-180000 && (Date.now()-when)<=ODDS_FRESH_MS;
+}
+function bestQuote(game,side){
+ const providers=(game.bookmakers||[]).filter(b=>quoteFresh(b)&&Number.isFinite(Number(b[side+'_american'])));
+ return providers.length?providers.reduce((a,b)=>{
+   const da=moneylineToDecimal(String(a[side+'_american']));
+   const db=moneylineToDecimal(String(b[side+'_american']));
+   return db!=null && (da==null || db>da)?b:a;
+ }):null;
+}
+async function loadOdds(){
+ try{
+  const res=await fetch(ODDS_RAW+'?v='+Date.now(),{cache:'no-store'});
+  if(!res.ok)throw Error('HTTP '+res.status);
+  const data=await res.json();
+  const state=data.status||'unavailable';
+  const observed=Date.parse(data.queried_at_utc||'');
+  const age=Number.isFinite(observed)?Math.round((Date.now()-observed)/60000):null;
+  const status=el('odds-feed-status');
+  if(state==='not_configured'){
+    status.className='odds-status warn';status.textContent='Not connected yet: a free The Odds API key must be added securely to the GitHub Actions secret THE_ODDS_API_KEY. Yahoo manual entry remains available.';
+  }else if(state!=='ok'){
+    status.className='odds-status warn';status.textContent='No verified current prices. Feed status: '+state+(age!=null?'; last attempted '+age+' minutes ago.':'.')+' Never substitute estimates for actual bookmaker prices.';
+  }else{
+    status.className='odds-status';
+    status.textContent='Source: The Odds API, US bookmaker region. Fetched '+(age!=null?age+' minutes ago':'at an unverified time')+'.'+(data.quota_remaining!=null?' API credits remaining: '+num(data.quota_remaining)+'.':'');
+  }
+  const games=Array.isArray(data.games)?data.games:[];
+  const rows=[];
+  for(const g of games){
+    if(Date.parse(g.tipoff_utc||'')<=Date.now())continue;
+    const h=bestQuote(g,'home'),a=bestQuote(g,'away');
+    if(!h&&!a)continue;
+    const price=(obj,side)=>{
+      if(!obj)return '<span class="odds-tag">Stale / unavailable</span>';
+      const n=obj[side+'_american'];
+      return '<span class="odds-price">'+esc(amPrice(n))+'</span><span class="odds-tiny">'+esc(obj.bookmaker)+' · '+esc(local(obj.market_updated_at_utc))+'</span><button type="button" class="odds-btn" data-odds-id="'+esc(g.game_id)+'" data-odds-side="'+side+'" data-odds-value="'+esc(n)+'" data-odds-book="'+esc(obj.bookmaker)+'">Compare</button>';
+    };
+    rows.push('<tr><td><strong>'+esc(g.away)+' at '+esc(g.home)+'</strong><small>'+esc(local(g.tipoff_utc))+'</small></td><td>'+price(h,'home')+'</td><td>'+price(a,'away')+'</td><td>'+esc(String((g.bookmakers||[]).length))+' bookmakers checked</td></tr>');
+  }
+  el('odds-feed-rows').innerHTML=rows.length?rows.join(''):'<tr><td colspan="4">No fresh verified sportsbook quotes are available for upcoming archived games. Use the Yahoo manual reference or the ChatGPT research link.</td></tr>';
+ }catch(e){
+  el('odds-feed-status').className='odds-status warn';
+  el('odds-feed-status').textContent='Bookmaker feed unavailable; no automatic odds are being claimed.';
+  el('odds-feed-rows').innerHTML='<tr><td colspan="4">No verified current prices.</td></tr>';
+ }
+}
+function makeOddsPrompt(){
+ const selected=yahooGames.find(g=>String(g.game_id)===el('yahoo-game').value);
+ const game=selected||yahooGames.find(g=>Date.parse(g.tipoff_utc)>Date.now())||null;
+ const p=game?(game.probability_home||{}):{};
+ const desc=game?(game.away+' at '+game.home+' scheduled '+local(game.tipoff_utc)+' Saint Lucia time. Game ID '+game.game_id+'. Frozen home-win probabilities: V2 Eight Factors '+pct(p.v2)+', V3 Recency '+pct(p.v3_recency)+', V3 Shot Profile '+pct(p.v3_shot)+'.'):'the upcoming NBA slate';
+ return 'Search the web right now for independently verifiable NBA pregame moneyline odds from named bookmakers for '+desc+' Include the sportsbook, home and away American or decimal prices, the sportsbook quote timestamp where available, the time checked, and direct source URLs. Do not confuse stale lines with current or pretip quotes. Match game dates, teams and venue carefully. Compare bookmaker implied probabilities with the three frozen model forecasts given above. Account for bookmaker margin, state model uncertainty, and clearly say NO VERIFIED PRICE when unavailable. Do not invent bookmaker odds and do not assume a line is accessible in Saint Lucia.';
+}
+function refreshChatGPTLink(){
+ savedResearchPrompt=makeOddsPrompt();
+ el('odds-chatgpt-link').href='https://chatgpt.com/?q='+encodeURIComponent(savedResearchPrompt);
+ const g=yahooGames.find(g=>String(g.game_id)===el('yahoo-game').value);
+ el('odds-chatgpt-selection').textContent=g?(g.away+' at '+g.home+' · '+local(g.tipoff_utc)):'Choose a game above to focus the research link, or open it for the next available matchup.';
 }
 
 async function load(){
@@ -135,6 +233,25 @@ el('performance').innerHTML=scored?modelRows.map(([name,k])=>{const v=models[k]|
 }catch(err){el('health').innerHTML='<span class="err">Public feed unavailable: '+esc(err.message)+'</span>';el('last').textContent='The publisher may still be initializing. Try refresh.';}
 }
 ['yahoo-game','yahoo-side','yahoo-price'].forEach(id=>el(id).addEventListener(id==='yahoo-price'?'input':'change',updateYahooValue));
-load();setInterval(load,300000);
+el('odds-feed-rows').addEventListener('click',e=>{
+  const button=e.target.closest('button[data-odds-id]');
+  if(!button)return;
+  const gId=button.getAttribute('data-odds-id');
+  if(!yahooGames.some(g=>String(g.game_id)===gId))return;
+  el('yahoo-game').value=gId;
+  el('yahoo-side').value=button.getAttribute('data-odds-side');
+  el('yahoo-price').value=button.getAttribute('data-odds-value');
+  el('odds-origin').textContent='Quote from '+button.getAttribute('data-odds-book')+' via The Odds API. Verify before placing any wager.';
+  updateYahooValue();
+  location.hash='yahoo-moneyline';
+});
+el('copy-odds-prompt').addEventListener('click',async()=>{
+  const btn=el('copy-odds-prompt');
+  try{
+   await navigator.clipboard.writeText(savedResearchPrompt||makeOddsPrompt());
+   btn.textContent='Copied — paste into ChatGPT';
+  }catch(e){btn.textContent='Copy unavailable — use the link';}
+});
+load();loadOdds();setInterval(load,300000);setInterval(loadOdds,300000);
 </script>
 </body></html>
