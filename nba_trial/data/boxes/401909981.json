@@ -1,0 +1,39 @@
+{
+  "away": "Dallas Mavericks",
+  "away_id": "6",
+  "away_score": 117,
+  "fetched_at_utc": "2026-12-14T11:38:39.210995Z",
+  "game_id": "401909981",
+  "home": "Cleveland Cavaliers",
+  "home_id": "5",
+  "home_score": 127,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "d45c2e9848eb3e3aee808db602e1374bffde018018b480fc92356803e586d030",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909981",
+  "team_stats": {
+    "5": {
+      "drb": 41,
+      "fga": 90,
+      "fgm": 48,
+      "fta": 18,
+      "ftm": 16,
+      "orb": 13,
+      "tov": 16,
+      "tpa": 40,
+      "tpm": 15
+    },
+    "6": {
+      "drb": 26,
+      "fga": 93,
+      "fgm": 39,
+      "fta": 31,
+      "ftm": 25,
+      "orb": 13,
+      "tov": 7,
+      "tpa": 44,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-11-15T00:30:00Z",
+  "verified": true
+}

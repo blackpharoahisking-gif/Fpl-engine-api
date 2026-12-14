@@ -1,0 +1,39 @@
+{
+  "away": "Utah Jazz",
+  "away_id": "26",
+  "away_score": 94,
+  "fetched_at_utc": "2026-12-14T11:38:54.461828Z",
+  "game_id": "401910044",
+  "home": "Los Angeles Lakers",
+  "home_id": "13",
+  "home_score": 109,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "318385a5f9b650c4973eea8de820cc363b6065332ae99d3c8dca3d1faf150c0b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910044",
+  "team_stats": {
+    "13": {
+      "drb": 32,
+      "fga": 81,
+      "fgm": 35,
+      "fta": 35,
+      "ftm": 27,
+      "orb": 13,
+      "tov": 11,
+      "tpa": 42,
+      "tpm": 12
+    },
+    "26": {
+      "drb": 31,
+      "fga": 89,
+      "fgm": 37,
+      "fta": 21,
+      "ftm": 14,
+      "orb": 15,
+      "tov": 15,
+      "tpa": 32,
+      "tpm": 6
+    }
+  },
+  "tipoff_utc": "2026-11-24T03:00:00Z",
+  "verified": true
+}

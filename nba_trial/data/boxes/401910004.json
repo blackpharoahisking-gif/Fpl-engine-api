@@ -1,0 +1,39 @@
+{
+  "away": "Detroit Pistons",
+  "away_id": "8",
+  "away_score": 105,
+  "fetched_at_utc": "2026-12-14T11:38:44.050276Z",
+  "game_id": "401910004",
+  "home": "San Antonio Spurs",
+  "home_id": "24",
+  "home_score": 93,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "e4bc538b98aa58335944311734fa5dd38bdb19bc982805ab510891a3c44dddab",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910004",
+  "team_stats": {
+    "24": {
+      "drb": 28,
+      "fga": 89,
+      "fgm": 37,
+      "fta": 14,
+      "ftm": 10,
+      "orb": 15,
+      "tov": 13,
+      "tpa": 40,
+      "tpm": 9
+    },
+    "8": {
+      "drb": 30,
+      "fga": 91,
+      "fgm": 45,
+      "fta": 12,
+      "ftm": 9,
+      "orb": 13,
+      "tov": 9,
+      "tpa": 25,
+      "tpm": 6
+    }
+  },
+  "tipoff_utc": "2026-11-18T01:00:00Z",
+  "verified": true
+}

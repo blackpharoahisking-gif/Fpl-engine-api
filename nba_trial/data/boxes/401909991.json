@@ -1,0 +1,39 @@
+{
+  "away": "Houston Rockets",
+  "away_id": "10",
+  "away_score": 147,
+  "fetched_at_utc": "2026-12-14T11:38:41.202435Z",
+  "game_id": "401909991",
+  "home": "Washington Wizards",
+  "home_id": "27",
+  "home_score": 119,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "c3a2337f9fd10919c306abbb902f58afb5526b187b8e66cb224d450266c4269d",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909991",
+  "team_stats": {
+    "10": {
+      "drb": 38,
+      "fga": 90,
+      "fgm": 52,
+      "fta": 34,
+      "ftm": 28,
+      "orb": 18,
+      "tov": 14,
+      "tpa": 33,
+      "tpm": 15
+    },
+    "27": {
+      "drb": 22,
+      "fga": 90,
+      "fgm": 40,
+      "fta": 34,
+      "ftm": 24,
+      "orb": 13,
+      "tov": 11,
+      "tpa": 37,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-11-16T00:00:00Z",
+  "verified": true
+}

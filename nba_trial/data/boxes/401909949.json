@@ -1,0 +1,39 @@
+{
+  "away": "Boston Celtics",
+  "away_id": "2",
+  "away_score": 117,
+  "fetched_at_utc": "2026-12-14T11:38:30.920915Z",
+  "game_id": "401909949",
+  "home": "Milwaukee Bucks",
+  "home_id": "15",
+  "home_score": 97,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "ad66734c3fa44236c58c4bf876232653f261ad0d1edbe20e0f4aade8502cc956",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909949",
+  "team_stats": {
+    "15": {
+      "drb": 27,
+      "fga": 79,
+      "fgm": 35,
+      "fta": 14,
+      "ftm": 12,
+      "orb": 9,
+      "tov": 14,
+      "tpa": 43,
+      "tpm": 15
+    },
+    "2": {
+      "drb": 28,
+      "fga": 94,
+      "fgm": 45,
+      "fta": 14,
+      "ftm": 9,
+      "orb": 19,
+      "tov": 10,
+      "tpa": 48,
+      "tpm": 18
+    }
+  },
+  "tipoff_utc": "2026-11-09T01:00:00Z",
+  "verified": true
+}

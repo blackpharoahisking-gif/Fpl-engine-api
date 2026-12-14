@@ -1,0 +1,39 @@
+{
+  "away": "Houston Rockets",
+  "away_id": "10",
+  "away_score": 114,
+  "fetched_at_utc": "2026-12-14T11:38:07.768173Z",
+  "game_id": "401909096",
+  "home": "San Antonio Spurs",
+  "home_id": "24",
+  "home_score": 110,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "990e8b048997ef1f06bc6ea37f715d96b11b2794cc46997e236e7b4f2a7ceb53",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909096",
+  "team_stats": {
+    "10": {
+      "drb": 36,
+      "fga": 78,
+      "fgm": 38,
+      "fta": 31,
+      "ftm": 28,
+      "orb": 8,
+      "tov": 15,
+      "tpa": 25,
+      "tpm": 10
+    },
+    "24": {
+      "drb": 31,
+      "fga": 87,
+      "fgm": 40,
+      "fta": 25,
+      "ftm": 18,
+      "orb": 9,
+      "tov": 15,
+      "tpa": 37,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-10-24T01:30:00Z",
+  "verified": true
+}

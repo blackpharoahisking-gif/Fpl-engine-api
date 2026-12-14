@@ -1,0 +1,39 @@
+{
+  "away": "Milwaukee Bucks",
+  "away_id": "15",
+  "away_score": 98,
+  "fetched_at_utc": "2026-12-14T11:38:58.029469Z",
+  "game_id": "401909327",
+  "home": "Detroit Pistons",
+  "home_id": "8",
+  "home_score": 113,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "ed980f1f1f531a29773953ff23b86838b8b66f4c3452902c5fc91517c9fd6d43",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909327",
+  "team_stats": {
+    "15": {
+      "drb": 40,
+      "fga": 87,
+      "fgm": 38,
+      "fta": 13,
+      "ftm": 10,
+      "orb": 12,
+      "tov": 19,
+      "tpa": 40,
+      "tpm": 12
+    },
+    "8": {
+      "drb": 35,
+      "fga": 93,
+      "fgm": 40,
+      "fta": 25,
+      "ftm": 17,
+      "orb": 14,
+      "tov": 13,
+      "tpa": 47,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-11-28T00:30:00Z",
+  "verified": true
+}

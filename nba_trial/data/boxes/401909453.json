@@ -1,0 +1,39 @@
+{
+  "away": "Memphis Grizzlies",
+  "away_id": "29",
+  "away_score": 102,
+  "fetched_at_utc": "2026-12-14T11:39:09.791095Z",
+  "game_id": "401909453",
+  "home": "Portland Trail Blazers",
+  "home_id": "22",
+  "home_score": 88,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8f9f38d4ef95ab23a70e076a042a69326d5a43d87dc6bc2701578cff9871e4b8",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909453",
+  "team_stats": {
+    "22": {
+      "drb": 31,
+      "fga": 94,
+      "fgm": 34,
+      "fta": 14,
+      "ftm": 5,
+      "orb": 13,
+      "tov": 9,
+      "tpa": 47,
+      "tpm": 15
+    },
+    "29": {
+      "drb": 48,
+      "fga": 86,
+      "fgm": 39,
+      "fta": 16,
+      "ftm": 13,
+      "orb": 11,
+      "tov": 9,
+      "tpa": 30,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-12-06T03:00:00Z",
+  "verified": true
+}

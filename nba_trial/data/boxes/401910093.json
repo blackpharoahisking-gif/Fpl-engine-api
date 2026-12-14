@@ -1,0 +1,39 @@
+{
+  "away": "Golden State Warriors",
+  "away_id": "9",
+  "away_score": 116,
+  "fetched_at_utc": "2026-12-14T11:39:15.544520Z",
+  "game_id": "401910093",
+  "home": "Cleveland Cavaliers",
+  "home_id": "5",
+  "home_score": 106,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "eb7d7cc745996b39ebc0de05e4409de77db962ff32e0b8f9b6df6c22aacbc409",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910093",
+  "team_stats": {
+    "5": {
+      "drb": 26,
+      "fga": 86,
+      "fgm": 41,
+      "fta": 22,
+      "ftm": 14,
+      "orb": 10,
+      "tov": 14,
+      "tpa": 41,
+      "tpm": 10
+    },
+    "9": {
+      "drb": 32,
+      "fga": 76,
+      "fgm": 41,
+      "fta": 26,
+      "ftm": 19,
+      "orb": 6,
+      "tov": 20,
+      "tpa": 36,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-12-13T01:00:00Z",
+  "verified": true
+}

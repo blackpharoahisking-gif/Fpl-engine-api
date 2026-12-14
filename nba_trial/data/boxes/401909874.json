@@ -1,0 +1,39 @@
+{
+  "away": "Atlanta Hawks",
+  "away_id": "1",
+  "away_score": 110,
+  "fetched_at_utc": "2026-12-14T11:38:12.970317Z",
+  "game_id": "401909874",
+  "home": "Houston Rockets",
+  "home_id": "10",
+  "home_score": 120,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "b01aeb5230ec1dcba554ed0b485e96da27e37b2a532b5d2c2757315d619666d5",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909874",
+  "team_stats": {
+    "1": {
+      "drb": 22,
+      "fga": 98,
+      "fgm": 42,
+      "fta": 21,
+      "ftm": 15,
+      "orb": 13,
+      "tov": 13,
+      "tpa": 39,
+      "tpm": 11
+    },
+    "10": {
+      "drb": 40,
+      "fga": 81,
+      "fgm": 43,
+      "fta": 32,
+      "ftm": 26,
+      "orb": 12,
+      "tov": 21,
+      "tpa": 27,
+      "tpm": 8
+    }
+  },
+  "tipoff_utc": "2026-10-27T00:30:00Z",
+  "verified": true
+}

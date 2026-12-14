@@ -1,0 +1,39 @@
+{
+  "away": "Oklahoma City Thunder",
+  "away_id": "25",
+  "away_score": 128,
+  "fetched_at_utc": "2026-12-14T11:38:28.119891Z",
+  "game_id": "401909291",
+  "home": "Memphis Grizzlies",
+  "home_id": "29",
+  "home_score": 97,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "1bd78ce96ef3083ecdad45617b374e5b5537f87ee77f4e9f80ddbffa5abfafde",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909291",
+  "team_stats": {
+    "25": {
+      "drb": 39,
+      "fga": 92,
+      "fgm": 51,
+      "fta": 16,
+      "ftm": 10,
+      "orb": 6,
+      "tov": 12,
+      "tpa": 35,
+      "tpm": 16
+    },
+    "29": {
+      "drb": 30,
+      "fga": 88,
+      "fgm": 29,
+      "fta": 31,
+      "ftm": 29,
+      "orb": 13,
+      "tov": 18,
+      "tpa": 45,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-11-07T01:00:00Z",
+  "verified": true
+}

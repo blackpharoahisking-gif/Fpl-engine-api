@@ -1,0 +1,39 @@
+{
+  "away": "Portland Trail Blazers",
+  "away_id": "22",
+  "away_score": 128,
+  "fetched_at_utc": "2026-12-14T11:38:08.480829Z",
+  "game_id": "401909852",
+  "home": "Sacramento Kings",
+  "home_id": "23",
+  "home_score": 120,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "277efebb372fef5dc2799a706384d876778e55a705f45680740661cc64be8a09",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909852",
+  "team_stats": {
+    "22": {
+      "drb": 32,
+      "fga": 96,
+      "fgm": 46,
+      "fta": 30,
+      "ftm": 22,
+      "orb": 13,
+      "tov": 9,
+      "tpa": 48,
+      "tpm": 14
+    },
+    "23": {
+      "drb": 32,
+      "fga": 91,
+      "fgm": 42,
+      "fta": 30,
+      "ftm": 28,
+      "orb": 10,
+      "tov": 14,
+      "tpa": 32,
+      "tpm": 8
+    }
+  },
+  "tipoff_utc": "2026-10-24T02:00:00Z",
+  "verified": true
+}

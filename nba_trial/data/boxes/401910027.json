@@ -1,0 +1,39 @@
+{
+  "away": "New Orleans Pelicans",
+  "away_id": "3",
+  "away_score": 91,
+  "fetched_at_utc": "2026-12-14T11:38:51.015680Z",
+  "game_id": "401910027",
+  "home": "San Antonio Spurs",
+  "home_id": "24",
+  "home_score": 114,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "04dd4fbcf6d47bb15b35fc7fcf8b9785b9ac9a3545ea573c5637d0315e9c1408",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910027",
+  "team_stats": {
+    "24": {
+      "drb": 40,
+      "fga": 89,
+      "fgm": 40,
+      "fta": 20,
+      "ftm": 15,
+      "orb": 13,
+      "tov": 13,
+      "tpa": 56,
+      "tpm": 19
+    },
+    "3": {
+      "drb": 38,
+      "fga": 90,
+      "fgm": 33,
+      "fta": 25,
+      "ftm": 17,
+      "orb": 15,
+      "tov": 14,
+      "tpa": 35,
+      "tpm": 8
+    }
+  },
+  "tipoff_utc": "2026-11-22T01:00:00Z",
+  "verified": true
+}

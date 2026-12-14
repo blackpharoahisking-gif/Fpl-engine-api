@@ -1,0 +1,39 @@
+{
+  "away": "Boston Celtics",
+  "away_id": "2",
+  "away_score": 105,
+  "fetched_at_utc": "2026-12-14T11:39:01.625428Z",
+  "game_id": "401910052",
+  "home": "San Antonio Spurs",
+  "home_id": "24",
+  "home_score": 126,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "301e93425ec76b5097ff5562e4a749782c43e8dc1d1cd191c715b9861af10309",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910052",
+  "team_stats": {
+    "2": {
+      "drb": 29,
+      "fga": 90,
+      "fgm": 39,
+      "fta": 13,
+      "ftm": 12,
+      "orb": 8,
+      "tov": 17,
+      "tpa": 43,
+      "tpm": 15
+    },
+    "24": {
+      "drb": 35,
+      "fga": 85,
+      "fgm": 44,
+      "fta": 24,
+      "ftm": 21,
+      "orb": 9,
+      "tov": 13,
+      "tpa": 41,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-11-29T21:00:00Z",
+  "verified": true
+}

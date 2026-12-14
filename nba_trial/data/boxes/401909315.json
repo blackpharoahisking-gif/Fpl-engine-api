@@ -1,0 +1,39 @@
+{
+  "away": "Boston Celtics",
+  "away_id": "2",
+  "away_score": 131,
+  "fetched_at_utc": "2026-12-14T11:38:55.096328Z",
+  "game_id": "401909315",
+  "home": "Washington Wizards",
+  "home_id": "27",
+  "home_score": 116,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "5d6c62c138cee080979d414fc958b9d34dc21be387bb4f3243c2299e39c96729",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909315",
+  "team_stats": {
+    "2": {
+      "drb": 33,
+      "fga": 100,
+      "fgm": 46,
+      "fta": 25,
+      "ftm": 17,
+      "orb": 13,
+      "tov": 10,
+      "tpa": 51,
+      "tpm": 22
+    },
+    "27": {
+      "drb": 34,
+      "fga": 92,
+      "fgm": 41,
+      "fta": 26,
+      "ftm": 22,
+      "orb": 14,
+      "tov": 13,
+      "tpa": 36,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-11-25T01:00:00Z",
+  "verified": true
+}

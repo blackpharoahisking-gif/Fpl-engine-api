@@ -1,0 +1,39 @@
+{
+  "away": "Minnesota Timberwolves",
+  "away_id": "16",
+  "away_score": 115,
+  "fetched_at_utc": "2026-12-14T11:38:07.103558Z",
+  "game_id": "401909845",
+  "home": "Orlando Magic",
+  "home_id": "19",
+  "home_score": 93,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "b5abd31b78c695b1cf0aa0e8ceb564b009ec769df17f285710acb3ae524f21be",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909845",
+  "team_stats": {
+    "16": {
+      "drb": 39,
+      "fga": 98,
+      "fgm": 42,
+      "fta": 30,
+      "ftm": 17,
+      "orb": 22,
+      "tov": 12,
+      "tpa": 37,
+      "tpm": 14
+    },
+    "19": {
+      "drb": 35,
+      "fga": 84,
+      "fgm": 37,
+      "fta": 19,
+      "ftm": 11,
+      "orb": 8,
+      "tov": 16,
+      "tpa": 39,
+      "tpm": 8
+    }
+  },
+  "tipoff_utc": "2026-10-23T23:00:00Z",
+  "verified": true
+}

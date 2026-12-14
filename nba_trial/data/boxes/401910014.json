@@ -1,0 +1,39 @@
+{
+  "away": "Atlanta Hawks",
+  "away_id": "1",
+  "away_score": 117,
+  "fetched_at_utc": "2026-12-14T11:38:46.188714Z",
+  "game_id": "401910014",
+  "home": "Oklahoma City Thunder",
+  "home_id": "25",
+  "home_score": 112,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "6a2ca9aef9a4b5a843d10f3a96f689d40123999c48d958a6c605792fc76f5e75",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910014",
+  "team_stats": {
+    "1": {
+      "drb": 36,
+      "fga": 99,
+      "fgm": 44,
+      "fta": 12,
+      "ftm": 9,
+      "orb": 14,
+      "tov": 13,
+      "tpa": 50,
+      "tpm": 20
+    },
+    "25": {
+      "drb": 38,
+      "fga": 90,
+      "fgm": 46,
+      "fta": 21,
+      "ftm": 11,
+      "orb": 5,
+      "tov": 13,
+      "tpa": 26,
+      "tpm": 9
+    }
+  },
+  "tipoff_utc": "2026-11-19T01:00:00Z",
+  "verified": true
+}

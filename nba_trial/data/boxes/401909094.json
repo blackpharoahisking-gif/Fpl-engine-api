@@ -1,0 +1,39 @@
+{
+  "away": "Denver Nuggets",
+  "away_id": "7",
+  "away_score": 84,
+  "fetched_at_utc": "2026-12-14T11:38:06.190511Z",
+  "game_id": "401909094",
+  "home": "Oklahoma City Thunder",
+  "home_id": "25",
+  "home_score": 96,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "1f3dcf3fd5142833cd3c3b2694a4425a2dff9c5b02c2c1807b3637bf921caef7",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909094",
+  "team_stats": {
+    "25": {
+      "drb": 30,
+      "fga": 95,
+      "fgm": 36,
+      "fta": 14,
+      "ftm": 13,
+      "orb": 16,
+      "tov": 12,
+      "tpa": 43,
+      "tpm": 11
+    },
+    "7": {
+      "drb": 34,
+      "fga": 82,
+      "fgm": 31,
+      "fta": 22,
+      "ftm": 14,
+      "orb": 19,
+      "tov": 22,
+      "tpa": 30,
+      "tpm": 8
+    }
+  },
+  "tipoff_utc": "2026-10-23T01:30:00Z",
+  "verified": true
+}

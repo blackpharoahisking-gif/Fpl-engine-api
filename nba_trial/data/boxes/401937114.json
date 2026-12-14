@@ -1,0 +1,39 @@
+{
+  "away": "Denver Nuggets",
+  "away_id": "7",
+  "away_score": 117,
+  "fetched_at_utc": "2026-12-14T11:39:14.283531Z",
+  "game_id": "401937114",
+  "home": "Golden State Warriors",
+  "home_id": "9",
+  "home_score": 142,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "e232b3363360b0ac6d6f455afdfe2ed64ac3dc9b7717c7edbc4d9352c08a8267",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937114",
+  "team_stats": {
+    "7": {
+      "drb": 21,
+      "fga": 83,
+      "fgm": 41,
+      "fta": 29,
+      "ftm": 23,
+      "orb": 7,
+      "tov": 13,
+      "tpa": 38,
+      "tpm": 12
+    },
+    "9": {
+      "drb": 32,
+      "fga": 93,
+      "fgm": 55,
+      "fta": 15,
+      "ftm": 11,
+      "orb": 14,
+      "tov": 17,
+      "tpa": 42,
+      "tpm": 21
+    }
+  },
+  "tipoff_utc": "2026-12-11T03:00:00Z",
+  "verified": true
+}

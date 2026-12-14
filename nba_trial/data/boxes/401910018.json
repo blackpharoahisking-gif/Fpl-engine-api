@@ -1,0 +1,39 @@
+{
+  "away": "Phoenix Suns",
+  "away_id": "21",
+  "away_score": 128,
+  "fetched_at_utc": "2026-12-14T11:38:46.928927Z",
+  "game_id": "401910018",
+  "home": "Sacramento Kings",
+  "home_id": "23",
+  "home_score": 107,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "044e05fa1fb062f21a8decaeae123b29ab5011e9ab897bd9835f7ba9bdf8e234",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910018",
+  "team_stats": {
+    "21": {
+      "drb": 35,
+      "fga": 84,
+      "fgm": 48,
+      "fta": 22,
+      "ftm": 17,
+      "orb": 7,
+      "tov": 11,
+      "tpa": 34,
+      "tpm": 15
+    },
+    "23": {
+      "drb": 29,
+      "fga": 88,
+      "fgm": 41,
+      "fta": 15,
+      "ftm": 11,
+      "orb": 11,
+      "tov": 15,
+      "tpa": 40,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-11-19T03:00:00Z",
+  "verified": true
+}

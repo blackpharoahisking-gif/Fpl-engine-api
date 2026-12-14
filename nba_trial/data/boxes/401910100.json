@@ -1,0 +1,39 @@
+{
+  "away": "Detroit Pistons",
+  "away_id": "8",
+  "away_score": 108,
+  "fetched_at_utc": "2026-12-14T11:39:16.751435Z",
+  "game_id": "401910100",
+  "home": "Indiana Pacers",
+  "home_id": "11",
+  "home_score": 122,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "a35b76d95e7e2e31c919b36bf405a2a76cc8bd1ad6ac4013ebc536a5299ff6ed",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910100",
+  "team_stats": {
+    "11": {
+      "drb": 30,
+      "fga": 93,
+      "fgm": 42,
+      "fta": 24,
+      "ftm": 23,
+      "orb": 16,
+      "tov": 11,
+      "tpa": 33,
+      "tpm": 15
+    },
+    "8": {
+      "drb": 30,
+      "fga": 78,
+      "fgm": 35,
+      "fta": 35,
+      "ftm": 25,
+      "orb": 10,
+      "tov": 16,
+      "tpa": 36,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-13T22:00:00Z",
+  "verified": true
+}

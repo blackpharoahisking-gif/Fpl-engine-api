@@ -1,0 +1,39 @@
+{
+  "away": "Chicago Bulls",
+  "away_id": "4",
+  "away_score": 99,
+  "fetched_at_utc": "2026-12-14T11:38:12.297936Z",
+  "game_id": "401909870",
+  "home": "Boston Celtics",
+  "home_id": "2",
+  "home_score": 134,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "b4a516388144c1f92a865b5ed97f59023e6a43d43f437f26440400fdffc787d3",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909870",
+  "team_stats": {
+    "2": {
+      "drb": 35,
+      "fga": 93,
+      "fgm": 46,
+      "fta": 29,
+      "ftm": 21,
+      "orb": 19,
+      "tov": 24,
+      "tpa": 44,
+      "tpm": 21
+    },
+    "4": {
+      "drb": 26,
+      "fga": 84,
+      "fgm": 33,
+      "fta": 31,
+      "ftm": 21,
+      "orb": 14,
+      "tov": 24,
+      "tpa": 44,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-10-26T23:30:00Z",
+  "verified": true
+}

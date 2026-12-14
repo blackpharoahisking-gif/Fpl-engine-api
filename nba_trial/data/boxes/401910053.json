@@ -1,0 +1,39 @@
+{
+  "away": "Phoenix Suns",
+  "away_id": "21",
+  "away_score": 105,
+  "fetched_at_utc": "2026-12-14T11:39:01.872678Z",
+  "game_id": "401910053",
+  "home": "Utah Jazz",
+  "home_id": "26",
+  "home_score": 112,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "bbdd7aaae4193ab6101814eb62dba4e124f491198a49c821aac270e730dbc1df",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910053",
+  "team_stats": {
+    "21": {
+      "drb": 30,
+      "fga": 87,
+      "fgm": 39,
+      "fta": 22,
+      "ftm": 14,
+      "orb": 12,
+      "tov": 10,
+      "tpa": 35,
+      "tpm": 13
+    },
+    "26": {
+      "drb": 35,
+      "fga": 85,
+      "fgm": 42,
+      "fta": 16,
+      "ftm": 9,
+      "orb": 11,
+      "tov": 14,
+      "tpa": 35,
+      "tpm": 19
+    }
+  },
+  "tipoff_utc": "2026-11-29T22:00:00Z",
+  "verified": true
+}

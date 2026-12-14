@@ -1,0 +1,39 @@
+{
+  "away": "Houston Rockets",
+  "away_id": "10",
+  "away_score": 119,
+  "fetched_at_utc": "2026-12-14T11:38:44.958504Z",
+  "game_id": "401910008",
+  "home": "Indiana Pacers",
+  "home_id": "11",
+  "home_score": 104,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "df221b18b1b96f2866552728261ed29530be8496eea3f02707dab16e91a62c8e",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910008",
+  "team_stats": {
+    "10": {
+      "drb": 33,
+      "fga": 89,
+      "fgm": 44,
+      "fta": 17,
+      "ftm": 12,
+      "orb": 13,
+      "tov": 16,
+      "tpa": 35,
+      "tpm": 19
+    },
+    "11": {
+      "drb": 28,
+      "fga": 87,
+      "fgm": 43,
+      "fta": 10,
+      "ftm": 8,
+      "orb": 7,
+      "tov": 11,
+      "tpa": 34,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-11-19T00:00:00Z",
+  "verified": true
+}

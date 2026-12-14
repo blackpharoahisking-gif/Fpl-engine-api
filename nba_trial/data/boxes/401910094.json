@@ -1,0 +1,39 @@
+{
+  "away": "New York Knicks",
+  "away_id": "18",
+  "away_score": 98,
+  "fetched_at_utc": "2026-12-14T11:39:15.709423Z",
+  "game_id": "401910094",
+  "home": "Miami Heat",
+  "home_id": "14",
+  "home_score": 104,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8bc1d1913148fbb97629b3316faa2a51c7da5fa0f697e8f8d96d903b1cf57b53",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910094",
+  "team_stats": {
+    "14": {
+      "drb": 40,
+      "fga": 84,
+      "fgm": 36,
+      "fta": 27,
+      "ftm": 16,
+      "orb": 16,
+      "tov": 17,
+      "tpa": 47,
+      "tpm": 16
+    },
+    "18": {
+      "drb": 32,
+      "fga": 97,
+      "fgm": 35,
+      "fta": 18,
+      "ftm": 12,
+      "orb": 17,
+      "tov": 10,
+      "tpa": 48,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-12-13T01:30:00Z",
+  "verified": true
+}

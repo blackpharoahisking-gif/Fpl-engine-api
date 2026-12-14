@@ -1,0 +1,39 @@
+{
+  "away": "Denver Nuggets",
+  "away_id": "7",
+  "away_score": 99,
+  "fetched_at_utc": "2026-12-14T11:39:03.443654Z",
+  "game_id": "401910062",
+  "home": "Detroit Pistons",
+  "home_id": "8",
+  "home_score": 112,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "f7b807e76842d09b1188629461d550ada7b18a9f37becc6c05b3a62e3caf7f5e",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910062",
+  "team_stats": {
+    "7": {
+      "drb": 39,
+      "fga": 83,
+      "fgm": 36,
+      "fta": 24,
+      "ftm": 18,
+      "orb": 9,
+      "tov": 18,
+      "tpa": 32,
+      "tpm": 9
+    },
+    "8": {
+      "drb": 29,
+      "fga": 87,
+      "fgm": 41,
+      "fta": 17,
+      "ftm": 12,
+      "orb": 8,
+      "tov": 15,
+      "tpa": 45,
+      "tpm": 18
+    }
+  },
+  "tipoff_utc": "2026-12-01T00:00:00Z",
+  "verified": true
+}

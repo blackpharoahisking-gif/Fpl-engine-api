@@ -1,0 +1,39 @@
+{
+  "away": "Boston Celtics",
+  "away_id": "2",
+  "away_score": 119,
+  "fetched_at_utc": "2026-12-14T11:38:27.403521Z",
+  "game_id": "401909288",
+  "home": "Charlotte Hornets",
+  "home_id": "30",
+  "home_score": 80,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "a7f62a71630d11eb9d872e2b25484fbd9cf2e48091aedefe20978f2987fd11d0",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909288",
+  "team_stats": {
+    "2": {
+      "drb": 37,
+      "fga": 83,
+      "fgm": 38,
+      "fta": 23,
+      "ftm": 19,
+      "orb": 14,
+      "tov": 18,
+      "tpa": 44,
+      "tpm": 24
+    },
+    "30": {
+      "drb": 24,
+      "fga": 92,
+      "fgm": 27,
+      "fta": 17,
+      "ftm": 15,
+      "orb": 19,
+      "tov": 15,
+      "tpa": 50,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-11-07T00:00:00Z",
+  "verified": true
+}

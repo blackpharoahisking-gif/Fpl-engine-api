@@ -1,0 +1,39 @@
+{
+  "away": "Charlotte Hornets",
+  "away_id": "30",
+  "away_score": 111,
+  "fetched_at_utc": "2026-12-14T11:39:11.619792Z",
+  "game_id": "401937104",
+  "home": "Toronto Raptors",
+  "home_id": "28",
+  "home_score": 117,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "7e9eafba7f17b13e700c3f8c88be4b4c88d3c03d13e4e6210b652ff2275694ae",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937104",
+  "team_stats": {
+    "28": {
+      "drb": 26,
+      "fga": 87,
+      "fgm": 45,
+      "fta": 27,
+      "ftm": 20,
+      "orb": 16,
+      "tov": 18,
+      "tpa": 23,
+      "tpm": 7
+    },
+    "30": {
+      "drb": 23,
+      "fga": 88,
+      "fgm": 34,
+      "fta": 38,
+      "ftm": 30,
+      "orb": 24,
+      "tov": 17,
+      "tpa": 32,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-08T00:30:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Brooklyn Nets",
+  "away_id": "17",
+  "away_score": 121,
+  "fetched_at_utc": "2026-12-14T11:38:08.976176Z",
+  "game_id": "401909854",
+  "home": "Cleveland Cavaliers",
+  "home_id": "5",
+  "home_score": 125,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "2699dd1338464ec5be1ddac1e44596e54039620878fa24bb164f623ca7dfc5b3",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909854",
+  "team_stats": {
+    "17": {
+      "drb": 30,
+      "fga": 98,
+      "fgm": 39,
+      "fta": 27,
+      "ftm": 23,
+      "orb": 18,
+      "tov": 18,
+      "tpa": 49,
+      "tpm": 20
+    },
+    "5": {
+      "drb": 36,
+      "fga": 79,
+      "fgm": 40,
+      "fta": 38,
+      "ftm": 29,
+      "orb": 9,
+      "tov": 23,
+      "tpa": 38,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-10-24T23:30:00Z",
+  "verified": true
+}

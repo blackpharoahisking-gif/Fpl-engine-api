@@ -1,0 +1,39 @@
+{
+  "away": "Sacramento Kings",
+  "away_id": "23",
+  "away_score": 110,
+  "fetched_at_utc": "2026-12-14T11:38:57.068996Z",
+  "game_id": "401909324",
+  "home": "Golden State Warriors",
+  "home_id": "9",
+  "home_score": 129,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "baadbb8afdc396f64c197d5b5a3363d6258fd1cd0315929eef0dac05bca682b5",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909324",
+  "team_stats": {
+    "23": {
+      "drb": 27,
+      "fga": 87,
+      "fgm": 41,
+      "fta": 19,
+      "ftm": 14,
+      "orb": 12,
+      "tov": 18,
+      "tpa": 40,
+      "tpm": 14
+    },
+    "9": {
+      "drb": 28,
+      "fga": 92,
+      "fgm": 49,
+      "fta": 14,
+      "ftm": 11,
+      "orb": 12,
+      "tov": 15,
+      "tpa": 44,
+      "tpm": 20
+    }
+  },
+  "tipoff_utc": "2026-11-26T03:00:00Z",
+  "verified": true
+}

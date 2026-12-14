@@ -1,0 +1,39 @@
+{
+  "away": "Chicago Bulls",
+  "away_id": "4",
+  "away_score": 106,
+  "fetched_at_utc": "2026-12-14T11:39:12.703206Z",
+  "game_id": "401937108",
+  "home": "Orlando Magic",
+  "home_id": "19",
+  "home_score": 101,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "03c8e7b8bdc33abe8fe34c03e6c0cb292e4fc35e463bbc757789e5fb6f454f6c",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937108",
+  "team_stats": {
+    "19": {
+      "drb": 31,
+      "fga": 86,
+      "fgm": 37,
+      "fta": 18,
+      "ftm": 16,
+      "orb": 15,
+      "tov": 17,
+      "tpa": 33,
+      "tpm": 11
+    },
+    "4": {
+      "drb": 29,
+      "fga": 80,
+      "fgm": 36,
+      "fta": 25,
+      "ftm": 21,
+      "orb": 11,
+      "tov": 12,
+      "tpa": 38,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-11T00:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Utah Jazz",
+  "away_id": "26",
+  "away_score": 97,
+  "fetched_at_utc": "2026-12-14T11:38:23.027673Z",
+  "game_id": "401909917",
+  "home": "San Antonio Spurs",
+  "home_id": "24",
+  "home_score": 119,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "4d2ec77c90262593cb8a9300125e217b8ffff931f08b01c118eea43bd372c0bf",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909917",
+  "team_stats": {
+    "24": {
+      "drb": 44,
+      "fga": 91,
+      "fgm": 42,
+      "fta": 30,
+      "ftm": 24,
+      "orb": 9,
+      "tov": 12,
+      "tpa": 32,
+      "tpm": 11
+    },
+    "26": {
+      "drb": 36,
+      "fga": 96,
+      "fgm": 34,
+      "fta": 22,
+      "ftm": 17,
+      "orb": 17,
+      "tov": 11,
+      "tpa": 33,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-11-03T01:30:00Z",
+  "verified": true
+}

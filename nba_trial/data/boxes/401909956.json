@@ -1,0 +1,39 @@
+{
+  "away": "Indiana Pacers",
+  "away_id": "11",
+  "away_score": 122,
+  "fetched_at_utc": "2026-12-14T11:38:32.006311Z",
+  "game_id": "401909956",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "home_score": 125,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "133e8ad0cc805ae4b327b8a074ff7d25cd48a027e13508431b0ac23e4faddba8",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909956",
+  "team_stats": {
+    "11": {
+      "drb": 26,
+      "fga": 82,
+      "fgm": 43,
+      "fta": 28,
+      "ftm": 21,
+      "orb": 1,
+      "tov": 13,
+      "tpa": 35,
+      "tpm": 15
+    },
+    "6": {
+      "drb": 33,
+      "fga": 83,
+      "fgm": 43,
+      "fta": 34,
+      "ftm": 25,
+      "orb": 10,
+      "tov": 15,
+      "tpa": 34,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-11-10T01:00:00Z",
+  "verified": true
+}

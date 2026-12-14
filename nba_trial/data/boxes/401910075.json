@@ -1,0 +1,39 @@
+{
+  "away": "Utah Jazz",
+  "away_id": "26",
+  "away_score": 114,
+  "fetched_at_utc": "2026-12-14T11:39:05.898456Z",
+  "game_id": "401910075",
+  "home": "Golden State Warriors",
+  "home_id": "9",
+  "home_score": 110,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "aa3b2435b4dbc25b1905a5653c0a84863e5207c2520ddee75057187219ab9523",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910075",
+  "team_stats": {
+    "26": {
+      "drb": 36,
+      "fga": 78,
+      "fgm": 39,
+      "fta": 26,
+      "ftm": 21,
+      "orb": 8,
+      "tov": 23,
+      "tpa": 38,
+      "tpm": 15
+    },
+    "9": {
+      "drb": 27,
+      "fga": 88,
+      "fgm": 37,
+      "fta": 31,
+      "ftm": 23,
+      "orb": 11,
+      "tov": 17,
+      "tpa": 51,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-02T03:00:00Z",
+  "verified": true
+}

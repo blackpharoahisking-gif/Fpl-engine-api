@@ -1,0 +1,39 @@
+{
+  "away": "Oklahoma City Thunder",
+  "away_id": "25",
+  "away_score": 120,
+  "fetched_at_utc": "2026-12-14T11:38:53.301443Z",
+  "game_id": "401910038",
+  "home": "Indiana Pacers",
+  "home_id": "11",
+  "home_score": 125,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "c5c55a2fa64950297a30e8fa8098bb1a49b775569c903d7f045038331cda10d0",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910038",
+  "team_stats": {
+    "11": {
+      "drb": 38,
+      "fga": 107,
+      "fgm": 49,
+      "fta": 15,
+      "ftm": 12,
+      "orb": 20,
+      "tov": 9,
+      "tpa": 37,
+      "tpm": 15
+    },
+    "25": {
+      "drb": 33,
+      "fga": 101,
+      "fgm": 44,
+      "fta": 21,
+      "ftm": 19,
+      "orb": 16,
+      "tov": 5,
+      "tpa": 37,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-11-24T00:30:00Z",
+  "verified": true
+}

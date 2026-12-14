@@ -1,0 +1,39 @@
+{
+  "away": "Indiana Pacers",
+  "away_id": "11",
+  "away_score": 119,
+  "fetched_at_utc": "2026-12-14T11:38:48.647268Z",
+  "game_id": "401909307",
+  "home": "Cleveland Cavaliers",
+  "home_id": "5",
+  "home_score": 128,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "60f1a2140faf51b36aecaa85673997166ab4b7ae8739e4795109bf3b204d9f7c",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909307",
+  "team_stats": {
+    "11": {
+      "drb": 41,
+      "fga": 89,
+      "fgm": 43,
+      "fta": 27,
+      "ftm": 19,
+      "orb": 9,
+      "tov": 14,
+      "tpa": 34,
+      "tpm": 14
+    },
+    "5": {
+      "drb": 36,
+      "fga": 95,
+      "fgm": 46,
+      "fta": 20,
+      "ftm": 17,
+      "orb": 5,
+      "tov": 12,
+      "tpa": 44,
+      "tpm": 19
+    }
+  },
+  "tipoff_utc": "2026-11-21T00:30:00Z",
+  "verified": true
+}

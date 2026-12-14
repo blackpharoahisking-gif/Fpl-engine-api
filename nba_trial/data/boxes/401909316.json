@@ -1,0 +1,39 @@
+{
+  "away": "Dallas Mavericks",
+  "away_id": "6",
+  "away_score": 120,
+  "fetched_at_utc": "2026-12-14T11:38:55.342144Z",
+  "game_id": "401909316",
+  "home": "Denver Nuggets",
+  "home_id": "7",
+  "home_score": 101,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "9d43ff70dd917a2bd9742868dcd0a19e7bda7235c3a0054b5b33d0769e0a3d34",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909316",
+  "team_stats": {
+    "6": {
+      "drb": 34,
+      "fga": 98,
+      "fgm": 48,
+      "fta": 20,
+      "ftm": 13,
+      "orb": 14,
+      "tov": 12,
+      "tpa": 37,
+      "tpm": 11
+    },
+    "7": {
+      "drb": 29,
+      "fga": 85,
+      "fgm": 34,
+      "fta": 24,
+      "ftm": 21,
+      "orb": 12,
+      "tov": 18,
+      "tpa": 39,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-11-25T03:00:00Z",
+  "verified": true
+}

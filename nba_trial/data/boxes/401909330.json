@@ -1,0 +1,39 @@
+{
+  "away": "Atlanta Hawks",
+  "away_id": "1",
+  "away_score": 87,
+  "fetched_at_utc": "2026-12-14T11:38:58.705978Z",
+  "game_id": "401909330",
+  "home": "Boston Celtics",
+  "home_id": "2",
+  "home_score": 86,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "4a8e09a3b1211785508f4925bfe6ec0e104c6ae9a0870fb2746f191f17e86125",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909330",
+  "team_stats": {
+    "1": {
+      "drb": 27,
+      "fga": 81,
+      "fgm": 30,
+      "fta": 20,
+      "ftm": 16,
+      "orb": 10,
+      "tov": 14,
+      "tpa": 45,
+      "tpm": 11
+    },
+    "2": {
+      "drb": 38,
+      "fga": 78,
+      "fgm": 32,
+      "fta": 16,
+      "ftm": 11,
+      "orb": 13,
+      "tov": 23,
+      "tpa": 37,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-11-28T01:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Detroit Pistons",
+  "away_id": "8",
+  "away_score": 110,
+  "fetched_at_utc": "2026-12-14T11:38:17.686070Z",
+  "game_id": "401909279",
+  "home": "Brooklyn Nets",
+  "home_id": "17",
+  "home_score": 94,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "c27cd8c01fdf052e4f201319d9efa085c1f2617bbf08f81028efe54ba5191da1",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909279",
+  "team_stats": {
+    "17": {
+      "drb": 41,
+      "fga": 77,
+      "fgm": 31,
+      "fta": 26,
+      "ftm": 21,
+      "orb": 9,
+      "tov": 23,
+      "tpa": 37,
+      "tpm": 11
+    },
+    "8": {
+      "drb": 32,
+      "fga": 90,
+      "fgm": 38,
+      "fta": 28,
+      "ftm": 22,
+      "orb": 9,
+      "tov": 12,
+      "tpa": 41,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-10-30T23:30:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Philadelphia 76ers",
+  "away_id": "20",
+  "away_score": 114,
+  "fetched_at_utc": "2026-12-14T11:38:14.896973Z",
+  "game_id": "401909884",
+  "home": "Indiana Pacers",
+  "home_id": "11",
+  "home_score": 109,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "18493a837e5ae9c70caaeff754fb01431052daa16bc4cf1f11c960f147147b88",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909884",
+  "team_stats": {
+    "11": {
+      "drb": 34,
+      "fga": 87,
+      "fgm": 36,
+      "fta": 35,
+      "ftm": 28,
+      "orb": 13,
+      "tov": 15,
+      "tpa": 36,
+      "tpm": 9
+    },
+    "20": {
+      "drb": 35,
+      "fga": 87,
+      "fgm": 40,
+      "fta": 24,
+      "ftm": 21,
+      "orb": 10,
+      "tov": 16,
+      "tpa": 36,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-10-28T23:00:00Z",
+  "verified": true
+}

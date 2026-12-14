@@ -1,0 +1,39 @@
+{
+  "away": "Milwaukee Bucks",
+  "away_id": "15",
+  "away_score": 130,
+  "fetched_at_utc": "2026-12-14T11:38:45.189994Z",
+  "game_id": "401910009",
+  "home": "Miami Heat",
+  "home_id": "14",
+  "home_score": 137,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "1181937210351d2a75ef67714bcd8382f746dcbb6b6dea15beda85bb8fa17d57",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910009",
+  "team_stats": {
+    "14": {
+      "drb": 27,
+      "fga": 80,
+      "fgm": 40,
+      "fta": 44,
+      "ftm": 35,
+      "orb": 10,
+      "tov": 20,
+      "tpa": 48,
+      "tpm": 22
+    },
+    "15": {
+      "drb": 28,
+      "fga": 86,
+      "fgm": 43,
+      "fta": 39,
+      "ftm": 30,
+      "orb": 13,
+      "tov": 15,
+      "tpa": 41,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-11-19T00:00:00Z",
+  "verified": true
+}

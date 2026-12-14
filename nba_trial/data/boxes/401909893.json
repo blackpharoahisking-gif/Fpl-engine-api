@@ -1,0 +1,39 @@
+{
+  "away": "Cleveland Cavaliers",
+  "away_id": "5",
+  "away_score": 111,
+  "fetched_at_utc": "2026-12-14T11:38:16.612593Z",
+  "game_id": "401909893",
+  "home": "Atlanta Hawks",
+  "home_id": "1",
+  "home_score": 114,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "74dc06ca0ab52dc9cf8085aa1a4e86f52213bb03bc1518325c806a2804c82048",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909893",
+  "team_stats": {
+    "1": {
+      "drb": 38,
+      "fga": 95,
+      "fgm": 42,
+      "fta": 18,
+      "ftm": 13,
+      "orb": 15,
+      "tov": 11,
+      "tpa": 43,
+      "tpm": 17
+    },
+    "5": {
+      "drb": 36,
+      "fga": 87,
+      "fgm": 38,
+      "fta": 29,
+      "ftm": 22,
+      "orb": 9,
+      "tov": 9,
+      "tpa": 42,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-10-30T00:00:00Z",
+  "verified": true
+}

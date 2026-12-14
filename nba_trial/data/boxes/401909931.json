@@ -1,0 +1,39 @@
+{
+  "away": "Toronto Raptors",
+  "away_id": "28",
+  "away_score": 109,
+  "fetched_at_utc": "2026-12-14T11:38:26.117257Z",
+  "game_id": "401909931",
+  "home": "Denver Nuggets",
+  "home_id": "7",
+  "home_score": 128,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "cdc096bce241fac9c30b1257c6dc4cf4d891d2274c2cb01f9707334c4f3de6fd",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909931",
+  "team_stats": {
+    "28": {
+      "drb": 18,
+      "fga": 85,
+      "fgm": 41,
+      "fta": 22,
+      "ftm": 15,
+      "orb": 11,
+      "tov": 15,
+      "tpa": 34,
+      "tpm": 12
+    },
+    "7": {
+      "drb": 29,
+      "fga": 78,
+      "fgm": 48,
+      "fta": 27,
+      "ftm": 23,
+      "orb": 7,
+      "tov": 15,
+      "tpa": 23,
+      "tpm": 9
+    }
+  },
+  "tipoff_utc": "2026-11-05T02:00:00Z",
+  "verified": true
+}

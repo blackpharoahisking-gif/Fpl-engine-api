@@ -1,0 +1,39 @@
+{
+  "away": "Oklahoma City Thunder",
+  "away_id": "25",
+  "away_score": 112,
+  "fetched_at_utc": "2026-12-14T11:38:38.770647Z",
+  "game_id": "401909304",
+  "home": "LA Clippers",
+  "home_id": "12",
+  "home_score": 113,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "7af43c93b7a2cb169e1b4463b49edbf6897bc2abc68aa0aa9a4eed4685b66d12",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909304",
+  "team_stats": {
+    "12": {
+      "drb": 30,
+      "fga": 88,
+      "fgm": 40,
+      "fta": 21,
+      "ftm": 17,
+      "orb": 10,
+      "tov": 11,
+      "tpa": 41,
+      "tpm": 16
+    },
+    "25": {
+      "drb": 34,
+      "fga": 94,
+      "fgm": 44,
+      "fta": 19,
+      "ftm": 13,
+      "orb": 11,
+      "tov": 12,
+      "tpa": 35,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-11-14T03:30:00Z",
+  "verified": true
+}

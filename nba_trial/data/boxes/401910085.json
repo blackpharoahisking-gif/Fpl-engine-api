@@ -1,0 +1,39 @@
+{
+  "away": "Indiana Pacers",
+  "away_id": "11",
+  "away_score": 127,
+  "fetched_at_utc": "2026-12-14T11:39:07.919299Z",
+  "game_id": "401910085",
+  "home": "Atlanta Hawks",
+  "home_id": "1",
+  "home_score": 119,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8eae80522b204537580688502ba86499ed3e9797ec47286459094f56c7b6acef",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910085",
+  "team_stats": {
+    "1": {
+      "drb": 27,
+      "fga": 89,
+      "fgm": 46,
+      "fta": 24,
+      "ftm": 17,
+      "orb": 9,
+      "tov": 15,
+      "tpa": 35,
+      "tpm": 10
+    },
+    "11": {
+      "drb": 27,
+      "fga": 81,
+      "fgm": 45,
+      "fta": 27,
+      "ftm": 22,
+      "orb": 10,
+      "tov": 15,
+      "tpa": 37,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-12-03T01:00:00Z",
+  "verified": true
+}

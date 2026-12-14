@@ -1,0 +1,39 @@
+{
+  "away": "Atlanta Hawks",
+  "away_id": "1",
+  "away_score": 121,
+  "fetched_at_utc": "2026-12-14T11:39:16.185405Z",
+  "game_id": "401910097",
+  "home": "Portland Trail Blazers",
+  "home_id": "22",
+  "home_score": 114,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "f47a42a0d921c49f3379c558e63e0e3ca5cbcd26d185e97c6fedeb360d170900",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910097",
+  "team_stats": {
+    "1": {
+      "drb": 35,
+      "fga": 93,
+      "fgm": 42,
+      "fta": 26,
+      "ftm": 21,
+      "orb": 13,
+      "tov": 12,
+      "tpa": 40,
+      "tpm": 16
+    },
+    "22": {
+      "drb": 31,
+      "fga": 90,
+      "fgm": 43,
+      "fta": 13,
+      "ftm": 9,
+      "orb": 11,
+      "tov": 17,
+      "tpa": 46,
+      "tpm": 19
+    }
+  },
+  "tipoff_utc": "2026-12-13T03:00:00Z",
+  "verified": true
+}

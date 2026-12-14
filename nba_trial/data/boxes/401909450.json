@@ -1,0 +1,39 @@
+{
+  "away": "Philadelphia 76ers",
+  "away_id": "20",
+  "away_score": 98,
+  "fetched_at_utc": "2026-12-14T11:39:09.404247Z",
+  "game_id": "401909450",
+  "home": "Atlanta Hawks",
+  "home_id": "1",
+  "home_score": 107,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "00a29d10ac54ac964e951f5696c8c906ab3455df76d86b09370371a22036bec0",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909450",
+  "team_stats": {
+    "1": {
+      "drb": 39,
+      "fga": 81,
+      "fgm": 42,
+      "fta": 19,
+      "ftm": 15,
+      "orb": 10,
+      "tov": 14,
+      "tpa": 29,
+      "tpm": 8
+    },
+    "20": {
+      "drb": 25,
+      "fga": 85,
+      "fgm": 33,
+      "fta": 25,
+      "ftm": 22,
+      "orb": 7,
+      "tov": 8,
+      "tpa": 33,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-12-05T00:00:00Z",
+  "verified": true
+}

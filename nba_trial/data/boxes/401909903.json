@@ -1,0 +1,39 @@
+{
+  "away": "Boston Celtics",
+  "away_id": "2",
+  "away_score": 108,
+  "fetched_at_utc": "2026-12-14T11:38:20.415805Z",
+  "game_id": "401909903",
+  "home": "Orlando Magic",
+  "home_id": "19",
+  "home_score": 97,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8fce6bb235cccc3c5534834ff860fdeae7124d598e7e0256f82796f3e100d3ec",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909903",
+  "team_stats": {
+    "19": {
+      "drb": 30,
+      "fga": 81,
+      "fgm": 34,
+      "fta": 19,
+      "ftm": 15,
+      "orb": 13,
+      "tov": 16,
+      "tpa": 39,
+      "tpm": 14
+    },
+    "2": {
+      "drb": 27,
+      "fga": 84,
+      "fgm": 37,
+      "fta": 26,
+      "ftm": 22,
+      "orb": 14,
+      "tov": 12,
+      "tpa": 44,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-11-01T20:30:00Z",
+  "verified": true
+}

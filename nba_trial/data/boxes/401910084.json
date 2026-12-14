@@ -1,0 +1,39 @@
+{
+  "away": "Minnesota Timberwolves",
+  "away_id": "16",
+  "away_score": 124,
+  "fetched_at_utc": "2026-12-14T11:39:08.624348Z",
+  "game_id": "401910084",
+  "home": "LA Clippers",
+  "home_id": "12",
+  "home_score": 122,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "1657e9c11e243b49ee4c21a6b7e37521773374289a528e647438bd497156c782",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910084",
+  "team_stats": {
+    "12": {
+      "drb": 38,
+      "fga": 86,
+      "fgm": 39,
+      "fta": 30,
+      "ftm": 28,
+      "orb": 11,
+      "tov": 15,
+      "tpa": 33,
+      "tpm": 16
+    },
+    "16": {
+      "drb": 34,
+      "fga": 89,
+      "fgm": 42,
+      "fta": 31,
+      "ftm": 25,
+      "orb": 12,
+      "tov": 13,
+      "tpa": 32,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-12-03T03:30:00Z",
+  "verified": true
+}

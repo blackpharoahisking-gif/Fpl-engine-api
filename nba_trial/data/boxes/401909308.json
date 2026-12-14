@@ -1,0 +1,39 @@
+{
+  "away": "Toronto Raptors",
+  "away_id": "28",
+  "away_score": 105,
+  "fetched_at_utc": "2026-12-14T11:38:48.879143Z",
+  "game_id": "401909308",
+  "home": "Detroit Pistons",
+  "home_id": "8",
+  "home_score": 102,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "b1da0f4ca25407e2449ac29ee1ecdddc284cb3178777c816c85b3e705bfa8e5b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909308",
+  "team_stats": {
+    "28": {
+      "drb": 30,
+      "fga": 77,
+      "fgm": 42,
+      "fta": 14,
+      "ftm": 12,
+      "orb": 10,
+      "tov": 12,
+      "tpa": 28,
+      "tpm": 9
+    },
+    "8": {
+      "drb": 23,
+      "fga": 81,
+      "fgm": 37,
+      "fta": 21,
+      "ftm": 16,
+      "orb": 10,
+      "tov": 11,
+      "tpa": 33,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-11-21T00:30:00Z",
+  "verified": true
+}

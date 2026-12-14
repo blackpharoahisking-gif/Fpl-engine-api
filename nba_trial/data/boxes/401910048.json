@@ -1,0 +1,39 @@
+{
+  "away": "Indiana Pacers",
+  "away_id": "11",
+  "away_score": 107,
+  "fetched_at_utc": "2026-12-14T11:39:00.477926Z",
+  "game_id": "401910048",
+  "home": "Chicago Bulls",
+  "home_id": "4",
+  "home_score": 108,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "4603677c85721a8bf70b8f86955f7003a0caee4fd205417e9ce8a15e33814794",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910048",
+  "team_stats": {
+    "11": {
+      "drb": 30,
+      "fga": 87,
+      "fgm": 38,
+      "fta": 24,
+      "ftm": 21,
+      "orb": 12,
+      "tov": 11,
+      "tpa": 29,
+      "tpm": 10
+    },
+    "4": {
+      "drb": 33,
+      "fga": 83,
+      "fgm": 38,
+      "fta": 22,
+      "ftm": 20,
+      "orb": 8,
+      "tov": 13,
+      "tpa": 37,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-11-29T01:00:00Z",
+  "verified": true
+}

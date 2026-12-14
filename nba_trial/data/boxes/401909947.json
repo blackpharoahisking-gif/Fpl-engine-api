@@ -1,0 +1,39 @@
+{
+  "away": "Utah Jazz",
+  "away_id": "26",
+  "away_score": 100,
+  "fetched_at_utc": "2026-12-14T11:38:30.540556Z",
+  "game_id": "401909947",
+  "home": "Minnesota Timberwolves",
+  "home_id": "16",
+  "home_score": 115,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8761930c27f512dda0bf99f49a34c87a90e1104ba938a2a9e13c99a27780e411",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909947",
+  "team_stats": {
+    "16": {
+      "drb": 35,
+      "fga": 77,
+      "fgm": 38,
+      "fta": 32,
+      "ftm": 27,
+      "orb": 10,
+      "tov": 22,
+      "tpa": 32,
+      "tpm": 12
+    },
+    "26": {
+      "drb": 26,
+      "fga": 87,
+      "fgm": 37,
+      "fta": 24,
+      "ftm": 19,
+      "orb": 11,
+      "tov": 13,
+      "tpa": 24,
+      "tpm": 7
+    }
+  },
+  "tipoff_utc": "2026-11-09T00:00:00Z",
+  "verified": true
+}

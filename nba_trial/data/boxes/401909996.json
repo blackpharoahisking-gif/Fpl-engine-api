@@ -1,0 +1,39 @@
+{
+  "away": "Memphis Grizzlies",
+  "away_id": "29",
+  "away_score": 136,
+  "fetched_at_utc": "2026-12-14T11:38:42.325620Z",
+  "game_id": "401909996",
+  "home": "Washington Wizards",
+  "home_id": "27",
+  "home_score": 120,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "43621ffce3ead6968f90106fc2a7bfa631ecf9bc4f65b1aa5461d20441eac73b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909996",
+  "team_stats": {
+    "27": {
+      "drb": 20,
+      "fga": 85,
+      "fgm": 40,
+      "fta": 36,
+      "ftm": 29,
+      "orb": 11,
+      "tov": 12,
+      "tpa": 32,
+      "tpm": 11
+    },
+    "29": {
+      "drb": 33,
+      "fga": 95,
+      "fgm": 53,
+      "fta": 17,
+      "ftm": 14,
+      "orb": 15,
+      "tov": 18,
+      "tpa": 37,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-11-17T00:00:00Z",
+  "verified": true
+}

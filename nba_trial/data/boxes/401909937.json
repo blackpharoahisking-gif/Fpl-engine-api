@@ -1,0 +1,39 @@
+{
+  "away": "Miami Heat",
+  "away_id": "14",
+  "away_score": 100,
+  "fetched_at_utc": "2026-12-14T11:38:27.122446Z",
+  "game_id": "401909937",
+  "home": "Golden State Warriors",
+  "home_id": "9",
+  "home_score": 120,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "df70cfb8719498e63adfb4750d299da3776e5e33576a0856fd992bbe1159ee5b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909937",
+  "team_stats": {
+    "14": {
+      "drb": 30,
+      "fga": 86,
+      "fgm": 35,
+      "fta": 23,
+      "ftm": 17,
+      "orb": 9,
+      "tov": 19,
+      "tpa": 44,
+      "tpm": 13
+    },
+    "9": {
+      "drb": 37,
+      "fga": 80,
+      "fgm": 42,
+      "fta": 25,
+      "ftm": 20,
+      "orb": 7,
+      "tov": 18,
+      "tpa": 41,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-11-06T03:00:00Z",
+  "verified": true
+}

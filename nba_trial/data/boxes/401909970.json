@@ -1,0 +1,39 @@
+{
+  "away": "Denver Nuggets",
+  "away_id": "7",
+  "away_score": 123,
+  "fetched_at_utc": "2026-12-14T11:38:34.734381Z",
+  "game_id": "401909970",
+  "home": "Memphis Grizzlies",
+  "home_id": "29",
+  "home_score": 118,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "3a5dfdd67d6904d5931a3c5e3f3e63aa3a9f2f4960d387b254fb6541e3570aa4",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909970",
+  "team_stats": {
+    "29": {
+      "drb": 30,
+      "fga": 88,
+      "fgm": 41,
+      "fta": 21,
+      "ftm": 19,
+      "orb": 11,
+      "tov": 11,
+      "tpa": 41,
+      "tpm": 17
+    },
+    "7": {
+      "drb": 26,
+      "fga": 98,
+      "fgm": 49,
+      "fta": 16,
+      "ftm": 11,
+      "orb": 11,
+      "tov": 4,
+      "tpa": 38,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-11-12T01:00:00Z",
+  "verified": true
+}

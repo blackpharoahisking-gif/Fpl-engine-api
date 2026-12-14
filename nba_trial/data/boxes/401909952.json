@@ -1,0 +1,39 @@
+{
+  "away": "Los Angeles Lakers",
+  "away_id": "13",
+  "away_score": 124,
+  "fetched_at_utc": "2026-12-14T11:38:31.446506Z",
+  "game_id": "401909952",
+  "home": "Atlanta Hawks",
+  "home_id": "1",
+  "home_score": 114,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "b43548ddf05a1f65c6eb5d6f119e7007b420a0fba5cf5b3504efea84b0f67145",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909952",
+  "team_stats": {
+    "1": {
+      "drb": 28,
+      "fga": 88,
+      "fgm": 40,
+      "fta": 23,
+      "ftm": 17,
+      "orb": 12,
+      "tov": 19,
+      "tpa": 44,
+      "tpm": 17
+    },
+    "13": {
+      "drb": 32,
+      "fga": 85,
+      "fgm": 45,
+      "fta": 23,
+      "ftm": 19,
+      "orb": 8,
+      "tov": 15,
+      "tpa": 35,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-11-10T00:00:00Z",
+  "verified": true
+}

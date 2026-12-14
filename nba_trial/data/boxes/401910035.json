@@ -1,0 +1,39 @@
+{
+  "away": "Boston Celtics",
+  "away_id": "2",
+  "away_score": 87,
+  "fetched_at_utc": "2026-12-14T11:38:52.604818Z",
+  "game_id": "401910035",
+  "home": "Golden State Warriors",
+  "home_id": "9",
+  "home_score": 88,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "f1628fd80d6dd2c1677e6eccc7a9333df1c144f9c5450d9822595c5cd4a34476",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910035",
+  "team_stats": {
+    "2": {
+      "drb": 26,
+      "fga": 83,
+      "fgm": 32,
+      "fta": 12,
+      "ftm": 9,
+      "orb": 15,
+      "tov": 14,
+      "tpa": 47,
+      "tpm": 14
+    },
+    "9": {
+      "drb": 26,
+      "fga": 83,
+      "fgm": 33,
+      "fta": 10,
+      "ftm": 8,
+      "orb": 19,
+      "tov": 19,
+      "tpa": 45,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-11-23T01:30:00Z",
+  "verified": true
+}

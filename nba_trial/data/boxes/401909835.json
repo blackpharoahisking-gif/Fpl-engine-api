@@ -1,0 +1,39 @@
+{
+  "away": "Milwaukee Bucks",
+  "away_id": "15",
+  "away_score": 116,
+  "fetched_at_utc": "2026-12-14T11:38:04.510313Z",
+  "game_id": "401909835",
+  "home": "Washington Wizards",
+  "home_id": "27",
+  "home_score": 128,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "d726f6480a76c02e737b5ed33ad7a5797fd6f1bd26c64e7cef72aac4aee7458f",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909835",
+  "team_stats": {
+    "15": {
+      "drb": 28,
+      "fga": 91,
+      "fgm": 41,
+      "fta": 23,
+      "ftm": 19,
+      "orb": 13,
+      "tov": 16,
+      "tpa": 41,
+      "tpm": 15
+    },
+    "27": {
+      "drb": 32,
+      "fga": 86,
+      "fgm": 45,
+      "fta": 41,
+      "ftm": 32,
+      "orb": 12,
+      "tov": 11,
+      "tpa": 28,
+      "tpm": 6
+    }
+  },
+  "tipoff_utc": "2026-10-21T23:00:00Z",
+  "verified": true
+}

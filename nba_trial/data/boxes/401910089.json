@@ -1,0 +1,39 @@
+{
+  "away": "Utah Jazz",
+  "away_id": "26",
+  "away_score": 109,
+  "fetched_at_utc": "2026-12-14T11:39:09.276494Z",
+  "game_id": "401910089",
+  "home": "Portland Trail Blazers",
+  "home_id": "22",
+  "home_score": 118,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "c27a8ef237873e0ee014ca5f279bf8ad9a6018d200255e8fa9db64e96083c37b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910089",
+  "team_stats": {
+    "22": {
+      "drb": 33,
+      "fga": 90,
+      "fgm": 40,
+      "fta": 25,
+      "ftm": 22,
+      "orb": 19,
+      "tov": 21,
+      "tpa": 42,
+      "tpm": 16
+    },
+    "26": {
+      "drb": 27,
+      "fga": 81,
+      "fgm": 35,
+      "fta": 37,
+      "ftm": 31,
+      "orb": 7,
+      "tov": 16,
+      "tpa": 29,
+      "tpm": 8
+    }
+  },
+  "tipoff_utc": "2026-12-04T03:00:00Z",
+  "verified": true
+}

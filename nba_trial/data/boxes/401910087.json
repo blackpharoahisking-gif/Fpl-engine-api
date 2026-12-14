@@ -1,0 +1,39 @@
+{
+  "away": "Cleveland Cavaliers",
+  "away_id": "5",
+  "away_score": 116,
+  "fetched_at_utc": "2026-12-14T11:39:09.057680Z",
+  "game_id": "401910087",
+  "home": "Chicago Bulls",
+  "home_id": "4",
+  "home_score": 104,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "185c3a372f4c419ba80e5814193057366c46109a7deab8dd21905bfe93be1bc4",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910087",
+  "team_stats": {
+    "4": {
+      "drb": 34,
+      "fga": 85,
+      "fgm": 34,
+      "fta": 26,
+      "ftm": 20,
+      "orb": 15,
+      "tov": 20,
+      "tpa": 43,
+      "tpm": 16
+    },
+    "5": {
+      "drb": 32,
+      "fga": 94,
+      "fgm": 40,
+      "fta": 30,
+      "ftm": 24,
+      "orb": 14,
+      "tov": 12,
+      "tpa": 37,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-12-04T01:00:00Z",
+  "verified": true
+}

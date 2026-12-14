@@ -1,0 +1,39 @@
+{
+  "away": "Orlando Magic",
+  "away_id": "19",
+  "away_score": 121,
+  "fetched_at_utc": "2026-12-14T11:38:17.972274Z",
+  "game_id": "401909281",
+  "home": "Toronto Raptors",
+  "home_id": "28",
+  "home_score": 114,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "d4f6328e3bc0dfa8944778bc92fb53a67ca0a73dff9c47e6f6c95a06a5693f03",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909281",
+  "team_stats": {
+    "19": {
+      "drb": 23,
+      "fga": 74,
+      "fgm": 39,
+      "fta": 29,
+      "ftm": 25,
+      "orb": 9,
+      "tov": 13,
+      "tpa": 34,
+      "tpm": 18
+    },
+    "28": {
+      "drb": 23,
+      "fga": 91,
+      "fgm": 46,
+      "fta": 15,
+      "ftm": 11,
+      "orb": 15,
+      "tov": 11,
+      "tpa": 27,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-10-30T23:30:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Chicago Bulls",
+  "away_id": "4",
+  "away_score": 137,
+  "fetched_at_utc": "2026-12-14T11:38:45.612120Z",
+  "game_id": "401910011",
+  "home": "Brooklyn Nets",
+  "home_id": "17",
+  "home_score": 107,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "0dc276d0245beec50004cdcaba4e1e24399c52c3c03f29057dc21ba84c69fa73",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910011",
+  "team_stats": {
+    "17": {
+      "drb": 20,
+      "fga": 81,
+      "fgm": 39,
+      "fta": 19,
+      "ftm": 14,
+      "orb": 9,
+      "tov": 20,
+      "tpa": 41,
+      "tpm": 15
+    },
+    "4": {
+      "drb": 28,
+      "fga": 99,
+      "fgm": 53,
+      "fta": 12,
+      "ftm": 10,
+      "orb": 18,
+      "tov": 14,
+      "tpa": 46,
+      "tpm": 21
+    }
+  },
+  "tipoff_utc": "2026-11-19T00:30:00Z",
+  "verified": true
+}

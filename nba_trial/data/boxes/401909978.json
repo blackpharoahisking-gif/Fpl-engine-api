@@ -1,0 +1,39 @@
+{
+  "away": "Dallas Mavericks",
+  "away_id": "6",
+  "away_score": 94,
+  "fetched_at_utc": "2026-12-14T11:38:36.565429Z",
+  "game_id": "401909978",
+  "home": "Minnesota Timberwolves",
+  "home_id": "16",
+  "home_score": 133,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8257a02435261bc8807d4fbc148bd95ced216d8ca6c165a5ad62fe9415f18bdb",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909978",
+  "team_stats": {
+    "16": {
+      "drb": 42,
+      "fga": 90,
+      "fgm": 52,
+      "fta": 19,
+      "ftm": 14,
+      "orb": 8,
+      "tov": 17,
+      "tpa": 32,
+      "tpm": 15
+    },
+    "6": {
+      "drb": 24,
+      "fga": 94,
+      "fgm": 35,
+      "fta": 14,
+      "ftm": 11,
+      "orb": 14,
+      "tov": 19,
+      "tpa": 48,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-11-13T01:00:00Z",
+  "verified": true
+}

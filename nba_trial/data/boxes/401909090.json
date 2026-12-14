@@ -1,0 +1,39 @@
+{
+  "away": "Oklahoma City Thunder",
+  "away_id": "25",
+  "away_score": 116,
+  "fetched_at_utc": "2026-12-14T11:38:04.168530Z",
+  "game_id": "401909090",
+  "home": "San Antonio Spurs",
+  "home_id": "24",
+  "home_score": 104,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "f90c9b437074bd83a571e2a9000c0f26b7a9956d3d93145407d9c3e76283a0eb",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909090",
+  "team_stats": {
+    "24": {
+      "drb": 35,
+      "fga": 93,
+      "fgm": 36,
+      "fta": 25,
+      "ftm": 22,
+      "orb": 10,
+      "tov": 13,
+      "tpa": 37,
+      "tpm": 10
+    },
+    "25": {
+      "drb": 37,
+      "fga": 95,
+      "fgm": 43,
+      "fta": 20,
+      "ftm": 16,
+      "orb": 10,
+      "tov": 10,
+      "tpa": 31,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-10-21T01:50:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Golden State Warriors",
+  "away_id": "9",
+  "away_score": 85,
+  "fetched_at_utc": "2026-12-14T11:38:38.396748Z",
+  "game_id": "401909302",
+  "home": "San Antonio Spurs",
+  "home_id": "24",
+  "home_score": 123,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "a8913f4debbd08363b73288f5b1fb8b41d0c8081f57eefcf2ab96321a24ca926",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909302",
+  "team_stats": {
+    "24": {
+      "drb": 45,
+      "fga": 95,
+      "fgm": 46,
+      "fta": 23,
+      "ftm": 17,
+      "orb": 15,
+      "tov": 9,
+      "tpa": 43,
+      "tpm": 14
+    },
+    "9": {
+      "drb": 33,
+      "fga": 93,
+      "fgm": 31,
+      "fta": 11,
+      "ftm": 8,
+      "orb": 10,
+      "tov": 13,
+      "tpa": 41,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-11-14T02:30:00Z",
+  "verified": true
+}

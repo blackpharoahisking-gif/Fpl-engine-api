@@ -1,0 +1,39 @@
+{
+  "away": "Orlando Magic",
+  "away_id": "19",
+  "away_score": 119,
+  "fetched_at_utc": "2026-12-14T11:38:29.505801Z",
+  "game_id": "401909942",
+  "home": "Golden State Warriors",
+  "home_id": "9",
+  "home_score": 126,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "16221f0d9ae595ca22a284a283d5b6bbb5d7044cdc97db7caea3c01e202a9b8a",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909942",
+  "team_stats": {
+    "19": {
+      "drb": 33,
+      "fga": 113,
+      "fgm": 43,
+      "fta": 21,
+      "ftm": 15,
+      "orb": 24,
+      "tov": 14,
+      "tpa": 54,
+      "tpm": 18
+    },
+    "9": {
+      "drb": 39,
+      "fga": 80,
+      "fgm": 43,
+      "fta": 31,
+      "ftm": 25,
+      "orb": 3,
+      "tov": 18,
+      "tpa": 32,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-11-08T01:30:00Z",
+  "verified": true
+}

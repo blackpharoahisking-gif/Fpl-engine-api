@@ -1,0 +1,39 @@
+{
+  "away": "Memphis Grizzlies",
+  "away_id": "29",
+  "away_score": 117,
+  "fetched_at_utc": "2026-12-14T11:38:52.837360Z",
+  "game_id": "401910036",
+  "home": "Charlotte Hornets",
+  "home_id": "30",
+  "home_score": 111,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "005d52abe0077fe7ed2c56edcd771fee5369e3f13ed8dde5e14337a8cdcb2d96",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910036",
+  "team_stats": {
+    "29": {
+      "drb": 32,
+      "fga": 81,
+      "fgm": 39,
+      "fta": 24,
+      "ftm": 24,
+      "orb": 12,
+      "tov": 16,
+      "tpa": 39,
+      "tpm": 15
+    },
+    "30": {
+      "drb": 25,
+      "fga": 92,
+      "fgm": 37,
+      "fta": 19,
+      "ftm": 17,
+      "orb": 14,
+      "tov": 13,
+      "tpa": 45,
+      "tpm": 20
+    }
+  },
+  "tipoff_utc": "2026-11-24T00:00:00Z",
+  "verified": true
+}

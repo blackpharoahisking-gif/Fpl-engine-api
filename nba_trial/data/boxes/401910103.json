@@ -1,0 +1,39 @@
+{
+  "away": "New Orleans Pelicans",
+  "away_id": "3",
+  "away_score": 122,
+  "fetched_at_utc": "2026-12-14T11:39:17.398602Z",
+  "game_id": "401910103",
+  "home": "Sacramento Kings",
+  "home_id": "23",
+  "home_score": 110,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "b814eec382e03e2bf06d3442674b39a0f2c768389dd24229b2d60e6683c64654",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910103",
+  "team_stats": {
+    "23": {
+      "drb": 35,
+      "fga": 86,
+      "fgm": 36,
+      "fta": 29,
+      "ftm": 23,
+      "orb": 9,
+      "tov": 18,
+      "tpa": 33,
+      "tpm": 15
+    },
+    "3": {
+      "drb": 41,
+      "fga": 87,
+      "fgm": 43,
+      "fta": 34,
+      "ftm": 26,
+      "orb": 8,
+      "tov": 14,
+      "tpa": 22,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-12-14T02:00:00Z",
+  "verified": true
+}

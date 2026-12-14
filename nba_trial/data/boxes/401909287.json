@@ -1,0 +1,39 @@
+{
+  "away": "Washington Wizards",
+  "away_id": "27",
+  "away_score": 132,
+  "fetched_at_utc": "2026-12-14T11:38:27.250396Z",
+  "game_id": "401909287",
+  "home": "Atlanta Hawks",
+  "home_id": "1",
+  "home_score": 139,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "84dc8f6290211e75bef3d1c6d75371f218dc595e2594a1f9cdafe64d754c9a99",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909287",
+  "team_stats": {
+    "1": {
+      "drb": 29,
+      "fga": 98,
+      "fgm": 52,
+      "fta": 20,
+      "ftm": 19,
+      "orb": 14,
+      "tov": 16,
+      "tpa": 37,
+      "tpm": 16
+    },
+    "27": {
+      "drb": 27,
+      "fga": 91,
+      "fgm": 46,
+      "fta": 24,
+      "ftm": 22,
+      "orb": 14,
+      "tov": 16,
+      "tpa": 34,
+      "tpm": 18
+    }
+  },
+  "tipoff_utc": "2026-11-07T00:00:00Z",
+  "verified": true
+}

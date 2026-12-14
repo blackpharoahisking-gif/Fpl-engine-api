@@ -1,0 +1,39 @@
+{
+  "away": "Portland Trail Blazers",
+  "away_id": "22",
+  "away_score": 136,
+  "fetched_at_utc": "2026-12-14T11:38:14.078963Z",
+  "game_id": "401909880",
+  "home": "Los Angeles Lakers",
+  "home_id": "13",
+  "home_score": 129,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "bc5c602999f22b1dc4c05d8ae5c69b196c4e34ee66704cd6baebff8a2e5f802d",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909880",
+  "team_stats": {
+    "13": {
+      "drb": 25,
+      "fga": 80,
+      "fgm": 45,
+      "fta": 30,
+      "ftm": 22,
+      "orb": 6,
+      "tov": 15,
+      "tpa": 43,
+      "tpm": 17
+    },
+    "22": {
+      "drb": 31,
+      "fga": 78,
+      "fgm": 46,
+      "fta": 41,
+      "ftm": 26,
+      "orb": 7,
+      "tov": 14,
+      "tpa": 36,
+      "tpm": 18
+    }
+  },
+  "tipoff_utc": "2026-10-28T03:00:00Z",
+  "verified": true
+}

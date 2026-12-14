@@ -1,0 +1,39 @@
+{
+  "away": "Phoenix Suns",
+  "away_id": "21",
+  "away_score": 104,
+  "fetched_at_utc": "2026-12-14T11:38:56.852302Z",
+  "game_id": "401909323",
+  "home": "Houston Rockets",
+  "home_id": "10",
+  "home_score": 116,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "906d926864d27c2670aa96115fb31c9e0f40feac3118187413f220a570639872",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909323",
+  "team_stats": {
+    "10": {
+      "drb": 31,
+      "fga": 90,
+      "fgm": 44,
+      "fta": 30,
+      "ftm": 16,
+      "orb": 20,
+      "tov": 12,
+      "tpa": 36,
+      "tpm": 12
+    },
+    "21": {
+      "drb": 25,
+      "fga": 91,
+      "fgm": 38,
+      "fta": 28,
+      "ftm": 23,
+      "orb": 13,
+      "tov": 8,
+      "tpa": 32,
+      "tpm": 5
+    }
+  },
+  "tipoff_utc": "2026-11-26T01:30:00Z",
+  "verified": true
+}

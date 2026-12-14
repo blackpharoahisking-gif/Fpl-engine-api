@@ -1,0 +1,39 @@
+{
+  "away": "New York Knicks",
+  "away_id": "18",
+  "away_score": 103,
+  "fetched_at_utc": "2026-12-14T11:38:06.468025Z",
+  "game_id": "401909095",
+  "home": "Boston Celtics",
+  "home_id": "2",
+  "home_score": 107,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "d661d324a17ca1a928c968a22cdb8417353ec3a8217270f88bb43f456c5e9c80",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909095",
+  "team_stats": {
+    "18": {
+      "drb": 32,
+      "fga": 80,
+      "fgm": 36,
+      "fta": 21,
+      "ftm": 15,
+      "orb": 12,
+      "tov": 16,
+      "tpa": 40,
+      "tpm": 16
+    },
+    "2": {
+      "drb": 27,
+      "fga": 87,
+      "fgm": 40,
+      "fta": 16,
+      "ftm": 12,
+      "orb": 10,
+      "tov": 10,
+      "tpa": 39,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-10-23T23:00:00Z",
+  "verified": true
+}

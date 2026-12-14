@@ -1,0 +1,39 @@
+{
+  "away": "Charlotte Hornets",
+  "away_id": "30",
+  "away_score": 79,
+  "fetched_at_utc": "2026-12-14T11:38:17.363057Z",
+  "game_id": "401909277",
+  "home": "Washington Wizards",
+  "home_id": "27",
+  "home_score": 95,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "49de828e28c763102de70c5f3e15ade75680f71ced38d01263d2f159240379fd",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909277",
+  "team_stats": {
+    "27": {
+      "drb": 44,
+      "fga": 72,
+      "fgm": 28,
+      "fta": 35,
+      "ftm": 29,
+      "orb": 8,
+      "tov": 14,
+      "tpa": 30,
+      "tpm": 10
+    },
+    "30": {
+      "drb": 37,
+      "fga": 101,
+      "fgm": 30,
+      "fta": 12,
+      "ftm": 7,
+      "orb": 18,
+      "tov": 11,
+      "tpa": 56,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-10-30T23:00:00Z",
+  "verified": true
+}

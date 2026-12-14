@@ -1,0 +1,39 @@
+{
+  "away": "Denver Nuggets",
+  "away_id": "7",
+  "away_score": 103,
+  "fetched_at_utc": "2026-12-14T11:39:06.667999Z",
+  "game_id": "401910077",
+  "home": "Philadelphia 76ers",
+  "home_id": "20",
+  "home_score": 119,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "691da4e1d6de158f50e8badb9cb47416f85df734b106cbb527bc1c82b4bf2877",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910077",
+  "team_stats": {
+    "20": {
+      "drb": 36,
+      "fga": 104,
+      "fgm": 44,
+      "fta": 18,
+      "ftm": 17,
+      "orb": 19,
+      "tov": 9,
+      "tpa": 41,
+      "tpm": 14
+    },
+    "7": {
+      "drb": 33,
+      "fga": 83,
+      "fgm": 38,
+      "fta": 15,
+      "ftm": 14,
+      "orb": 5,
+      "tov": 16,
+      "tpa": 33,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-03T00:00:00Z",
+  "verified": true
+}

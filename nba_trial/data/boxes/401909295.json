@@ -1,0 +1,39 @@
+{
+  "away": "San Antonio Spurs",
+  "away_id": "24",
+  "away_score": 124,
+  "fetched_at_utc": "2026-12-14T11:38:28.726149Z",
+  "game_id": "401909295",
+  "home": "Sacramento Kings",
+  "home_id": "23",
+  "home_score": 109,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "c337db0553ea08ee3cf4ae808b0453e3c4324261aecd2ae4ef5ec5f1ebbce44e",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909295",
+  "team_stats": {
+    "23": {
+      "drb": 29,
+      "fga": 82,
+      "fgm": 40,
+      "fta": 19,
+      "ftm": 13,
+      "orb": 7,
+      "tov": 11,
+      "tpa": 35,
+      "tpm": 16
+    },
+    "24": {
+      "drb": 33,
+      "fga": 79,
+      "fgm": 38,
+      "fta": 42,
+      "ftm": 33,
+      "orb": 13,
+      "tov": 11,
+      "tpa": 30,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-11-07T03:00:00Z",
+  "verified": true
+}

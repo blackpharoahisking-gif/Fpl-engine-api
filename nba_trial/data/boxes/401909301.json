@@ -1,0 +1,39 @@
+{
+  "away": "Utah Jazz",
+  "away_id": "26",
+  "away_score": 118,
+  "fetched_at_utc": "2026-12-14T11:38:38.163221Z",
+  "game_id": "401909301",
+  "home": "Houston Rockets",
+  "home_id": "10",
+  "home_score": 125,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "2cb189076819636684e97c9494d91ae68fe242f351268e218a9ba28404ff8c1a",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909301",
+  "team_stats": {
+    "10": {
+      "drb": 29,
+      "fga": 91,
+      "fgm": 43,
+      "fta": 34,
+      "ftm": 27,
+      "orb": 18,
+      "tov": 8,
+      "tpa": 34,
+      "tpm": 12
+    },
+    "26": {
+      "drb": 28,
+      "fga": 89,
+      "fgm": 41,
+      "fta": 26,
+      "ftm": 21,
+      "orb": 13,
+      "tov": 10,
+      "tpa": 41,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-11-14T01:30:00Z",
+  "verified": true
+}

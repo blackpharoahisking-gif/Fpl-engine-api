@@ -1,0 +1,39 @@
+{
+  "away": "Miami Heat",
+  "away_id": "14",
+  "away_score": 110,
+  "fetched_at_utc": "2026-12-14T11:39:11.460554Z",
+  "game_id": "401937103",
+  "home": "Indiana Pacers",
+  "home_id": "11",
+  "home_score": 138,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "10373ef5aab83359bdcc04eae2c8d87ec82654ff0a9cb7e682f532d32440f20d",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937103",
+  "team_stats": {
+    "11": {
+      "drb": 32,
+      "fga": 80,
+      "fgm": 47,
+      "fta": 31,
+      "ftm": 24,
+      "orb": 10,
+      "tov": 16,
+      "tpa": 37,
+      "tpm": 20
+    },
+    "14": {
+      "drb": 23,
+      "fga": 89,
+      "fgm": 39,
+      "fta": 24,
+      "ftm": 21,
+      "orb": 15,
+      "tov": 15,
+      "tpa": 35,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-12-08T00:00:00Z",
+  "verified": true
+}

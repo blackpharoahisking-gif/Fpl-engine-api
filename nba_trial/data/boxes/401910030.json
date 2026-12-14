@@ -1,0 +1,39 @@
+{
+  "away": "Oklahoma City Thunder",
+  "away_id": "25",
+  "away_score": 113,
+  "fetched_at_utc": "2026-12-14T11:38:51.588549Z",
+  "game_id": "401910030",
+  "home": "Miami Heat",
+  "home_id": "14",
+  "home_score": 123,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "c1c11fb2ec810f0b6f6d6b34a137da90bf70aa8f10b1f48fb2489a15cb6aa0f3",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910030",
+  "team_stats": {
+    "14": {
+      "drb": 37,
+      "fga": 85,
+      "fgm": 45,
+      "fta": 21,
+      "ftm": 18,
+      "orb": 11,
+      "tov": 15,
+      "tpa": 38,
+      "tpm": 15
+    },
+    "25": {
+      "drb": 28,
+      "fga": 92,
+      "fgm": 42,
+      "fta": 19,
+      "ftm": 13,
+      "orb": 10,
+      "tov": 13,
+      "tpa": 35,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-11-22T23:00:00Z",
+  "verified": true
+}

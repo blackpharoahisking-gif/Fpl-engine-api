@@ -1,0 +1,39 @@
+{
+  "away": "Charlotte Hornets",
+  "away_id": "30",
+  "away_score": 89,
+  "fetched_at_utc": "2026-12-14T11:38:14.738598Z",
+  "game_id": "401909883",
+  "home": "Detroit Pistons",
+  "home_id": "8",
+  "home_score": 97,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "ff7417621028bbe18b970935818218bca334113586d854fe974d99608eae7694",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909883",
+  "team_stats": {
+    "30": {
+      "drb": 36,
+      "fga": 71,
+      "fgm": 31,
+      "fta": 19,
+      "ftm": 15,
+      "orb": 9,
+      "tov": 23,
+      "tpa": 35,
+      "tpm": 12
+    },
+    "8": {
+      "drb": 26,
+      "fga": 76,
+      "fgm": 34,
+      "fta": 20,
+      "ftm": 16,
+      "orb": 7,
+      "tov": 13,
+      "tpa": 33,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-10-28T23:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Minnesota Timberwolves",
+  "away_id": "16",
+  "away_score": 106,
+  "fetched_at_utc": "2026-12-14T11:39:14.621389Z",
+  "game_id": "401937116",
+  "home": "Sacramento Kings",
+  "home_id": "23",
+  "home_score": 109,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "c2aa6087b05f3d46e7943f13f2e9ea1314e0fded525a4c584ba33c5c750ebebf",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937116",
+  "team_stats": {
+    "16": {
+      "drb": 31,
+      "fga": 86,
+      "fgm": 35,
+      "fta": 33,
+      "ftm": 23,
+      "orb": 14,
+      "tov": 17,
+      "tpa": 40,
+      "tpm": 13
+    },
+    "23": {
+      "drb": 32,
+      "fga": 90,
+      "fgm": 38,
+      "fta": 27,
+      "ftm": 23,
+      "orb": 16,
+      "tov": 15,
+      "tpa": 32,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-12-11T03:00:00Z",
+  "verified": true
+}

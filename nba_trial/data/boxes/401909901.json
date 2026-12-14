@@ -1,0 +1,39 @@
+{
+  "away": "Minnesota Timberwolves",
+  "away_id": "16",
+  "away_score": 111,
+  "fetched_at_utc": "2026-12-14T11:38:20.116335Z",
+  "game_id": "401909901",
+  "home": "San Antonio Spurs",
+  "home_id": "24",
+  "home_score": 121,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "f47df9de3f08ffcef4531dd167e0e868e190d53ea5aef7186bc017b56aad94f7",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909901",
+  "team_stats": {
+    "16": {
+      "drb": 25,
+      "fga": 93,
+      "fgm": 40,
+      "fta": 26,
+      "ftm": 22,
+      "orb": 13,
+      "tov": 14,
+      "tpa": 33,
+      "tpm": 9
+    },
+    "24": {
+      "drb": 33,
+      "fga": 87,
+      "fgm": 43,
+      "fta": 31,
+      "ftm": 25,
+      "orb": 16,
+      "tov": 15,
+      "tpa": 27,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-11-01T00:00:00Z",
+  "verified": true
+}

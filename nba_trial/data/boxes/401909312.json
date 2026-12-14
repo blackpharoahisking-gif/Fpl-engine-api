@@ -1,0 +1,39 @@
+{
+  "away": "Houston Rockets",
+  "away_id": "10",
+  "away_score": 124,
+  "fetched_at_utc": "2026-12-14T11:38:49.811228Z",
+  "game_id": "401909312",
+  "home": "Denver Nuggets",
+  "home_id": "7",
+  "home_score": 133,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "acd9cae1a5a2eaad7dcab7245427082e321360cf9963b904234b2146a8687c28",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909312",
+  "team_stats": {
+    "10": {
+      "drb": 30,
+      "fga": 83,
+      "fgm": 46,
+      "fta": 35,
+      "ftm": 23,
+      "orb": 9,
+      "tov": 14,
+      "tpa": 27,
+      "tpm": 9
+    },
+    "7": {
+      "drb": 29,
+      "fga": 86,
+      "fgm": 47,
+      "fta": 28,
+      "ftm": 26,
+      "orb": 7,
+      "tov": 10,
+      "tpa": 30,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-11-21T03:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Oklahoma City Thunder",
+  "away_id": "25",
+  "away_score": 96,
+  "fetched_at_utc": "2026-12-14T11:38:16.109398Z",
+  "game_id": "401909891",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "home_score": 120,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "314bbb779190f7da02be9633866ce4ae226a514416c0142c7c74bb6d593af395",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909891",
+  "team_stats": {
+    "25": {
+      "drb": 31,
+      "fga": 87,
+      "fgm": 36,
+      "fta": 23,
+      "ftm": 19,
+      "orb": 12,
+      "tov": 13,
+      "tpa": 32,
+      "tpm": 5
+    },
+    "6": {
+      "drb": 34,
+      "fga": 97,
+      "fgm": 46,
+      "fta": 15,
+      "ftm": 12,
+      "orb": 15,
+      "tov": 9,
+      "tpa": 45,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-10-29T01:30:00Z",
+  "verified": true
+}

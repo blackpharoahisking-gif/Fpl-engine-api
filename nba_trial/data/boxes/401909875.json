@@ -1,0 +1,39 @@
+{
+  "away": "Memphis Grizzlies",
+  "away_id": "29",
+  "away_score": 110,
+  "fetched_at_utc": "2026-12-14T11:38:13.098217Z",
+  "game_id": "401909875",
+  "home": "Utah Jazz",
+  "home_id": "26",
+  "home_score": 105,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "2dc3e18626605a24b223ad9e38c8dd86a611e8345a81dbe469873e7a97ec0a40",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909875",
+  "team_stats": {
+    "26": {
+      "drb": 35,
+      "fga": 92,
+      "fgm": 38,
+      "fta": 25,
+      "ftm": 19,
+      "orb": 14,
+      "tov": 13,
+      "tpa": 33,
+      "tpm": 10
+    },
+    "29": {
+      "drb": 36,
+      "fga": 85,
+      "fgm": 37,
+      "fta": 22,
+      "ftm": 20,
+      "orb": 6,
+      "tov": 12,
+      "tpa": 37,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-10-27T01:00:00Z",
+  "verified": true
+}

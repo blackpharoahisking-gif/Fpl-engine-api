@@ -1,0 +1,39 @@
+{
+  "away": "Cleveland Cavaliers",
+  "away_id": "5",
+  "away_score": 116,
+  "fetched_at_utc": "2026-12-14T11:38:25.722738Z",
+  "game_id": "401909929",
+  "home": "Oklahoma City Thunder",
+  "home_id": "25",
+  "home_score": 124,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "98c54ae1f4d55b9e5c4ac75566e58a3edf855f1699a1310e7182486aa8d6481b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909929",
+  "team_stats": {
+    "25": {
+      "drb": 39,
+      "fga": 89,
+      "fgm": 41,
+      "fta": 35,
+      "ftm": 27,
+      "orb": 8,
+      "tov": 9,
+      "tpa": 36,
+      "tpm": 15
+    },
+    "5": {
+      "drb": 35,
+      "fga": 93,
+      "fgm": 40,
+      "fta": 19,
+      "ftm": 17,
+      "orb": 10,
+      "tov": 12,
+      "tpa": 49,
+      "tpm": 19
+    }
+  },
+  "tipoff_utc": "2026-11-05T01:00:00Z",
+  "verified": true
+}

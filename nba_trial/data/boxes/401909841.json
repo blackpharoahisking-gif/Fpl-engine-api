@@ -1,0 +1,39 @@
+{
+  "away": "Phoenix Suns",
+  "away_id": "21",
+  "away_score": 83,
+  "fetched_at_utc": "2026-12-14T11:38:05.724906Z",
+  "game_id": "401909841",
+  "home": "Portland Trail Blazers",
+  "home_id": "22",
+  "home_score": 124,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "2ef5404004adf85e022b7cefb89344661c38cbf3c0313d4244337427eaac5c83",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909841",
+  "team_stats": {
+    "21": {
+      "drb": 26,
+      "fga": 84,
+      "fgm": 30,
+      "fta": 23,
+      "ftm": 17,
+      "orb": 13,
+      "tov": 15,
+      "tpa": 32,
+      "tpm": 6
+    },
+    "22": {
+      "drb": 40,
+      "fga": 94,
+      "fgm": 45,
+      "fta": 18,
+      "ftm": 15,
+      "orb": 16,
+      "tov": 17,
+      "tpa": 47,
+      "tpm": 19
+    }
+  },
+  "tipoff_utc": "2026-10-22T02:00:00Z",
+  "verified": true
+}

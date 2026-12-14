@@ -1,0 +1,39 @@
+{
+  "away": "Atlanta Hawks",
+  "away_id": "1",
+  "away_score": 99,
+  "fetched_at_utc": "2026-12-14T11:38:19.343657Z",
+  "game_id": "401909898",
+  "home": "New Orleans Pelicans",
+  "home_id": "3",
+  "home_score": 121,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8a61c12b97261dbc7071eb64abe40c92709e6cdbc0680831f3539cb8caec7d7d",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909898",
+  "team_stats": {
+    "1": {
+      "drb": 22,
+      "fga": 91,
+      "fgm": 35,
+      "fta": 23,
+      "ftm": 21,
+      "orb": 14,
+      "tov": 19,
+      "tpa": 46,
+      "tpm": 8
+    },
+    "3": {
+      "drb": 39,
+      "fga": 76,
+      "fgm": 43,
+      "fta": 35,
+      "ftm": 28,
+      "orb": 10,
+      "tov": 23,
+      "tpa": 17,
+      "tpm": 7
+    }
+  },
+  "tipoff_utc": "2026-10-31T23:00:00Z",
+  "verified": true
+}

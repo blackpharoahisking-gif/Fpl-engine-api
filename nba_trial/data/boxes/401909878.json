@@ -1,0 +1,39 @@
+{
+  "away": "Detroit Pistons",
+  "away_id": "8",
+  "away_score": 97,
+  "fetched_at_utc": "2026-12-14T11:38:13.601345Z",
+  "game_id": "401909878",
+  "home": "New York Knicks",
+  "home_id": "18",
+  "home_score": 111,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "b11c09b374119a9131caee43b9a67112ae7396c973867b76d98f151ea9f7b83b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909878",
+  "team_stats": {
+    "18": {
+      "drb": 30,
+      "fga": 88,
+      "fgm": 38,
+      "fta": 28,
+      "ftm": 23,
+      "orb": 19,
+      "tov": 18,
+      "tpa": 36,
+      "tpm": 12
+    },
+    "8": {
+      "drb": 30,
+      "fga": 87,
+      "fgm": 37,
+      "fta": 24,
+      "ftm": 14,
+      "orb": 15,
+      "tov": 14,
+      "tpa": 37,
+      "tpm": 9
+    }
+  },
+  "tipoff_utc": "2026-10-28T00:00:00Z",
+  "verified": true
+}

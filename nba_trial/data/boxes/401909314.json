@@ -1,0 +1,39 @@
+{
+  "away": "Detroit Pistons",
+  "away_id": "8",
+  "away_score": 104,
+  "fetched_at_utc": "2026-12-14T11:38:54.946131Z",
+  "game_id": "401909314",
+  "home": "Orlando Magic",
+  "home_id": "19",
+  "home_score": 86,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "5549374d2c5c30a2207b66eb85ec666a46239f6142a5ff7b26ae45179f8d647b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909314",
+  "team_stats": {
+    "19": {
+      "drb": 31,
+      "fga": 83,
+      "fgm": 34,
+      "fta": 8,
+      "ftm": 6,
+      "orb": 10,
+      "tov": 20,
+      "tpa": 36,
+      "tpm": 12
+    },
+    "8": {
+      "drb": 34,
+      "fga": 79,
+      "fgm": 39,
+      "fta": 15,
+      "ftm": 11,
+      "orb": 8,
+      "tov": 16,
+      "tpa": 36,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-11-25T00:00:00Z",
+  "verified": true
+}

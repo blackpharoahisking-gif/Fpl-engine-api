@@ -1,0 +1,39 @@
+{
+  "away": "Miami Heat",
+  "away_id": "14",
+  "away_score": 115,
+  "fetched_at_utc": "2026-12-14T11:38:33.399021Z",
+  "game_id": "401909963",
+  "home": "Utah Jazz",
+  "home_id": "26",
+  "home_score": 109,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "1d56e00ddf65895fdc007a58da2a1603a574516d91fa88ec3f7bc7f386ea0f8a",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909963",
+  "team_stats": {
+    "14": {
+      "drb": 32,
+      "fga": 89,
+      "fgm": 35,
+      "fta": 44,
+      "ftm": 33,
+      "orb": 8,
+      "tov": 8,
+      "tpa": 41,
+      "tpm": 12
+    },
+    "26": {
+      "drb": 38,
+      "fga": 84,
+      "fgm": 41,
+      "fta": 22,
+      "ftm": 14,
+      "orb": 11,
+      "tov": 18,
+      "tpa": 33,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-11-11T02:00:00Z",
+  "verified": true
+}

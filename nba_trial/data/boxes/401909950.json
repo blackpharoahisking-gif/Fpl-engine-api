@@ -1,0 +1,39 @@
+{
+  "away": "New Orleans Pelicans",
+  "away_id": "3",
+  "away_score": 123,
+  "fetched_at_utc": "2026-12-14T11:38:31.058874Z",
+  "game_id": "401909950",
+  "home": "LA Clippers",
+  "home_id": "12",
+  "home_score": 139,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "f3469dee5c1af3357b9374d3065970f3eabe0f69c50fd22dd869b5aa6d30c750",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909950",
+  "team_stats": {
+    "12": {
+      "drb": 23,
+      "fga": 84,
+      "fgm": 46,
+      "fta": 38,
+      "ftm": 31,
+      "orb": 13,
+      "tov": 11,
+      "tpa": 38,
+      "tpm": 16
+    },
+    "3": {
+      "drb": 25,
+      "fga": 81,
+      "fgm": 41,
+      "fta": 35,
+      "ftm": 31,
+      "orb": 10,
+      "tov": 16,
+      "tpa": 29,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-11-09T02:00:00Z",
+  "verified": true
+}

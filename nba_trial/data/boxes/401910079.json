@@ -1,0 +1,39 @@
+{
+  "away": "Orlando Magic",
+  "away_id": "19",
+  "away_score": 104,
+  "fetched_at_utc": "2026-12-14T11:39:07.132419Z",
+  "game_id": "401910079",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "home_score": 96,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "0a180647e8c22604ee926936609636910d02b41c8e27d2f93d11503efed19f0b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910079",
+  "team_stats": {
+    "19": {
+      "drb": 34,
+      "fga": 87,
+      "fgm": 35,
+      "fta": 22,
+      "ftm": 18,
+      "orb": 15,
+      "tov": 18,
+      "tpa": 41,
+      "tpm": 16
+    },
+    "6": {
+      "drb": 30,
+      "fga": 84,
+      "fgm": 34,
+      "fta": 25,
+      "ftm": 22,
+      "orb": 11,
+      "tov": 12,
+      "tpa": 27,
+      "tpm": 6
+    }
+  },
+  "tipoff_utc": "2026-12-03T01:00:00Z",
+  "verified": true
+}

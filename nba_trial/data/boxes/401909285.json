@@ -1,0 +1,39 @@
+{
+  "away": "Los Angeles Lakers",
+  "away_id": "13",
+  "away_score": 95,
+  "fetched_at_utc": "2026-12-14T11:38:18.548987Z",
+  "game_id": "401909285",
+  "home": "Golden State Warriors",
+  "home_id": "9",
+  "home_score": 112,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8f53a760990b775e02820ecf86afa5d78b1c15a4bf81c83fbc2998843962adaa",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909285",
+  "team_stats": {
+    "13": {
+      "drb": 29,
+      "fga": 82,
+      "fgm": 33,
+      "fta": 24,
+      "ftm": 18,
+      "orb": 16,
+      "tov": 20,
+      "tpa": 39,
+      "tpm": 11
+    },
+    "9": {
+      "drb": 29,
+      "fga": 89,
+      "fgm": 38,
+      "fta": 17,
+      "ftm": 14,
+      "orb": 15,
+      "tov": 15,
+      "tpa": 46,
+      "tpm": 22
+    }
+  },
+  "tipoff_utc": "2026-10-31T02:00:00Z",
+  "verified": true
+}

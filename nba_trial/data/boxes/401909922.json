@@ -1,0 +1,39 @@
+{
+  "away": "Philadelphia 76ers",
+  "away_id": "20",
+  "away_score": 112,
+  "fetched_at_utc": "2026-12-14T11:38:24.186278Z",
+  "game_id": "401909922",
+  "home": "Detroit Pistons",
+  "home_id": "8",
+  "home_score": 106,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "2e13f45a28f677de30087c25e775af004ae3444b87ae212efbdd0e0adeda6b45",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909922",
+  "team_stats": {
+    "20": {
+      "drb": 39,
+      "fga": 86,
+      "fgm": 39,
+      "fta": 28,
+      "ftm": 25,
+      "orb": 9,
+      "tov": 12,
+      "tpa": 24,
+      "tpm": 9
+    },
+    "8": {
+      "drb": 36,
+      "fga": 83,
+      "fgm": 38,
+      "fta": 23,
+      "ftm": 18,
+      "orb": 4,
+      "tov": 12,
+      "tpa": 34,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-11-05T00:00:00Z",
+  "verified": true
+}

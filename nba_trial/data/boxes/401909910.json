@@ -1,0 +1,39 @@
+{
+  "away": "Brooklyn Nets",
+  "away_id": "17",
+  "away_score": 90,
+  "fetched_at_utc": "2026-12-14T11:38:21.699041Z",
+  "game_id": "401909910",
+  "home": "New York Knicks",
+  "home_id": "18",
+  "home_score": 103,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "edbf3beb2423ea31bc53786fc4600e23818343b184c5331beac9b7f4bdbbb5bb",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909910",
+  "team_stats": {
+    "17": {
+      "drb": 26,
+      "fga": 76,
+      "fgm": 29,
+      "fta": 27,
+      "ftm": 19,
+      "orb": 12,
+      "tov": 13,
+      "tpa": 38,
+      "tpm": 13
+    },
+    "18": {
+      "drb": 32,
+      "fga": 75,
+      "fgm": 31,
+      "fta": 29,
+      "ftm": 24,
+      "orb": 11,
+      "tov": 15,
+      "tpa": 44,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-11-03T00:30:00Z",
+  "verified": true
+}

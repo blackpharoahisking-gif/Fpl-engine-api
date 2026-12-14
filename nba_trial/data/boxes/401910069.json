@@ -1,0 +1,39 @@
+{
+  "away": "Memphis Grizzlies",
+  "away_id": "29",
+  "away_score": 97,
+  "fetched_at_utc": "2026-12-14T11:39:04.893409Z",
+  "game_id": "401910069",
+  "home": "Philadelphia 76ers",
+  "home_id": "20",
+  "home_score": 103,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "fc2f0534641c7d007eda88b8d9f16d0e798ee05e3fa3916954d5dfe62825a3ba",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910069",
+  "team_stats": {
+    "20": {
+      "drb": 33,
+      "fga": 87,
+      "fgm": 40,
+      "fta": 22,
+      "ftm": 17,
+      "orb": 14,
+      "tov": 13,
+      "tpa": 26,
+      "tpm": 6
+    },
+    "29": {
+      "drb": 33,
+      "fga": 87,
+      "fgm": 38,
+      "fta": 12,
+      "ftm": 10,
+      "orb": 10,
+      "tov": 15,
+      "tpa": 35,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-12-02T00:00:00Z",
+  "verified": true
+}

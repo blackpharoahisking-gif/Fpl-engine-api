@@ -1,0 +1,39 @@
+{
+  "away": "Sacramento Kings",
+  "away_id": "23",
+  "away_score": 102,
+  "fetched_at_utc": "2026-12-14T11:39:11.300813Z",
+  "game_id": "401937102",
+  "home": "Denver Nuggets",
+  "home_id": "7",
+  "home_score": 115,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8c91a63e62f2e4545d2107d4ab58be845917990036dc8a0bd0b488cf506dfd20",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937102",
+  "team_stats": {
+    "23": {
+      "drb": 32,
+      "fga": 89,
+      "fgm": 39,
+      "fta": 17,
+      "ftm": 12,
+      "orb": 11,
+      "tov": 13,
+      "tpa": 30,
+      "tpm": 12
+    },
+    "7": {
+      "drb": 36,
+      "fga": 91,
+      "fgm": 47,
+      "fta": 13,
+      "ftm": 10,
+      "orb": 10,
+      "tov": 8,
+      "tpa": 37,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-12-07T02:00:00Z",
+  "verified": true
+}

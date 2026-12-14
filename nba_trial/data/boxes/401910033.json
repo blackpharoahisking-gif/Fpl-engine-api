@@ -1,0 +1,39 @@
+{
+  "away": "Dallas Mavericks",
+  "away_id": "6",
+  "away_score": 116,
+  "fetched_at_utc": "2026-12-14T11:38:52.190983Z",
+  "game_id": "401910033",
+  "home": "Utah Jazz",
+  "home_id": "26",
+  "home_score": 114,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "688afa56ad2f64f86f203b5fb8066f4d0a2b6e3ac599a19f6d4916dee550df21",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910033",
+  "team_stats": {
+    "26": {
+      "drb": 37,
+      "fga": 80,
+      "fgm": 40,
+      "fta": 25,
+      "ftm": 16,
+      "orb": 13,
+      "tov": 23,
+      "tpa": 45,
+      "tpm": 18
+    },
+    "6": {
+      "drb": 27,
+      "fga": 88,
+      "fgm": 43,
+      "fta": 17,
+      "ftm": 14,
+      "orb": 7,
+      "tov": 11,
+      "tpa": 42,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-11-23T00:00:00Z",
+  "verified": true
+}

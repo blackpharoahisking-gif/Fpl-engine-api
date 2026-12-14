@@ -1,0 +1,39 @@
+{
+  "away": "Boston Celtics",
+  "away_id": "2",
+  "away_score": 98,
+  "fetched_at_utc": "2026-12-14T11:38:34.388685Z",
+  "game_id": "401909968",
+  "home": "Toronto Raptors",
+  "home_id": "28",
+  "home_score": 93,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "e0ce2fa9b76fe08ebd7c09e79f2dfb118372509e127d20dd23fac303cfd21c3d",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909968",
+  "team_stats": {
+    "2": {
+      "drb": 36,
+      "fga": 73,
+      "fgm": 30,
+      "fta": 28,
+      "ftm": 24,
+      "orb": 9,
+      "tov": 18,
+      "tpa": 40,
+      "tpm": 14
+    },
+    "28": {
+      "drb": 30,
+      "fga": 85,
+      "fgm": 32,
+      "fta": 18,
+      "ftm": 13,
+      "orb": 12,
+      "tov": 14,
+      "tpa": 43,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-11-12T00:00:00Z",
+  "verified": true
+}

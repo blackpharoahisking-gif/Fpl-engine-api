@@ -1,0 +1,39 @@
+{
+  "away": "Atlanta Hawks",
+  "away_id": "1",
+  "away_score": 117,
+  "fetched_at_utc": "2026-12-14T11:38:37.730539Z",
+  "game_id": "401909299",
+  "home": "Chicago Bulls",
+  "home_id": "4",
+  "home_score": 125,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "a9d14ac7c362736367381d9f0c34859bacd74fcee4183df5223a823e3945d520",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909299",
+  "team_stats": {
+    "1": {
+      "drb": 35,
+      "fga": 107,
+      "fgm": 47,
+      "fta": 20,
+      "ftm": 15,
+      "orb": 13,
+      "tov": 17,
+      "tpa": 40,
+      "tpm": 8
+    },
+    "4": {
+      "drb": 41,
+      "fga": 91,
+      "fgm": 45,
+      "fta": 21,
+      "ftm": 15,
+      "orb": 10,
+      "tov": 24,
+      "tpa": 50,
+      "tpm": 20
+    }
+  },
+  "tipoff_utc": "2026-11-14T01:00:00Z",
+  "verified": true
+}

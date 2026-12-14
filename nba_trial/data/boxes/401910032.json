@@ -1,0 +1,39 @@
+{
+  "away": "Denver Nuggets",
+  "away_id": "7",
+  "away_score": 151,
+  "fetched_at_utc": "2026-12-14T11:38:52.046575Z",
+  "game_id": "401910032",
+  "home": "Chicago Bulls",
+  "home_id": "4",
+  "home_score": 145,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "9f5c83195c0a6156683286d01b7cd8f3545c171219cadd0dbdc91ade8bdb84c3",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910032",
+  "team_stats": {
+    "4": {
+      "drb": 32,
+      "fga": 100,
+      "fgm": 52,
+      "fta": 20,
+      "ftm": 16,
+      "orb": 9,
+      "tov": 14,
+      "tpa": 55,
+      "tpm": 25
+    },
+    "7": {
+      "drb": 32,
+      "fga": 102,
+      "fgm": 54,
+      "fta": 30,
+      "ftm": 26,
+      "orb": 15,
+      "tov": 12,
+      "tpa": 35,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-11-23T00:00:00Z",
+  "verified": true
+}

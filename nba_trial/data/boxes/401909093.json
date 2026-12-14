@@ -1,0 +1,39 @@
+{
+  "away": "Cleveland Cavaliers",
+  "away_id": "5",
+  "away_score": 106,
+  "fetched_at_utc": "2026-12-14T11:38:06.059831Z",
+  "game_id": "401909093",
+  "home": "Philadelphia 76ers",
+  "home_id": "20",
+  "home_score": 114,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "ccb04c552be7c17da1773a316d90f637023b346d4c868f2236b24d70f1244e2b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909093",
+  "team_stats": {
+    "20": {
+      "drb": 35,
+      "fga": 92,
+      "fgm": 42,
+      "fta": 30,
+      "ftm": 23,
+      "orb": 9,
+      "tov": 16,
+      "tpa": 28,
+      "tpm": 7
+    },
+    "5": {
+      "drb": 36,
+      "fga": 87,
+      "fgm": 39,
+      "fta": 28,
+      "ftm": 21,
+      "orb": 10,
+      "tov": 21,
+      "tpa": 29,
+      "tpm": 7
+    }
+  },
+  "tipoff_utc": "2026-10-22T23:00:00Z",
+  "verified": true
+}

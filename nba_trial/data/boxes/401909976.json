@@ -1,0 +1,39 @@
+{
+  "away": "Toronto Raptors",
+  "away_id": "28",
+  "away_score": 112,
+  "fetched_at_utc": "2026-12-14T11:38:36.088541Z",
+  "game_id": "401909976",
+  "home": "Philadelphia 76ers",
+  "home_id": "20",
+  "home_score": 123,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "5ee71714ac2eba01c15bde2096d31706f5d55d846ebeef6c929d60082b566092",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909976",
+  "team_stats": {
+    "20": {
+      "drb": 30,
+      "fga": 88,
+      "fgm": 46,
+      "fta": 23,
+      "ftm": 18,
+      "orb": 11,
+      "tov": 10,
+      "tpa": 30,
+      "tpm": 13
+    },
+    "28": {
+      "drb": 30,
+      "fga": 84,
+      "fgm": 40,
+      "fta": 24,
+      "ftm": 18,
+      "orb": 6,
+      "tov": 12,
+      "tpa": 37,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-11-13T00:00:00Z",
+  "verified": true
+}

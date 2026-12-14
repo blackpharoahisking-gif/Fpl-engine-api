@@ -1,0 +1,39 @@
+{
+  "away": "Indiana Pacers",
+  "away_id": "11",
+  "away_score": 105,
+  "fetched_at_utc": "2026-12-14T11:39:13.032854Z",
+  "game_id": "401937109",
+  "home": "Washington Wizards",
+  "home_id": "27",
+  "home_score": 106,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "aa3d238ee232f7f86cbb1cb6c6b93369c1cd1d39482acd2e27999dae87e5aa7a",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937109",
+  "team_stats": {
+    "11": {
+      "drb": 37,
+      "fga": 100,
+      "fgm": 39,
+      "fta": 14,
+      "ftm": 12,
+      "orb": 12,
+      "tov": 9,
+      "tpa": 34,
+      "tpm": 15
+    },
+    "27": {
+      "drb": 42,
+      "fga": 87,
+      "fgm": 41,
+      "fta": 15,
+      "ftm": 11,
+      "orb": 8,
+      "tov": 14,
+      "tpa": 36,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-11T00:00:00Z",
+  "verified": true
+}

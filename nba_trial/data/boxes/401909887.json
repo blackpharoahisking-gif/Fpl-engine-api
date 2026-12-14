@@ -1,0 +1,39 @@
+{
+  "away": "Houston Rockets",
+  "away_id": "10",
+  "away_score": 132,
+  "fetched_at_utc": "2026-12-14T11:38:15.510430Z",
+  "game_id": "401909887",
+  "home": "Milwaukee Bucks",
+  "home_id": "15",
+  "home_score": 100,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "08930a855d4be42440b0806861b3784ca36a71bcbdf7e3f8daf094de8a6c8edd",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909887",
+  "team_stats": {
+    "10": {
+      "drb": 36,
+      "fga": 84,
+      "fgm": 46,
+      "fta": 26,
+      "ftm": 23,
+      "orb": 8,
+      "tov": 14,
+      "tpa": 38,
+      "tpm": 17
+    },
+    "15": {
+      "drb": 26,
+      "fga": 93,
+      "fgm": 37,
+      "fta": 18,
+      "ftm": 14,
+      "orb": 15,
+      "tov": 16,
+      "tpa": 41,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-10-29T00:00:00Z",
+  "verified": true
+}

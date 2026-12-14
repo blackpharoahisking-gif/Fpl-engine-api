@@ -1,0 +1,39 @@
+{
+  "away": "Miami Heat",
+  "away_id": "14",
+  "away_score": 110,
+  "fetched_at_utc": "2026-12-14T11:38:08.748522Z",
+  "game_id": "401909853",
+  "home": "Charlotte Hornets",
+  "home_id": "30",
+  "home_score": 115,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "6d3efdbe34a7b6ba2f143bc4a621d5805bef32e3245e9f71c0bb092062a528aa",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909853",
+  "team_stats": {
+    "14": {
+      "drb": 29,
+      "fga": 86,
+      "fgm": 37,
+      "fta": 25,
+      "ftm": 23,
+      "orb": 8,
+      "tov": 13,
+      "tpa": 35,
+      "tpm": 13
+    },
+    "30": {
+      "drb": 36,
+      "fga": 88,
+      "fgm": 38,
+      "fta": 25,
+      "ftm": 23,
+      "orb": 10,
+      "tov": 16,
+      "tpa": 43,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-10-24T22:00:00Z",
+  "verified": true
+}

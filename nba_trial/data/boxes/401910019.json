@@ -1,0 +1,39 @@
+{
+  "away": "Golden State Warriors",
+  "away_id": "9",
+  "away_score": 98,
+  "fetched_at_utc": "2026-12-14T11:38:47.158131Z",
+  "game_id": "401910019",
+  "home": "Memphis Grizzlies",
+  "home_id": "29",
+  "home_score": 126,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "344b8b89b82c2758a4f15fe8f852de55a1d6cc0a2fd165c12ab00a152eed39e6",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910019",
+  "team_stats": {
+    "29": {
+      "drb": 25,
+      "fga": 90,
+      "fgm": 47,
+      "fta": 17,
+      "ftm": 17,
+      "orb": 16,
+      "tov": 17,
+      "tpa": 35,
+      "tpm": 15
+    },
+    "9": {
+      "drb": 22,
+      "fga": 80,
+      "fgm": 33,
+      "fta": 32,
+      "ftm": 27,
+      "orb": 18,
+      "tov": 20,
+      "tpa": 29,
+      "tpm": 5
+    }
+  },
+  "tipoff_utc": "2026-11-20T01:00:00Z",
+  "verified": true
+}

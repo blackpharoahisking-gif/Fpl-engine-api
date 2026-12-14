@@ -1,0 +1,39 @@
+{
+  "away": "Golden State Warriors",
+  "away_id": "9",
+  "away_score": 94,
+  "fetched_at_utc": "2026-12-14T11:38:59.865165Z",
+  "game_id": "401909336",
+  "home": "Portland Trail Blazers",
+  "home_id": "22",
+  "home_score": 116,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "0258c02168feb12bdd76d06d02a91259cb46510e35451ad242297cddba3a9a7e",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909336",
+  "team_stats": {
+    "22": {
+      "drb": 39,
+      "fga": 96,
+      "fgm": 41,
+      "fta": 23,
+      "ftm": 22,
+      "orb": 15,
+      "tov": 11,
+      "tpa": 49,
+      "tpm": 12
+    },
+    "9": {
+      "drb": 34,
+      "fga": 88,
+      "fgm": 32,
+      "fta": 24,
+      "ftm": 16,
+      "orb": 12,
+      "tov": 16,
+      "tpa": 42,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-11-28T02:30:00Z",
+  "verified": true
+}

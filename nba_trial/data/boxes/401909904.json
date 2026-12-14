@@ -1,0 +1,39 @@
+{
+  "away": "Brooklyn Nets",
+  "away_id": "17",
+  "away_score": 98,
+  "fetched_at_utc": "2026-12-14T11:38:20.594366Z",
+  "game_id": "401909904",
+  "home": "Indiana Pacers",
+  "home_id": "11",
+  "home_score": 90,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "4850276f469222469a4a46325a0e3826765cc16b60ed3b950b90c87e248e5d9e",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909904",
+  "team_stats": {
+    "11": {
+      "drb": 28,
+      "fga": 70,
+      "fgm": 28,
+      "fta": 30,
+      "ftm": 21,
+      "orb": 9,
+      "tov": 14,
+      "tpa": 35,
+      "tpm": 13
+    },
+    "17": {
+      "drb": 36,
+      "fga": 73,
+      "fgm": 30,
+      "fta": 31,
+      "ftm": 25,
+      "orb": 7,
+      "tov": 15,
+      "tpa": 39,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-11-01T22:00:00Z",
+  "verified": true
+}

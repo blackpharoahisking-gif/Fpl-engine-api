@@ -1,0 +1,39 @@
+{
+  "away": "Orlando Magic",
+  "away_id": "19",
+  "away_score": 111,
+  "fetched_at_utc": "2026-12-14T11:38:10.882665Z",
+  "game_id": "401909863",
+  "home": "New York Knicks",
+  "home_id": "18",
+  "home_score": 102,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8d2c7c58fef81191089738a204c9a59d347c74a51154915afb8a6a608036f582",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909863",
+  "team_stats": {
+    "18": {
+      "drb": 33,
+      "fga": 93,
+      "fgm": 38,
+      "fta": 24,
+      "ftm": 17,
+      "orb": 12,
+      "tov": 14,
+      "tpa": 38,
+      "tpm": 9
+    },
+    "19": {
+      "drb": 39,
+      "fga": 88,
+      "fgm": 38,
+      "fta": 21,
+      "ftm": 17,
+      "orb": 10,
+      "tov": 16,
+      "tpa": 42,
+      "tpm": 18
+    }
+  },
+  "tipoff_utc": "2026-10-25T23:00:00Z",
+  "verified": true
+}

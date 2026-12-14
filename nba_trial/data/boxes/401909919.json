@@ -1,0 +1,39 @@
+{
+  "away": "Phoenix Suns",
+  "away_id": "21",
+  "away_score": 113,
+  "fetched_at_utc": "2026-12-14T11:38:23.527660Z",
+  "game_id": "401909919",
+  "home": "Golden State Warriors",
+  "home_id": "9",
+  "home_score": 116,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "7466cecc75b182abe2fbb96a71f6fd72d39cfbf2ab56261c95c234f370228db8",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909919",
+  "team_stats": {
+    "21": {
+      "drb": 28,
+      "fga": 85,
+      "fgm": 40,
+      "fta": 30,
+      "ftm": 22,
+      "orb": 9,
+      "tov": 15,
+      "tpa": 30,
+      "tpm": 11
+    },
+    "9": {
+      "drb": 32,
+      "fga": 84,
+      "fgm": 36,
+      "fta": 37,
+      "ftm": 31,
+      "orb": 12,
+      "tov": 13,
+      "tpa": 42,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-11-03T03:00:00Z",
+  "verified": true
+}

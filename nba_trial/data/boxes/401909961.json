@@ -1,0 +1,39 @@
+{
+  "away": "Boston Celtics",
+  "away_id": "2",
+  "away_score": 123,
+  "fetched_at_utc": "2026-12-14T11:38:33.054928Z",
+  "game_id": "401909961",
+  "home": "Philadelphia 76ers",
+  "home_id": "20",
+  "home_score": 101,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "6a2ffb16f323adcbcb23635311a3e685a06281317d31fe1503aa7447a46ecbf9",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909961",
+  "team_stats": {
+    "2": {
+      "drb": 35,
+      "fga": 95,
+      "fgm": 48,
+      "fta": 5,
+      "ftm": 5,
+      "orb": 8,
+      "tov": 8,
+      "tpa": 49,
+      "tpm": 22
+    },
+    "20": {
+      "drb": 34,
+      "fga": 79,
+      "fgm": 33,
+      "fta": 28,
+      "ftm": 24,
+      "orb": 8,
+      "tov": 13,
+      "tpa": 37,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-11-11T01:00:00Z",
+  "verified": true
+}

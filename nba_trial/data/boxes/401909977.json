@@ -1,0 +1,39 @@
+{
+  "away": "Detroit Pistons",
+  "away_id": "8",
+  "away_score": 144,
+  "fetched_at_utc": "2026-12-14T11:38:36.338702Z",
+  "game_id": "401909977",
+  "home": "Washington Wizards",
+  "home_id": "27",
+  "home_score": 140,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "86f6b52463688538a48aacda25600dccb02734b5e1f24139de3838c8101f3b52",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909977",
+  "team_stats": {
+    "27": {
+      "drb": 36,
+      "fga": 102,
+      "fgm": 50,
+      "fta": 29,
+      "ftm": 26,
+      "orb": 14,
+      "tov": 16,
+      "tpa": 37,
+      "tpm": 14
+    },
+    "8": {
+      "drb": 34,
+      "fga": 99,
+      "fgm": 49,
+      "fta": 39,
+      "ftm": 33,
+      "orb": 13,
+      "tov": 11,
+      "tpa": 35,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-11-13T00:00:00Z",
+  "verified": true
+}

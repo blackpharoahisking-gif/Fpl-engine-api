@@ -1,0 +1,39 @@
+{
+  "away": "Minnesota Timberwolves",
+  "away_id": "16",
+  "away_score": 113,
+  "fetched_at_utc": "2026-12-14T11:38:56.172823Z",
+  "game_id": "401909320",
+  "home": "Oklahoma City Thunder",
+  "home_id": "25",
+  "home_score": 106,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "0f717bd6a6983144454dccbfc9ef3347ba9e918b1bdbe087d736b9b0acd91c5d",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909320",
+  "team_stats": {
+    "16": {
+      "drb": 38,
+      "fga": 88,
+      "fgm": 40,
+      "fta": 24,
+      "ftm": 16,
+      "orb": 12,
+      "tov": 13,
+      "tpa": 39,
+      "tpm": 17
+    },
+    "25": {
+      "drb": 30,
+      "fga": 94,
+      "fgm": 42,
+      "fta": 18,
+      "ftm": 11,
+      "orb": 10,
+      "tov": 9,
+      "tpa": 33,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-11-26T00:30:00Z",
+  "verified": true
+}

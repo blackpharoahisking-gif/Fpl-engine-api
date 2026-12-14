@@ -1,0 +1,39 @@
+{
+  "away": "Detroit Pistons",
+  "away_id": "8",
+  "away_score": 97,
+  "fetched_at_utc": "2026-12-14T11:38:51.433091Z",
+  "game_id": "401910029",
+  "home": "Atlanta Hawks",
+  "home_id": "1",
+  "home_score": 107,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "76b58223289b30e92d538b81775e4f006018327f6fc17c111bc846c3dbce3f76",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910029",
+  "team_stats": {
+    "1": {
+      "drb": 38,
+      "fga": 99,
+      "fgm": 36,
+      "fta": 23,
+      "ftm": 20,
+      "orb": 24,
+      "tov": 15,
+      "tpa": 50,
+      "tpm": 15
+    },
+    "8": {
+      "drb": 35,
+      "fga": 85,
+      "fgm": 36,
+      "fta": 14,
+      "ftm": 14,
+      "orb": 8,
+      "tov": 16,
+      "tpa": 32,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-11-22T20:30:00Z",
+  "verified": true
+}

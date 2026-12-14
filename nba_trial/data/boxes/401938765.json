@@ -1,0 +1,39 @@
+{
+  "away": "Portland Trail Blazers",
+  "away_id": "22",
+  "away_score": 95,
+  "fetched_at_utc": "2026-12-14T11:39:13.806647Z",
+  "game_id": "401938765",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "home_score": 129,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "78d48812fdd93f2c5fb4ed62a11ad584f888c421da6506269a5e03c2385fba66",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401938765",
+  "team_stats": {
+    "22": {
+      "drb": 26,
+      "fga": 101,
+      "fgm": 34,
+      "fta": 19,
+      "ftm": 14,
+      "orb": 26,
+      "tov": 26,
+      "tpa": 54,
+      "tpm": 13
+    },
+    "6": {
+      "drb": 28,
+      "fga": 84,
+      "fgm": 45,
+      "fta": 30,
+      "ftm": 26,
+      "orb": 10,
+      "tov": 15,
+      "tpa": 31,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-11T01:00:00Z",
+  "verified": true
+}

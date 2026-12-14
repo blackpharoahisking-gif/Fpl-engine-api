@@ -1,0 +1,39 @@
+{
+  "away": "Minnesota Timberwolves",
+  "away_id": "16",
+  "away_score": 117,
+  "fetched_at_utc": "2026-12-14T11:38:25.921846Z",
+  "game_id": "401909930",
+  "home": "Houston Rockets",
+  "home_id": "10",
+  "home_score": 107,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "2e7cc06cf8eca31ee472f658f47ff24eab0276ff6a5a8b0b69d824e8f88ca4f9",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909930",
+  "team_stats": {
+    "10": {
+      "drb": 27,
+      "fga": 82,
+      "fgm": 35,
+      "fta": 30,
+      "ftm": 24,
+      "orb": 14,
+      "tov": 18,
+      "tpa": 37,
+      "tpm": 13
+    },
+    "16": {
+      "drb": 30,
+      "fga": 87,
+      "fgm": 46,
+      "fta": 19,
+      "ftm": 10,
+      "orb": 15,
+      "tov": 17,
+      "tpa": 35,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-11-05T01:30:00Z",
+  "verified": true
+}

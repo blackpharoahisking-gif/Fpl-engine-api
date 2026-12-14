@@ -1,0 +1,39 @@
+{
+  "away": "Orlando Magic",
+  "away_id": "19",
+  "away_score": 113,
+  "fetched_at_utc": "2026-12-14T11:38:48.425117Z",
+  "game_id": "401909306",
+  "home": "Brooklyn Nets",
+  "home_id": "17",
+  "home_score": 111,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "84df2928f0aa83165760be1fe0544cf092da40a549132f711508d52cba56e49c",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909306",
+  "team_stats": {
+    "17": {
+      "drb": 28,
+      "fga": 86,
+      "fgm": 38,
+      "fta": 27,
+      "ftm": 23,
+      "orb": 13,
+      "tov": 17,
+      "tpa": 38,
+      "tpm": 12
+    },
+    "19": {
+      "drb": 29,
+      "fga": 81,
+      "fgm": 39,
+      "fta": 23,
+      "ftm": 16,
+      "orb": 12,
+      "tov": 16,
+      "tpa": 43,
+      "tpm": 19
+    }
+  },
+  "tipoff_utc": "2026-11-21T00:30:00Z",
+  "verified": true
+}

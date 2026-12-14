@@ -1,0 +1,39 @@
+{
+  "away": "Orlando Magic",
+  "away_id": "19",
+  "away_score": 104,
+  "fetched_at_utc": "2026-12-14T11:38:26.896750Z",
+  "game_id": "401909936",
+  "home": "Phoenix Suns",
+  "home_id": "21",
+  "home_score": 117,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8eb4bc9133b57983f7b8509885dd7fbd37c27e0083b0387579a89b3c61fe8b68",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909936",
+  "team_stats": {
+    "19": {
+      "drb": 33,
+      "fga": 81,
+      "fgm": 39,
+      "fta": 24,
+      "ftm": 13,
+      "orb": 15,
+      "tov": 25,
+      "tpa": 38,
+      "tpm": 13
+    },
+    "21": {
+      "drb": 27,
+      "fga": 87,
+      "fgm": 45,
+      "fta": 13,
+      "ftm": 10,
+      "orb": 6,
+      "tov": 14,
+      "tpa": 34,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-11-06T02:00:00Z",
+  "verified": true
+}

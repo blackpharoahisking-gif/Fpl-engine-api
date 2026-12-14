@@ -1,0 +1,39 @@
+{
+  "away": "Houston Rockets",
+  "away_id": "10",
+  "away_score": 111,
+  "fetched_at_utc": "2026-12-14T11:38:18.282141Z",
+  "game_id": "401909283",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "home_score": 116,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "1635770a4979f1cf08358640dbc1c14f790b72c4dee9d696e5c5e746a9014c68",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909283",
+  "team_stats": {
+    "10": {
+      "drb": 28,
+      "fga": 96,
+      "fgm": 40,
+      "fta": 33,
+      "ftm": 24,
+      "orb": 20,
+      "tov": 12,
+      "tpa": 29,
+      "tpm": 7
+    },
+    "6": {
+      "drb": 29,
+      "fga": 81,
+      "fgm": 42,
+      "fta": 27,
+      "ftm": 20,
+      "orb": 12,
+      "tov": 17,
+      "tpa": 33,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-10-31T00:00:00Z",
+  "verified": true
+}

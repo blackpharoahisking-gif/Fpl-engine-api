@@ -1,0 +1,39 @@
+{
+  "away": "Minnesota Timberwolves",
+  "away_id": "16",
+  "away_score": 125,
+  "fetched_at_utc": "2026-12-14T11:38:12.066242Z",
+  "game_id": "401909869",
+  "home": "Cleveland Cavaliers",
+  "home_id": "5",
+  "home_score": 127,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "6d5b982f77aff8a3b2ca5d9708d984ea24b9c03ebd938fd7397cf97addcd5862",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909869",
+  "team_stats": {
+    "16": {
+      "drb": 37,
+      "fga": 102,
+      "fgm": 49,
+      "fta": 23,
+      "ftm": 14,
+      "orb": 17,
+      "tov": 17,
+      "tpa": 40,
+      "tpm": 13
+    },
+    "5": {
+      "drb": 37,
+      "fga": 102,
+      "fgm": 46,
+      "fta": 23,
+      "ftm": 17,
+      "orb": 13,
+      "tov": 12,
+      "tpa": 45,
+      "tpm": 18
+    }
+  },
+  "tipoff_utc": "2026-10-26T23:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Chicago Bulls",
+  "away_id": "4",
+  "away_score": 117,
+  "fetched_at_utc": "2026-12-14T11:38:39.661601Z",
+  "game_id": "401909984",
+  "home": "Minnesota Timberwolves",
+  "home_id": "16",
+  "home_score": 106,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "9fb857be9dff4dc38ea1a4f694430b3268fc99707a9c2ea16988c7078f6424f6",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909984",
+  "team_stats": {
+    "16": {
+      "drb": 31,
+      "fga": 91,
+      "fgm": 38,
+      "fta": 28,
+      "ftm": 21,
+      "orb": 12,
+      "tov": 14,
+      "tpa": 38,
+      "tpm": 9
+    },
+    "4": {
+      "drb": 36,
+      "fga": 90,
+      "fgm": 44,
+      "fta": 18,
+      "ftm": 15,
+      "orb": 12,
+      "tov": 18,
+      "tpa": 30,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-11-15T01:00:00Z",
+  "verified": true
+}

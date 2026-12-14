@@ -1,0 +1,39 @@
+{
+  "away": "Oklahoma City Thunder",
+  "away_id": "25",
+  "away_score": 111,
+  "fetched_at_utc": "2026-12-14T11:39:00.716478Z",
+  "game_id": "401910049",
+  "home": "Milwaukee Bucks",
+  "home_id": "15",
+  "home_score": 119,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "88913cec5912c6e1efa48504d0649de5dde94ed9e553675185ba535c893f4e0c",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910049",
+  "team_stats": {
+    "15": {
+      "drb": 36,
+      "fga": 87,
+      "fgm": 42,
+      "fta": 27,
+      "ftm": 19,
+      "orb": 15,
+      "tov": 12,
+      "tpa": 44,
+      "tpm": 16
+    },
+    "25": {
+      "drb": 29,
+      "fga": 98,
+      "fgm": 44,
+      "fta": 9,
+      "ftm": 5,
+      "orb": 13,
+      "tov": 10,
+      "tpa": 43,
+      "tpm": 18
+    }
+  },
+  "tipoff_utc": "2026-11-29T01:00:00Z",
+  "verified": true
+}

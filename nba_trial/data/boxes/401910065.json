@@ -1,0 +1,39 @@
+{
+  "away": "Boston Celtics",
+  "away_id": "2",
+  "away_score": 125,
+  "fetched_at_utc": "2026-12-14T11:39:04.046066Z",
+  "game_id": "401910065",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "home_score": 101,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "54fa0ee7c10258d87e8bc646956f339759676f6cfed7b80cab46b1a294390ec8",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910065",
+  "team_stats": {
+    "2": {
+      "drb": 30,
+      "fga": 84,
+      "fgm": 46,
+      "fta": 29,
+      "ftm": 16,
+      "orb": 11,
+      "tov": 16,
+      "tpa": 36,
+      "tpm": 17
+    },
+    "6": {
+      "drb": 25,
+      "fga": 75,
+      "fgm": 34,
+      "fta": 25,
+      "ftm": 22,
+      "orb": 9,
+      "tov": 23,
+      "tpa": 37,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-12-01T01:00:00Z",
+  "verified": true
+}

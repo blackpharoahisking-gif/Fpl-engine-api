@@ -1,0 +1,39 @@
+{
+  "away": "New Orleans Pelicans",
+  "away_id": "3",
+  "away_score": 109,
+  "fetched_at_utc": "2026-12-14T11:39:02.605762Z",
+  "game_id": "401910058",
+  "home": "Portland Trail Blazers",
+  "home_id": "22",
+  "home_score": 112,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "acae30bae77035b4566f5ea112707089e227ddd5134515f34fab32883c980593",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910058",
+  "team_stats": {
+    "22": {
+      "drb": 35,
+      "fga": 86,
+      "fgm": 36,
+      "fta": 34,
+      "ftm": 28,
+      "orb": 14,
+      "tov": 19,
+      "tpa": 45,
+      "tpm": 12
+    },
+    "3": {
+      "drb": 28,
+      "fga": 91,
+      "fgm": 32,
+      "fta": 41,
+      "ftm": 35,
+      "orb": 15,
+      "tov": 12,
+      "tpa": 32,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-11-29T23:00:00Z",
+  "verified": true
+}

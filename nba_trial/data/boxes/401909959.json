@@ -1,0 +1,39 @@
+{
+  "away": "New Orleans Pelicans",
+  "away_id": "3",
+  "away_score": 87,
+  "fetched_at_utc": "2026-12-14T11:38:32.658343Z",
+  "game_id": "401909959",
+  "home": "Golden State Warriors",
+  "home_id": "9",
+  "home_score": 138,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "422b57e94fe3d66250d70c61c830c0b959c4f03a805dce4e8eab6bb9cf6406a4",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909959",
+  "team_stats": {
+    "3": {
+      "drb": 23,
+      "fga": 80,
+      "fgm": 29,
+      "fta": 24,
+      "ftm": 21,
+      "orb": 8,
+      "tov": 13,
+      "tpa": 28,
+      "tpm": 8
+    },
+    "9": {
+      "drb": 39,
+      "fga": 91,
+      "fgm": 50,
+      "fta": 19,
+      "ftm": 17,
+      "orb": 11,
+      "tov": 11,
+      "tpa": 44,
+      "tpm": 21
+    }
+  },
+  "tipoff_utc": "2026-11-10T03:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Washington Wizards",
+  "away_id": "27",
+  "away_score": 124,
+  "fetched_at_utc": "2026-12-14T11:38:09.425036Z",
+  "game_id": "401909857",
+  "home": "Chicago Bulls",
+  "home_id": "4",
+  "home_score": 120,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "aae8d387bd69ebd803fdc3b1e4a66a74a9fc9d6feb73f4df054001ede68519e3",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909857",
+  "team_stats": {
+    "27": {
+      "drb": 37,
+      "fga": 94,
+      "fgm": 45,
+      "fta": 28,
+      "ftm": 24,
+      "orb": 11,
+      "tov": 13,
+      "tpa": 33,
+      "tpm": 10
+    },
+    "4": {
+      "drb": 35,
+      "fga": 93,
+      "fgm": 40,
+      "fta": 30,
+      "ftm": 28,
+      "orb": 9,
+      "tov": 12,
+      "tpa": 43,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-10-25T00:00:00Z",
+  "verified": true
+}

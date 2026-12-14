@@ -1,0 +1,39 @@
+{
+  "away": "Dallas Mavericks",
+  "away_id": "6",
+  "away_score": 111,
+  "fetched_at_utc": "2026-12-14T11:38:26.425253Z",
+  "game_id": "401909933",
+  "home": "San Antonio Spurs",
+  "home_id": "24",
+  "home_score": 112,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "fd0443d61746db96bf4cd468d1bb20ac643abaa7f24fd8a57499cef7dc3bb937",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909933",
+  "team_stats": {
+    "24": {
+      "drb": 39,
+      "fga": 95,
+      "fgm": 37,
+      "fta": 39,
+      "ftm": 33,
+      "orb": 22,
+      "tov": 10,
+      "tpa": 36,
+      "tpm": 5
+    },
+    "6": {
+      "drb": 32,
+      "fga": 102,
+      "fgm": 39,
+      "fta": 26,
+      "ftm": 19,
+      "orb": 18,
+      "tov": 8,
+      "tpa": 37,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-11-05T02:30:00Z",
+  "verified": true
+}

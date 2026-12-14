@@ -1,0 +1,21 @@
+{
+  "metrics": {
+    "complete": false,
+    "eligible_completed_games": 0,
+    "models": {
+      "v2": null,
+      "v3_recency": null,
+      "v3_shot": null
+    },
+    "paired": {},
+    "sample_game_ids": [],
+    "target": 300
+  },
+  "missing_boxes": [],
+  "new_boxes": 370,
+  "new_forecasts": 11,
+  "new_outcomes": 0,
+  "run_at_utc": "2026-12-14T11:37:54.433292Z",
+  "status": "ok",
+  "warnings": []
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Oklahoma City Thunder",
+  "away_id": "25",
+  "away_score": 108,
+  "fetched_at_utc": "2026-12-14T11:38:35.883573Z",
+  "game_id": "401909975",
+  "home": "Portland Trail Blazers",
+  "home_id": "22",
+  "home_score": 118,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "2846231ecd7f263b4a11603bf468086407672cd8368a686fdd4a4fb24c7c0723",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909975",
+  "team_stats": {
+    "22": {
+      "drb": 29,
+      "fga": 81,
+      "fgm": 37,
+      "fta": 26,
+      "ftm": 25,
+      "orb": 10,
+      "tov": 18,
+      "tpa": 49,
+      "tpm": 19
+    },
+    "25": {
+      "drb": 29,
+      "fga": 88,
+      "fgm": 37,
+      "fta": 28,
+      "ftm": 23,
+      "orb": 14,
+      "tov": 15,
+      "tpa": 36,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-11-12T03:00:00Z",
+  "verified": true
+}

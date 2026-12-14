@@ -1,0 +1,39 @@
+{
+  "away": "Washington Wizards",
+  "away_id": "27",
+  "away_score": 121,
+  "fetched_at_utc": "2026-12-14T11:39:08.902309Z",
+  "game_id": "401910086",
+  "home": "Miami Heat",
+  "home_id": "14",
+  "home_score": 125,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "e9cc0af3911fc0a6cc1fce9ce9214cf32f9d1307895ba81538880d82518f8baf",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910086",
+  "team_stats": {
+    "14": {
+      "drb": 39,
+      "fga": 87,
+      "fgm": 45,
+      "fta": 35,
+      "ftm": 19,
+      "orb": 6,
+      "tov": 11,
+      "tpa": 38,
+      "tpm": 16
+    },
+    "27": {
+      "drb": 42,
+      "fga": 98,
+      "fgm": 48,
+      "fta": 12,
+      "ftm": 8,
+      "orb": 7,
+      "tov": 13,
+      "tpa": 41,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-12-04T00:30:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Washington Wizards",
+  "away_id": "27",
+  "away_score": 111,
+  "fetched_at_utc": "2026-12-14T11:38:14.577144Z",
+  "game_id": "401909882",
+  "home": "Cleveland Cavaliers",
+  "home_id": "5",
+  "home_score": 121,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "97815812f148d051391c0a1e0c05059b40689c2082b58e41f236858c53167fb1",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909882",
+  "team_stats": {
+    "27": {
+      "drb": 22,
+      "fga": 83,
+      "fgm": 44,
+      "fta": 17,
+      "ftm": 15,
+      "orb": 5,
+      "tov": 10,
+      "tpa": 32,
+      "tpm": 8
+    },
+    "5": {
+      "drb": 32,
+      "fga": 91,
+      "fgm": 43,
+      "fta": 22,
+      "ftm": 21,
+      "orb": 15,
+      "tov": 13,
+      "tpa": 38,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-10-28T23:00:00Z",
+  "verified": true
+}

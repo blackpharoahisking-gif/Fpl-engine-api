@@ -1,0 +1,39 @@
+{
+  "away": "Golden State Warriors",
+  "away_id": "9",
+  "away_score": 108,
+  "fetched_at_utc": "2026-12-14T11:38:35.659606Z",
+  "game_id": "401909974",
+  "home": "Houston Rockets",
+  "home_id": "10",
+  "home_score": 115,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "86542dc05624b884fa583f606db38152d6881d7b3201bdfa6d40b045b3fb3a59",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909974",
+  "team_stats": {
+    "10": {
+      "drb": 31,
+      "fga": 87,
+      "fgm": 44,
+      "fta": 19,
+      "ftm": 14,
+      "orb": 9,
+      "tov": 11,
+      "tpa": 36,
+      "tpm": 13
+    },
+    "9": {
+      "drb": 32,
+      "fga": 88,
+      "fgm": 36,
+      "fta": 26,
+      "ftm": 19,
+      "orb": 16,
+      "tov": 13,
+      "tpa": 51,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-11-12T02:30:00Z",
+  "verified": true
+}

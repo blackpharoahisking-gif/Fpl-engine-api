@@ -1,0 +1,39 @@
+{
+  "away": "Cleveland Cavaliers",
+  "away_id": "5",
+  "away_score": 121,
+  "fetched_at_utc": "2026-12-14T11:38:37.427371Z",
+  "game_id": "401909298",
+  "home": "Miami Heat",
+  "home_id": "14",
+  "home_score": 133,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "d08aa1b87b975bfbb5a941061ab3ff74f82ef62a510e0efeb39a6ae81608214d",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909298",
+  "team_stats": {
+    "14": {
+      "drb": 33,
+      "fga": 88,
+      "fgm": 46,
+      "fta": 37,
+      "ftm": 29,
+      "orb": 13,
+      "tov": 9,
+      "tpa": 34,
+      "tpm": 12
+    },
+    "5": {
+      "drb": 29,
+      "fga": 86,
+      "fgm": 42,
+      "fta": 25,
+      "ftm": 19,
+      "orb": 7,
+      "tov": 9,
+      "tpa": 47,
+      "tpm": 18
+    }
+  },
+  "tipoff_utc": "2026-11-14T01:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Detroit Pistons",
+  "away_id": "8",
+  "away_score": 128,
+  "fetched_at_utc": "2026-12-14T11:38:07.529469Z",
+  "game_id": "401909847",
+  "home": "Miami Heat",
+  "home_id": "14",
+  "home_score": 111,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "ed1300e0cf772c2cdc36fe72ecfd1627b1d5abffb1acdebe2231cce5c289cfde",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909847",
+  "team_stats": {
+    "14": {
+      "drb": 31,
+      "fga": 102,
+      "fgm": 39,
+      "fta": 28,
+      "ftm": 18,
+      "orb": 18,
+      "tov": 12,
+      "tpa": 51,
+      "tpm": 15
+    },
+    "8": {
+      "drb": 41,
+      "fga": 89,
+      "fgm": 47,
+      "fta": 20,
+      "ftm": 16,
+      "orb": 12,
+      "tov": 19,
+      "tpa": 38,
+      "tpm": 18
+    }
+  },
+  "tipoff_utc": "2026-10-24T00:00:00Z",
+  "verified": true
+}

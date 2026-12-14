@@ -1,0 +1,39 @@
+{
+  "away": "Oklahoma City Thunder",
+  "away_id": "25",
+  "away_score": 98,
+  "fetched_at_utc": "2026-12-14T11:38:20.262422Z",
+  "game_id": "401909902",
+  "home": "Houston Rockets",
+  "home_id": "10",
+  "home_score": 119,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "5b144f8d0cfcb3f6b3421353b58a01a9323baea41d491b4e574c2fa6eca47c1e",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909902",
+  "team_stats": {
+    "10": {
+      "drb": 31,
+      "fga": 90,
+      "fgm": 41,
+      "fta": 23,
+      "ftm": 19,
+      "orb": 13,
+      "tov": 10,
+      "tpa": 41,
+      "tpm": 18
+    },
+    "25": {
+      "drb": 32,
+      "fga": 85,
+      "fgm": 37,
+      "fta": 15,
+      "ftm": 14,
+      "orb": 10,
+      "tov": 13,
+      "tpa": 32,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-11-01T00:30:00Z",
+  "verified": true
+}

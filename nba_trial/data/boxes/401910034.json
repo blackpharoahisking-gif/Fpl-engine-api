@@ -1,0 +1,39 @@
+{
+  "away": "Indiana Pacers",
+  "away_id": "11",
+  "away_score": 106,
+  "fetched_at_utc": "2026-12-14T11:38:52.349111Z",
+  "game_id": "401910034",
+  "home": "New York Knicks",
+  "home_id": "18",
+  "home_score": 113,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "522acfe2b853ed814171ce4973ad5976014f5ff29b54ffbe853ff5ac9b9ba3c7",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910034",
+  "team_stats": {
+    "11": {
+      "drb": 35,
+      "fga": 84,
+      "fgm": 36,
+      "fta": 33,
+      "ftm": 28,
+      "orb": 7,
+      "tov": 12,
+      "tpa": 23,
+      "tpm": 6
+    },
+    "18": {
+      "drb": 38,
+      "fga": 92,
+      "fgm": 41,
+      "fta": 22,
+      "ftm": 16,
+      "orb": 12,
+      "tov": 16,
+      "tpa": 43,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-11-23T01:00:00Z",
+  "verified": true
+}

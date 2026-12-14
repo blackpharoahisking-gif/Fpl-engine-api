@@ -1,0 +1,39 @@
+{
+  "away": "Houston Rockets",
+  "away_id": "10",
+  "away_score": 110,
+  "fetched_at_utc": "2026-12-14T11:38:42.710538Z",
+  "game_id": "401909998",
+  "home": "Miami Heat",
+  "home_id": "14",
+  "home_score": 128,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "a693a2d63e579b2a86196584bdcf6e1d94476ee2f532da5f2867a04a3eb4e827",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909998",
+  "team_stats": {
+    "10": {
+      "drb": 31,
+      "fga": 92,
+      "fgm": 38,
+      "fta": 30,
+      "ftm": 24,
+      "orb": 21,
+      "tov": 14,
+      "tpa": 36,
+      "tpm": 10
+    },
+    "14": {
+      "drb": 27,
+      "fga": 92,
+      "fgm": 46,
+      "fta": 25,
+      "ftm": 18,
+      "orb": 13,
+      "tov": 9,
+      "tpa": 50,
+      "tpm": 18
+    }
+  },
+  "tipoff_utc": "2026-11-17T00:30:00Z",
+  "verified": true
+}

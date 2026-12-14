@@ -1,0 +1,39 @@
+{
+  "away": "New York Knicks",
+  "away_id": "18",
+  "away_score": 117,
+  "fetched_at_utc": "2026-12-14T11:39:05.330792Z",
+  "game_id": "401910071",
+  "home": "Chicago Bulls",
+  "home_id": "4",
+  "home_score": 123,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "26f3aecb63a08332c34c3b4a95cb10811e7caf6710afbac30ba282a31d72513b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910071",
+  "team_stats": {
+    "18": {
+      "drb": 35,
+      "fga": 87,
+      "fgm": 49,
+      "fta": 9,
+      "ftm": 8,
+      "orb": 3,
+      "tov": 13,
+      "tpa": 28,
+      "tpm": 11
+    },
+    "4": {
+      "drb": 28,
+      "fga": 92,
+      "fgm": 41,
+      "fta": 23,
+      "ftm": 21,
+      "orb": 9,
+      "tov": 10,
+      "tpa": 48,
+      "tpm": 20
+    }
+  },
+  "tipoff_utc": "2026-12-02T01:00:00Z",
+  "verified": true
+}

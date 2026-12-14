@@ -1,0 +1,39 @@
+{
+  "away": "Memphis Grizzlies",
+  "away_id": "29",
+  "away_score": 123,
+  "fetched_at_utc": "2026-12-14T11:38:11.736604Z",
+  "game_id": "401909867",
+  "home": "Sacramento Kings",
+  "home_id": "23",
+  "home_score": 112,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "703ac16112cc270bf62596fac522c252b60675b3b4ac7bcb6cb4839ba911ded8",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909867",
+  "team_stats": {
+    "23": {
+      "drb": 28,
+      "fga": 95,
+      "fgm": 44,
+      "fta": 22,
+      "ftm": 14,
+      "orb": 16,
+      "tov": 13,
+      "tpa": 33,
+      "tpm": 10
+    },
+    "29": {
+      "drb": 37,
+      "fga": 96,
+      "fgm": 42,
+      "fta": 27,
+      "ftm": 24,
+      "orb": 19,
+      "tov": 12,
+      "tpa": 41,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-10-26T01:00:00Z",
+  "verified": true
+}

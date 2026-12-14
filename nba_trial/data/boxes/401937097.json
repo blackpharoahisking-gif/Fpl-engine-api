@@ -1,0 +1,39 @@
+{
+  "away": "Milwaukee Bucks",
+  "away_id": "15",
+  "away_score": 109,
+  "fetched_at_utc": "2026-12-14T11:39:10.206437Z",
+  "game_id": "401937097",
+  "home": "Utah Jazz",
+  "home_id": "26",
+  "home_score": 136,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "b87dbd5be5569d5c5f12c267806ee407a2cdf36ecb1e69f68e867033f529eb5e",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937097",
+  "team_stats": {
+    "15": {
+      "drb": 27,
+      "fga": 95,
+      "fgm": 37,
+      "fta": 24,
+      "ftm": 20,
+      "orb": 14,
+      "tov": 14,
+      "tpa": 42,
+      "tpm": 15
+    },
+    "26": {
+      "drb": 34,
+      "fga": 89,
+      "fgm": 49,
+      "fta": 31,
+      "ftm": 26,
+      "orb": 11,
+      "tov": 9,
+      "tpa": 33,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-12-06T22:00:00Z",
+  "verified": true
+}

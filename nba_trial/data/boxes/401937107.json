@@ -1,0 +1,39 @@
+{
+  "away": "New York Knicks",
+  "away_id": "18",
+  "away_score": 114,
+  "fetched_at_utc": "2026-12-14T11:39:12.567831Z",
+  "game_id": "401937107",
+  "home": "Charlotte Hornets",
+  "home_id": "30",
+  "home_score": 103,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "51ac116fd668472b3128f38ac2f575b1a3b47e38f6d10c510005eea9f883ac94",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401937107",
+  "team_stats": {
+    "18": {
+      "drb": 25,
+      "fga": 82,
+      "fgm": 40,
+      "fta": 24,
+      "ftm": 21,
+      "orb": 10,
+      "tov": 7,
+      "tpa": 35,
+      "tpm": 13
+    },
+    "30": {
+      "drb": 27,
+      "fga": 73,
+      "fgm": 33,
+      "fta": 27,
+      "ftm": 20,
+      "orb": 11,
+      "tov": 17,
+      "tpa": 45,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-12-11T00:00:00Z",
+  "verified": true
+}

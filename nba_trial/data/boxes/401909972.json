@@ -1,0 +1,39 @@
+{
+  "away": "Brooklyn Nets",
+  "away_id": "17",
+  "away_score": 145,
+  "fetched_at_utc": "2026-12-14T11:38:35.250581Z",
+  "game_id": "401909972",
+  "home": "New Orleans Pelicans",
+  "home_id": "3",
+  "home_score": 111,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "33c2ea543e465eb2a98da3d3312fe22eb510fc123d6b8938ddd0ac7b844659b8",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909972",
+  "team_stats": {
+    "17": {
+      "drb": 31,
+      "fga": 79,
+      "fgm": 45,
+      "fta": 42,
+      "ftm": 35,
+      "orb": 11,
+      "tov": 13,
+      "tpa": 41,
+      "tpm": 20
+    },
+    "3": {
+      "drb": 19,
+      "fga": 77,
+      "fgm": 34,
+      "fta": 38,
+      "ftm": 31,
+      "orb": 9,
+      "tov": 16,
+      "tpa": 30,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-11-12T01:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "San Antonio Spurs",
+  "away_id": "24",
+  "away_score": 125,
+  "fetched_at_utc": "2026-12-14T11:38:29.924740Z",
+  "game_id": "401909944",
+  "home": "Portland Trail Blazers",
+  "home_id": "22",
+  "home_score": 103,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "95d126cc06a3a689413f0ac8cf47f6b49094e818cae9fcb5ea0abb3cf979250e",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909944",
+  "team_stats": {
+    "22": {
+      "drb": 30,
+      "fga": 84,
+      "fgm": 35,
+      "fta": 30,
+      "ftm": 24,
+      "orb": 8,
+      "tov": 17,
+      "tpa": 35,
+      "tpm": 9
+    },
+    "24": {
+      "drb": 37,
+      "fga": 90,
+      "fgm": 40,
+      "fta": 30,
+      "ftm": 28,
+      "orb": 14,
+      "tov": 16,
+      "tpa": 44,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-11-08T03:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Cleveland Cavaliers",
+  "away_id": "5",
+  "away_score": 112,
+  "fetched_at_utc": "2026-12-14T11:38:31.567127Z",
+  "game_id": "401909953",
+  "home": "Charlotte Hornets",
+  "home_id": "30",
+  "home_score": 124,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "17a656f3bfb5ab4111a559a1a333d33a818b90b19d45adf5fde7a124f77302c9",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909953",
+  "team_stats": {
+    "30": {
+      "drb": 32,
+      "fga": 93,
+      "fgm": 44,
+      "fta": 16,
+      "ftm": 13,
+      "orb": 17,
+      "tov": 13,
+      "tpa": 46,
+      "tpm": 23
+    },
+    "5": {
+      "drb": 28,
+      "fga": 82,
+      "fgm": 42,
+      "fta": 18,
+      "ftm": 14,
+      "orb": 4,
+      "tov": 13,
+      "tpa": 35,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-11-10T00:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Sacramento Kings",
+  "away_id": "23",
+  "away_score": 115,
+  "fetched_at_utc": "2026-12-14T11:38:22.227139Z",
+  "game_id": "401909913",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "home_score": 100,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "6dd3d83a8f2c3004a43defc48147e1ffed802cb7fe78470ffccec9b35cd5bd52",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909913",
+  "team_stats": {
+    "23": {
+      "drb": 32,
+      "fga": 82,
+      "fgm": 43,
+      "fta": 15,
+      "ftm": 10,
+      "orb": 10,
+      "tov": 17,
+      "tpa": 43,
+      "tpm": 19
+    },
+    "6": {
+      "drb": 25,
+      "fga": 78,
+      "fgm": 32,
+      "fta": 35,
+      "ftm": 29,
+      "orb": 10,
+      "tov": 16,
+      "tpa": 33,
+      "tpm": 7
+    }
+  },
+  "tipoff_utc": "2026-11-03T01:00:00Z",
+  "verified": true
+}

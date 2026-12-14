@@ -1,0 +1,39 @@
+{
+  "away": "Portland Trail Blazers",
+  "away_id": "22",
+  "away_score": 96,
+  "fetched_at_utc": "2026-12-14T11:38:50.406389Z",
+  "game_id": "401910024",
+  "home": "New York Knicks",
+  "home_id": "18",
+  "home_score": 97,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "355aec9e8c1ef186e0d482b92d25a7b9b21dbbf8382c41cfe93a3f137e7c1bb7",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910024",
+  "team_stats": {
+    "18": {
+      "drb": 31,
+      "fga": 87,
+      "fgm": 37,
+      "fta": 6,
+      "ftm": 4,
+      "orb": 11,
+      "tov": 12,
+      "tpa": 42,
+      "tpm": 19
+    },
+    "22": {
+      "drb": 33,
+      "fga": 85,
+      "fgm": 36,
+      "fta": 17,
+      "ftm": 13,
+      "orb": 14,
+      "tov": 13,
+      "tpa": 38,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-11-22T00:30:00Z",
+  "verified": true
+}

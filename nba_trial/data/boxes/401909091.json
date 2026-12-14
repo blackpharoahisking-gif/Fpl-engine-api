@@ -1,0 +1,39 @@
+{
+  "away": "Minnesota Timberwolves",
+  "away_id": "16",
+  "away_score": 131,
+  "fetched_at_utc": "2026-12-14T11:38:04.642402Z",
+  "game_id": "401909091",
+  "home": "Miami Heat",
+  "home_id": "14",
+  "home_score": 106,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "03396c7de749b6d9ec9b69a1bdb26b475493ae8c5636afffbed320d0ab28c9a0",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909091",
+  "team_stats": {
+    "14": {
+      "drb": 30,
+      "fga": 81,
+      "fgm": 39,
+      "fta": 26,
+      "ftm": 20,
+      "orb": 4,
+      "tov": 18,
+      "tpa": 33,
+      "tpm": 8
+    },
+    "16": {
+      "drb": 35,
+      "fga": 98,
+      "fgm": 46,
+      "fta": 29,
+      "ftm": 18,
+      "orb": 17,
+      "tov": 14,
+      "tpa": 50,
+      "tpm": 21
+    }
+  },
+  "tipoff_utc": "2026-10-21T23:30:00Z",
+  "verified": true
+}

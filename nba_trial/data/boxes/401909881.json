@@ -1,0 +1,39 @@
+{
+  "away": "Miami Heat",
+  "away_id": "14",
+  "away_score": 129,
+  "fetched_at_utc": "2026-12-14T11:38:14.307976Z",
+  "game_id": "401909881",
+  "home": "Atlanta Hawks",
+  "home_id": "1",
+  "home_score": 117,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "2d1fb7086a328dcfe45cd0ee19d9b0e67348df5b827064c5f69453ed6ae814f9",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909881",
+  "team_stats": {
+    "1": {
+      "drb": 31,
+      "fga": 96,
+      "fgm": 46,
+      "fta": 14,
+      "ftm": 9,
+      "orb": 9,
+      "tov": 15,
+      "tpa": 38,
+      "tpm": 16
+    },
+    "14": {
+      "drb": 40,
+      "fga": 96,
+      "fgm": 51,
+      "fta": 23,
+      "ftm": 16,
+      "orb": 12,
+      "tov": 14,
+      "tpa": 29,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-10-28T23:00:00Z",
+  "verified": true
+}

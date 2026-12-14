@@ -1,0 +1,39 @@
+{
+  "away": "Houston Rockets",
+  "away_id": "10",
+  "away_score": 107,
+  "fetched_at_utc": "2026-12-14T11:39:16.967924Z",
+  "game_id": "401910101",
+  "home": "Chicago Bulls",
+  "home_id": "4",
+  "home_score": 115,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "274731ead3ebdcdd8725d92afaaaec271ea946c27f352407b134445b35bf09dc",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910101",
+  "team_stats": {
+    "10": {
+      "drb": 24,
+      "fga": 91,
+      "fgm": 45,
+      "fta": 14,
+      "ftm": 12,
+      "orb": 11,
+      "tov": 13,
+      "tpa": 29,
+      "tpm": 5
+    },
+    "4": {
+      "drb": 33,
+      "fga": 83,
+      "fgm": 44,
+      "fta": 13,
+      "ftm": 12,
+      "orb": 7,
+      "tov": 17,
+      "tpa": 40,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-12-13T23:00:00Z",
+  "verified": true
+}

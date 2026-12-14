@@ -1,0 +1,155 @@
+{
+  "count_boxes": 370,
+  "count_forecasts": 11,
+  "games": [
+    {
+      "away": "Toronto Raptors",
+      "captured_at_utc": "2026-12-14T11:39:17.412605Z",
+      "game_id": "401910104",
+      "home": "Charlotte Hornets",
+      "probability_home": {
+        "v2": 0.31676058235184884,
+        "v3_recency": 0.3419350643989672,
+        "v3_shot": 0.29316503901283414
+      },
+      "tipoff_utc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "away": "Brooklyn Nets",
+      "captured_at_utc": "2026-12-14T11:39:17.424481Z",
+      "game_id": "401910105",
+      "home": "Detroit Pistons",
+      "probability_home": {
+        "v2": 0.6980373979830439,
+        "v3_recency": 0.6810090627962969,
+        "v3_shot": 0.7390782715378554
+      },
+      "tipoff_utc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "away": "Philadelphia 76ers",
+      "captured_at_utc": "2026-12-14T11:39:17.436100Z",
+      "game_id": "401910106",
+      "home": "Orlando Magic",
+      "probability_home": {
+        "v2": 0.5371590674460508,
+        "v3_recency": 0.5996518080660935,
+        "v3_shot": 0.5236391521823732
+      },
+      "tipoff_utc": "2026-12-15T00:00:00Z"
+    },
+    {
+      "away": "Washington Wizards",
+      "captured_at_utc": "2026-12-14T11:39:17.447676Z",
+      "game_id": "401910107",
+      "home": "Boston Celtics",
+      "probability_home": {
+        "v2": 0.7561503881246868,
+        "v3_recency": 0.7735948100178599,
+        "v3_shot": 0.8083502770146892
+      },
+      "tipoff_utc": "2026-12-15T00:30:00Z"
+    },
+    {
+      "away": "Miami Heat",
+      "captured_at_utc": "2026-12-14T11:39:17.459092Z",
+      "game_id": "401910108",
+      "home": "Chicago Bulls",
+      "probability_home": {
+        "v2": 0.32921487243472797,
+        "v3_recency": 0.3140098658098503,
+        "v3_shot": 0.338951102274132
+      },
+      "tipoff_utc": "2026-12-15T01:00:00Z"
+    },
+    {
+      "away": "Milwaukee Bucks",
+      "captured_at_utc": "2026-12-14T11:39:17.470586Z",
+      "game_id": "401910109",
+      "home": "Dallas Mavericks",
+      "probability_home": {
+        "v2": 0.7096370245775352,
+        "v3_recency": 0.7238289080596843,
+        "v3_shot": 0.7370273715875791
+      },
+      "tipoff_utc": "2026-12-15T01:00:00Z"
+    },
+    {
+      "away": "Golden State Warriors",
+      "captured_at_utc": "2026-12-14T11:39:17.482080Z",
+      "game_id": "401910110",
+      "home": "Memphis Grizzlies",
+      "probability_home": {
+        "v2": 0.6210169404990934,
+        "v3_recency": 0.6169090751205781,
+        "v3_shot": 0.6417491177490426
+      },
+      "tipoff_utc": "2026-12-15T01:00:00Z"
+    },
+    {
+      "away": "New York Knicks",
+      "captured_at_utc": "2026-12-14T11:39:17.493479Z",
+      "game_id": "401910111",
+      "home": "Houston Rockets",
+      "probability_home": {
+        "v2": 0.7106886641088825,
+        "v3_recency": 0.7414562479783285,
+        "v3_shot": 0.6949269196240252
+      },
+      "tipoff_utc": "2026-12-15T01:30:00Z"
+    },
+    {
+      "away": "Atlanta Hawks",
+      "captured_at_utc": "2026-12-14T11:39:17.504925Z",
+      "game_id": "401910112",
+      "home": "Phoenix Suns",
+      "probability_home": {
+        "v2": 0.419297094458075,
+        "v3_recency": 0.39678020020051763,
+        "v3_shot": 0.39955369275104424
+      },
+      "tipoff_utc": "2026-12-15T02:00:00Z"
+    },
+    {
+      "away": "Minnesota Timberwolves",
+      "captured_at_utc": "2026-12-14T11:39:17.516555Z",
+      "game_id": "401910113",
+      "home": "Utah Jazz",
+      "probability_home": {
+        "v2": 0.20283177006761618,
+        "v3_recency": 0.20840534595739899,
+        "v3_shot": 0.2094431164196152
+      },
+      "tipoff_utc": "2026-12-15T02:00:00Z"
+    },
+    {
+      "away": "New Orleans Pelicans",
+      "captured_at_utc": "2026-12-14T11:39:17.528011Z",
+      "game_id": "401910114",
+      "home": "Los Angeles Lakers",
+      "probability_home": {
+        "v2": 0.7606820627861249,
+        "v3_recency": 0.746257210729825,
+        "v3_shot": 0.7817421414436941
+      },
+      "tipoff_utc": "2026-12-15T03:00:00Z"
+    }
+  ],
+  "metrics": {
+    "complete": false,
+    "eligible_completed_games": 0,
+    "models": {
+      "v2": null,
+      "v3_recency": null,
+      "v3_shot": null
+    },
+    "paired": {},
+    "sample_game_ids": [],
+    "target": 300
+  },
+  "missing_boxes": [],
+  "published_at_utc": "2026-12-14T11:39:17.590740+00:00",
+  "run_at_utc": "2026-12-14T11:37:54.433292Z",
+  "status": "ok",
+  "warnings": []
+}

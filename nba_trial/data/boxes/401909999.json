@@ -1,0 +1,39 @@
+{
+  "away": "Portland Trail Blazers",
+  "away_id": "22",
+  "away_score": 98,
+  "fetched_at_utc": "2026-12-14T11:38:42.981817Z",
+  "game_id": "401909999",
+  "home": "Minnesota Timberwolves",
+  "home_id": "16",
+  "home_score": 106,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "78a8df7cfab0e57eb7c1fe36aa54f52406c4134dbcd77849dc0b8f340ad5b671",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909999",
+  "team_stats": {
+    "16": {
+      "drb": 39,
+      "fga": 87,
+      "fgm": 33,
+      "fta": 39,
+      "ftm": 30,
+      "orb": 14,
+      "tov": 13,
+      "tpa": 34,
+      "tpm": 10
+    },
+    "22": {
+      "drb": 37,
+      "fga": 95,
+      "fgm": 37,
+      "fta": 15,
+      "ftm": 12,
+      "orb": 12,
+      "tov": 13,
+      "tpa": 41,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-11-17T01:00:00Z",
+  "verified": true
+}

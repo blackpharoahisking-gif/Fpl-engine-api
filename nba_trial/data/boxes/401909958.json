@@ -1,0 +1,39 @@
+{
+  "away": "San Antonio Spurs",
+  "away_id": "24",
+  "away_score": 122,
+  "fetched_at_utc": "2026-12-14T11:38:32.393128Z",
+  "game_id": "401909958",
+  "home": "Phoenix Suns",
+  "home_id": "21",
+  "home_score": 96,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "32b78ab8a40cf5a36db5146313522b387c0a8c8a2a10548fd7d28399229e646a",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909958",
+  "team_stats": {
+    "21": {
+      "drb": 24,
+      "fga": 89,
+      "fgm": 35,
+      "fta": 19,
+      "ftm": 17,
+      "orb": 11,
+      "tov": 7,
+      "tpa": 26,
+      "tpm": 9
+    },
+    "24": {
+      "drb": 40,
+      "fga": 89,
+      "fgm": 46,
+      "fta": 25,
+      "ftm": 19,
+      "orb": 14,
+      "tov": 9,
+      "tpa": 30,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-11-10T02:00:00Z",
+  "verified": true
+}
