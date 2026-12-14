@@ -1,0 +1,92 @@
+name: NBA 300 Public Forecast and Dashboard
+on:
+  schedule:
+    - cron: '4,24,44 * * * *'
+  workflow_dispatch:
+  push:
+    paths:
+      - '.github/workflows/nba-300-public.yml'
+      - 'nba_trial/pipeline.py'
+      - 'nba_trial/validate_before_commit.py'
+      - 'nba_trial/tests/**'
+      - 'nba_trial/dashboard/build.py'
+      - 'nba_trial/dashboard/index.html'
+permissions:
+  contents: write
+concurrency:
+  group: nba-public-300
+  cancel-in-progress: false
+jobs:
+  forecast:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - name: Verify fixed model code and archive safety
+        run: python -m unittest discover -s nba_trial/tests -v
+      - name: Fetch NBA box scores; predict only before tipoff; score archived matches
+        run: python -m nba_trial.pipeline
+      - name: Build public dashboard JSON
+        run: python -m nba_trial.dashboard.build
+      - name: Reject forecasts too close to tipoff
+        run: python -m nba_trial.validate_before_commit
+      - name: Commit immutable records and dashboard
+        run: |
+          set -euo pipefail
+          git config user.name 'nba-300-trial[bot]'
+          git config user.email 'nba-300-trial[bot]@users.noreply.github.com'
+          git add nba_trial/data nba_trial/dashboard/data.json
+          if git diff --cached --quiet; then
+            echo "No new public evidence"
+            exit 0
+          fi
+          git commit -m "nba-trial: publish independently archived pretip evidence [skip ci]"
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git -c rebase.autoStash=false rebase -X ours origin/main
+            if git push origin HEAD:main; then
+              echo "Public forecasts and dashboard persisted"
+              exit 0
+            fi
+            sleep 2
+          done
+          echo "Unable to publish verified NBA evidence after retries"
+          exit 1
+  pages:
+    needs: forecast
+    if: needs.forecast.result == 'success'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    permissions:
+      contents: read
+      pages: write
+      id-token: write
+    environment:
+      name: github-pages
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - name: Create dedicated NBA site path
+        run: |
+          mkdir -p _site/nba-trial
+          cp nba_trial/dashboard/index.html _site/nba-trial/index.html
+          cp nba_trial/dashboard/data.json _site/nba-trial/data.json
+          touch _site/.nojekyll
+      - name: Configure Pages
+        uses: actions/configure-pages@v5
+        with:
+          enablement: true
+      - name: Upload static website
+        uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+      - name: Deploy GitHub Pages
+        uses: actions/deploy-pages@v4
