@@ -76,6 +76,7 @@
 <h2>Verified bookmaker odds feed</h2>
 <p class="hint">Optional automated reference from <a href="https://the-odds-api.com/sports/nba-odds.html" target="_blank" rel="noopener">The Odds API</a> (not Yahoo). Each quote identifies the bookmaker and source update time. Prices are never invented; older quotes are marked stale and cannot pass the value gate.</p>
 <div id="odds-feed-status" class="odds-status warn">Checking live odds connection…</div>
+<p class="odds-small">Setup (one time): <a href="https://the-odds-api.com/" target="_blank" rel="noopener">Get a free odds API key</a>, then <a href="https://github.com/blackpharoahisking-gif/Fpl-engine-api/settings/secrets/actions" target="_blank" rel="noopener">add it as the GitHub Actions secret THE_ODDS_API_KEY</a>. Your key is never placed in the public HTML.</p>
 <div class="scroll"><table><thead><tr><th>Fixture</th><th>Best observed home moneyline</th><th>Best observed away moneyline</th><th>Source freshness</th></tr></thead><tbody id="odds-feed-rows"><tr><td colspan="4">Checking bookmaker feed…</td></tr></tbody></table></div>
 <p class="odds-note">Best observed prices may come from different sportsbooks, may not be available in Saint Lucia, and are not guaranteed executable. The API polling interval and bookmaker update time are shown separately. Verify your own bookmaker's price before constructing a ticket.</p>
 </section>
