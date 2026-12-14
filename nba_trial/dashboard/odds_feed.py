@@ -48,7 +48,8 @@ def read(path):
         return {}
 
 
-def write_if_changed(value, path=DEST):
+def write_if_changed(value, path=None):
+    path = DEST if path is None else path
     rendered = json.dumps(value, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
     if path.exists() and path.read_text(encoding="utf-8") == rendered:
         return False
