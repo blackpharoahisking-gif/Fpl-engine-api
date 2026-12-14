@@ -77,7 +77,7 @@ let yahooGames=[];
 const yahooSelection = {game:"",side:"home",price:""};
 function moneylineToDecimal(text){
   const raw=String(text||"").trim();
-  if(!/^[+-]?\\d+(?:\\.\\d+)?$/.test(raw))return null;
+  if(!/^[+-]?\d+(?:\.\d+)?$/.test(raw))return null;
   const a=Number(raw);
   if(!Number.isFinite(a)||a===0||Math.abs(a)<100)return null;
   return a>0?1+a/100:1+100/Math.abs(a);
