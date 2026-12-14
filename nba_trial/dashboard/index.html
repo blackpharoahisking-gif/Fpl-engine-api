@@ -10,6 +10,21 @@
 *{box-sizing:border-box}body{margin:0;background:radial-gradient(circle at 75% 0%,#183e53 0%,transparent 36%),var(--bg);color:var(--txt);font:15px/1.48 system-ui,-apple-system,"Segoe UI",sans-serif}a{color:var(--cyan);text-decoration:none}a:hover{text-decoration:underline}
 .wrap{max-width:1120px;margin:auto;padding:26px 20px 66px}.eyebrow{display:flex;align-items:center;gap:10px;color:var(--green);font-size:.76rem;letter-spacing:.13em;text-transform:uppercase;font-weight:800}.pulse{width:8px;height:8px;border-radius:50%;background:var(--green);box-shadow:0 0 14px #65dab477}h1{font-size:clamp(2.1rem,5.5vw,4.3rem);line-height:1.06;margin:16px 0 10px;letter-spacing:-.045em;font-weight:790}.lede{color:var(--muted);max-width:690px;font-size:1.05rem;margin:0 0 12px}.status{display:flex;flex-wrap:wrap;gap:14px;align-items:center;color:var(--muted);font-size:.86rem}.status strong{color:var(--txt)}.grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;margin:30px 0 24px}.stat{background:linear-gradient(150deg,#132840,#0f1c2e);border:1px solid var(--border);border-radius:18px;padding:20px}.stat .label{color:var(--muted);font-size:.83rem}.stat .num{font-weight:780;line-height:1.3;font-size:clamp(1.6rem,3.5vw,2.5rem);letter-spacing:-.04em;margin:5px 0}.stat .sub{font-size:.76rem;color:var(--muted)}.stat.accent .num{color:var(--green)}.progress{height:7px;background:#2a3d52;border-radius:30px;overflow:hidden;margin-top:12px}.progress>div{height:100%;width:0;background:linear-gradient(90deg,var(--cyan),var(--green));transition:width .5s}
 .panel{background:linear-gradient(145deg,#0f1e31,#0d192a);border:1px solid var(--border);border-radius:18px;padding:22px;margin-top:18px}.panel h2{margin:0 0 6px;font-size:1.15rem;letter-spacing:-.02em}.hint{margin:0 0 16px;color:var(--muted);font-size:.86rem}.scroll{overflow-x:auto}table{width:100%;border-collapse:collapse;font-size:.9rem;min-width:700px}th{text-align:right;font-size:.73rem;text-transform:uppercase;letter-spacing:.09em;font-weight:700;color:var(--muted);border-bottom:1px solid var(--border);padding:12px 11px}th:first-child,td:first-child{text-align:left}td{padding:15px 11px;text-align:right;border-bottom:1px solid #21334a}tr:last-child td{border-bottom:0}td strong{display:block;font-weight:680}td small{display:block;color:var(--muted);font-size:.78rem}.pct{font-variant-numeric:tabular-nums;font-weight:700}.pct.focus{color:var(--green)}.pill{background:#203348;border:1px solid #39536d;color:var(--txt);display:inline-flex;align-items:center;border-radius:30px;padding:3px 10px;font-size:.72rem;white-space:nowrap}.pill.future{color:var(--cyan);border-color:#285d73}.pill.done{color:var(--green);border-color:#295e54}.pill.alert{color:var(--amber);border-color:#795232}.two{display:grid;grid-template-columns:1fr 1fr;gap:18px}.model{display:grid;grid-template-columns:1fr auto auto;gap:12px;border-bottom:1px solid #29405a;padding:12px 0;align-items:center}.model:last-child{border:0}.model span:first-child{color:var(--txt)}.model span:nth-child(2){font-variant-numeric:tabular-nums;color:var(--muted);font-size:.85rem}.small{font-size:.85rem;color:var(--muted)}footer{margin-top:26px;font-size:.83rem;color:var(--muted)}.err{color:var(--amber)}button{border:1px solid #4c7690;border-radius:10px;background:#1b384e;color:var(--txt);cursor:pointer;padding:8px 12px;font:inherit;font-weight:600}button:hover{background:#26506b}@media(max-width:820px){.grid{grid-template-columns:repeat(2,minmax(0,1fr))}.two{grid-template-columns:1fr}}@media(max-width:500px){.wrap{padding:20px 13px 45px}.stat{padding:15px}.grid{gap:9px}.panel{padding:15px}.status{font-size:.78rem}}
+
+/* Yahoo moneyline reference and fair-value comparison */
+.yahoo-panel{border-color:#36536d}
+.yahoo-link{display:inline-flex;align-items:center;gap:6px;padding:8px 0;font-weight:700}
+.yahoo-form{display:grid;grid-template-columns:minmax(180px,2fr) minmax(130px,1fr) minmax(130px,1fr);gap:12px;margin:16px 0 12px}
+.yahoo-form label{font-size:.82rem;color:var(--muted);display:block;margin:0 0 5px}
+.yahoo-form select,.yahoo-form input{font:inherit;width:100%;background:#13243a;border:1px solid #43607e;border-radius:10px;padding:11px;color:var(--txt);min-height:44px}
+.yahoo-form input:focus,.yahoo-form select:focus{outline:2px solid var(--cyan);outline-offset:1px}
+.yahoo-value-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-top:13px}
+.yahoo-value{border:1px solid #31485f;background:#12263d;border-radius:12px;padding:12px}
+.yahoo-value .kv{font-size:1.25rem;font-weight:760;letter-spacing:-.03em}
+.yahoo-value .key{font-size:.76rem;color:var(--muted)}
+.yahoo-tip{color:var(--muted);font-size:.82rem;margin:12px 0 0}
+.yahoo-state{font-weight:700;color:var(--amber)}
+@media(max-width:650px){.yahoo-form{grid-template-columns:1fr}.yahoo-value-grid{grid-template-columns:1fr 1fr}.yahoo-value:last-child{grid-column:1 / -1}}
 </style>
 </head>
 <body><main class="wrap">
@@ -26,6 +41,24 @@
 <section class="panel"><h2>Game-by-game model probabilities</h2><p class="hint">Percentages are the probability of a <strong>home win</strong>. Times are Saint Lucia local time (AST, UTC−4). Hover over a probability to see the corresponding away probability.</p>
 <div class="scroll"><table><thead><tr><th>Fixture</th><th>Tipoff</th><th>V2 Eight Factors</th><th>V3 Recency</th><th>V3 Shot Profile</th><th>State</th></tr></thead><tbody id="games"><tr><td colspan="6">Loading archived forecasts...</td></tr></tbody></table></div>
 </section>
+
+<section class="panel yahoo-panel" id="yahoo-moneyline">
+<h2>Yahoo Sports · Preferred moneyline reference</h2>
+<p class="hint">Use <strong>Yahoo Sports</strong> as the standard comparison price, then verify your actual bookmaker's offered odds before betting. Yahoo prices are not automatically imported here. Enter the displayed American moneyline to calculate the theoretical difference against the three frozen models.</p>
+<a class="yahoo-link" href="https://sports.yahoo.com/nba/odds/" target="_blank" rel="noopener noreferrer">Open Yahoo NBA moneyline odds ↗</a>
+<div class="yahoo-form">
+<div><label for="yahoo-game">Game</label><select id="yahoo-game"><option value="">Loading archived games…</option></select></div>
+<div><label for="yahoo-side">Pick</label><select id="yahoo-side"><option value="home">Home team</option><option value="away">Away team</option></select></div>
+<div><label for="yahoo-price">Yahoo American moneyline</label><input id="yahoo-price" type="text" inputmode="text" autocomplete="off" placeholder="e.g. -150 or +130"></div>
+</div>
+<div class="yahoo-value-grid">
+<div class="yahoo-value"><div class="key">Yahoo implied win probability</div><div class="kv" id="yahoo-implied">—</div></div>
+<div class="yahoo-value"><div class="key">Conservative model probability</div><div class="kv" id="yahoo-conservative">—</div></div>
+<div class="yahoo-value"><div class="key">Indicative model edge</div><div class="kv" id="yahoo-edge">—</div></div>
+</div>
+<p class="yahoo-tip" id="yahoo-note">Choose a game and enter the actual Yahoo price to see the comparison. No moneyline is assumed.</p>
+<p class="yahoo-tip"><span class="yahoo-state">Experimental models:</span> until the 300-game prospective trial provides calibration evidence, a positive model edge is not proof of a profitable bet. This calculator does not construct or submit wagers.</p>
+</section>
 <div class="two">
 <section class="panel"><h2>Verified model performance</h2><p class="hint">Actual results only; smaller Brier and log loss values are better.</p><div id="performance"><p class="small">Awaiting first scored game.</p></div></section>
 <section class="panel"><h2>Trial safeguards</h2><p class="hint">Frozen coefficients and a single consistent sampling rule.</p><div class="model"><span>V2 Eight Factors</span><span>Frozen</span><span class="pill done">Locked</span></div><div class="model"><span>V3 Recency</span><span>Frozen</span><span class="pill done">Locked</span></div><div class="model"><span>V3 Shot Profile</span><span>Frozen</span><span class="pill done">Locked</span></div><div class="model"><span>Numerical injury penalty</span><span>OFF</span><span class="pill done">Locked</span></div><p class="small">Milestones: 50, 100, 200 and 300 distinct completed eligible games. Unarchived or late forecasts do not count.</p></section>
@@ -39,6 +72,41 @@ function esc(t){return String(t==null?'':t).replace(/[&<>"']/g,c=>({'&':'&amp;',
 function pct(p){return (Number(p)*100).toFixed(1)+'%';}
 function num(v){return Number(v||0).toLocaleString('en-US');}
 const local=t=>new Date(t).toLocaleString('en-US',{timeZone:'America/St_Lucia',month:'short',day:'numeric',hour:'numeric',minute:'2-digit'});
+
+let yahooGames=[];
+const yahooSelection = {game:"",side:"home",price:""};
+function moneylineToDecimal(text){
+  const raw=String(text||"").trim();
+  if(!/^[+-]?\\d+(?:\\.\\d+)?$/.test(raw))return null;
+  const a=Number(raw);
+  if(!Number.isFinite(a)||a===0||Math.abs(a)<100)return null;
+  return a>0?1+a/100:1+100/Math.abs(a);
+}
+function updateYahooValue(){
+ const g=yahooGames.find(v=>String(v.game_id)===el('yahoo-game').value);
+ const side=el('yahoo-side').value;
+ const dec=moneylineToDecimal(el('yahoo-price').value);
+ const team=g?(side==="away"?g.away:g.home):"";
+ const p=g?g.probability_home||{}:{};
+ const all=['v2','v3_recency','v3_shot'].map(k=>Number(p[k])).filter(x=>Number.isFinite(x)&&x>=0&&x<=1).map(x=>side==="away"?1-x:x);
+ const conservative=all.length===3?Math.min(...all):null;
+ const implied=dec?1/dec:null;
+ const edge=implied!=null&&conservative!=null?100*(conservative-implied):null;
+ el('yahoo-implied').textContent=implied!=null?pct(implied):"—";
+ el('yahoo-conservative').textContent=conservative!=null?pct(conservative):"—";
+ el('yahoo-edge').textContent=edge!=null?(edge>0?"+":"")+edge.toFixed(1)+" pp":"—";
+ el('yahoo-edge').style.color=edge==null?'var(--txt)':edge>0?'var(--green)':'var(--amber)';
+ el('yahoo-note').textContent=!g?"No archived game selected":!el('yahoo-price').value.trim()?"Enter Yahoo's displayed moneyline for "+team+" (example: -150 or +130).":!dec?"Enter a valid American moneyline, such as -120 or +145.":conservative==null?"Incomplete frozen-model probabilities; no comparison.":"For "+team+", Yahoo's entered odds are "+(dec.toFixed(3))+" decimal. "+(edge>0?"The unvalidated model estimate exceeds the break-even probability; verify the price and all slip gates.":"The conservative model does not show an edge at this price.");
+}
+function setYahooGames(games){
+ yahooGames=(games||[]).slice().sort((a,b)=>new Date(a.tipoff_utc)-new Date(b.tipoff_utc));
+ const current=el('yahoo-game').value;
+ const opts=yahooGames.map(g=>'<option value="'+esc(g.game_id)+'">'+esc(g.away)+' at '+esc(g.home)+' · '+esc(local(g.tipoff_utc))+'</option>').join('');
+ el('yahoo-game').innerHTML='<option value="">Choose a game</option>'+opts;
+ if(yahooGames.some(g=>String(g.game_id)===current))el('yahoo-game').value=current;
+ updateYahooValue();
+}
+
 async function load(){
 el('health').textContent='Checking published evidence…';
 try{
@@ -54,6 +122,7 @@ el('integrity').textContent=d.status==='ok'&&bad===0?'PASS':'CHECK';
 el('integrity-sub').textContent=bad?bad+' warning(s) in last run':'Last run reported no warnings';
 el('health').textContent='Archive: '+(d.status||'unknown').toUpperCase()+' · '+games.length+' published forecasts';
 el('last').textContent='Last successful run: '+(d.run_at_utc?local(d.run_at_utc):'not yet recorded')+' AST';
+setYahooGames(games);
 const now=Date.now();games.sort((a,b)=>new Date(b.tipoff_utc)-new Date(a.tipoff_utc));
 el('games').innerHTML=games.length?games.map(g=>{
 const p=g.probability_home||{};const tip=new Date(g.tipoff_utc).getTime();const isDone=!!g.outcome;const isLive=tip<=now&&!isDone;const label=isDone?'Result recorded':isLive?'Pending result':'Pretip archived';const cls=isDone?'done':isLive?'alert':'future';
@@ -65,6 +134,7 @@ const modelRows=[['V2 Eight Factors','v2'],['V3 Recency','v3_recency'],['V3 Shot
 el('performance').innerHTML=scored?modelRows.map(([name,k])=>{const v=models[k]||{};return '<div class="model"><span>'+name+'</span><span>Accuracy '+(v.accuracy==null?'—':pct(v.accuracy))+' · Brier '+(v.brier==null?'—':Number(v.brier).toFixed(3))+'</span></div>';}).join(''):'<p class="small">No eligible completed games have been scored yet. Performance will appear automatically once archived forecasts meet final results.</p>';
 }catch(err){el('health').innerHTML='<span class="err">Public feed unavailable: '+esc(err.message)+'</span>';el('last').textContent='The publisher may still be initializing. Try refresh.';}
 }
+['yahoo-game','yahoo-side','yahoo-price'].forEach(id=>el(id).addEventListener(id==='yahoo-price'?'input':'change',updateYahooValue));
 load();setInterval(load,300000);
 </script>
 </body></html>
