@@ -1,0 +1,39 @@
+{
+  "away": "Atlanta Hawks",
+  "away_id": "1",
+  "away_score": 106,
+  "fetched_at_utc": "2026-12-15T08:57:22.956167Z",
+  "game_id": "401910112",
+  "home": "Phoenix Suns",
+  "home_id": "21",
+  "home_score": 124,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "80f03b64a16f01d8b54a44bd8c4fe91cd7fb3fa58ecb5440f25dcc7dbfff1adb",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910112",
+  "team_stats": {
+    "1": {
+      "drb": 27,
+      "fga": 86,
+      "fgm": 37,
+      "fta": 20,
+      "ftm": 18,
+      "orb": 10,
+      "tov": 16,
+      "tpa": 42,
+      "tpm": 14
+    },
+    "21": {
+      "drb": 33,
+      "fga": 90,
+      "fgm": 46,
+      "fta": 23,
+      "ftm": 17,
+      "orb": 8,
+      "tov": 11,
+      "tpa": 38,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-12-15T02:00:00Z",
+  "verified": true
+}

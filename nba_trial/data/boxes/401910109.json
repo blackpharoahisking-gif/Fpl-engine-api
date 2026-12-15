@@ -1,0 +1,39 @@
+{
+  "away": "Milwaukee Bucks",
+  "away_id": "15",
+  "away_score": 104,
+  "fetched_at_utc": "2026-12-15T08:57:22.603799Z",
+  "game_id": "401910109",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "home_score": 119,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "d2874249db2eef8dcbb10e65d80c7c1477f2f79bcc026772b46bc3c7fbdad0e6",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910109",
+  "team_stats": {
+    "15": {
+      "drb": 24,
+      "fga": 81,
+      "fgm": 40,
+      "fta": 9,
+      "ftm": 9,
+      "orb": 7,
+      "tov": 18,
+      "tpa": 32,
+      "tpm": 15
+    },
+    "6": {
+      "drb": 29,
+      "fga": 86,
+      "fgm": 43,
+      "fta": 26,
+      "ftm": 22,
+      "orb": 15,
+      "tov": 12,
+      "tpa": 37,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-12-15T01:00:00Z",
+  "verified": true
+}
