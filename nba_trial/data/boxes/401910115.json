@@ -1,0 +1,39 @@
+{
+  "away": "San Antonio Spurs",
+  "away_id": "24",
+  "away_score": 117,
+  "fetched_at_utc": "2026-12-16T04:15:59.144150Z",
+  "game_id": "401910115",
+  "home": "Cleveland Cavaliers",
+  "home_id": "5",
+  "home_score": 113,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "7bc0b2e64da69493115ef5cf51faf82862ac50fcbb46f33ccc1af582cd767b74",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910115",
+  "team_stats": {
+    "24": {
+      "drb": 31,
+      "fga": 90,
+      "fgm": 41,
+      "fta": 31,
+      "ftm": 23,
+      "orb": 10,
+      "tov": 8,
+      "tpa": 33,
+      "tpm": 12
+    },
+    "5": {
+      "drb": 35,
+      "fga": 77,
+      "fgm": 36,
+      "fta": 34,
+      "ftm": 28,
+      "orb": 8,
+      "tov": 16,
+      "tpa": 32,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-16T01:00:00Z",
+  "verified": true
+}
