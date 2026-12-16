@@ -1,0 +1,39 @@
+{
+  "away": "Denver Nuggets",
+  "away_id": "7",
+  "away_score": 120,
+  "fetched_at_utc": "2026-12-16T15:30:51.628082Z",
+  "game_id": "401910116",
+  "home": "Portland Trail Blazers",
+  "home_id": "22",
+  "home_score": 111,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "1412aca540a7f0bdacfd1181fdd73e70e242d0cbbd5d9a5c0e32b5cb8815fcbe",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910116",
+  "team_stats": {
+    "22": {
+      "drb": 30,
+      "fga": 83,
+      "fgm": 35,
+      "fta": 34,
+      "ftm": 28,
+      "orb": 15,
+      "tov": 18,
+      "tpa": 41,
+      "tpm": 13
+    },
+    "7": {
+      "drb": 32,
+      "fga": 75,
+      "fgm": 38,
+      "fta": 42,
+      "ftm": 35,
+      "orb": 6,
+      "tov": 16,
+      "tpa": 24,
+      "tpm": 9
+    }
+  },
+  "tipoff_utc": "2026-12-16T04:00:00Z",
+  "verified": true
+}

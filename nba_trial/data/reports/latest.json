@@ -249,9 +249,9 @@
   },
   "missing_boxes": [],
   "new_boxes": 1,
-  "new_forecasts": 0,
-  "new_outcomes": 1,
-  "run_at_utc": "2026-12-16T04:15:58.356101Z",
+  "new_forecasts": 13,
+  "new_outcomes": 0,
+  "run_at_utc": "2026-12-16T15:30:49.627282Z",
   "status": "ok",
   "warnings": []
 }
