@@ -1,0 +1,39 @@
+{
+  "away": "Golden State Warriors",
+  "away_id": "9",
+  "away_score": 106,
+  "fetched_at_utc": "2026-12-17T03:10:56.733142Z",
+  "game_id": "401910120",
+  "home": "Indiana Pacers",
+  "home_id": "11",
+  "home_score": 129,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "7fb278af92acf05c1724c1500ff44694364c07f039372a6e5dcf73ec21b069a3",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910120",
+  "team_stats": {
+    "11": {
+      "drb": 33,
+      "fga": 79,
+      "fgm": 49,
+      "fta": 16,
+      "ftm": 13,
+      "orb": 4,
+      "tov": 19,
+      "tpa": 33,
+      "tpm": 18
+    },
+    "9": {
+      "drb": 25,
+      "fga": 85,
+      "fgm": 36,
+      "fta": 29,
+      "ftm": 24,
+      "orb": 12,
+      "tov": 16,
+      "tpa": 40,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-12-17T00:00:00Z",
+  "verified": true
+}

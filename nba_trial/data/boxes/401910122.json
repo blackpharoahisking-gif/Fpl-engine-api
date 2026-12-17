@@ -1,0 +1,39 @@
+{
+  "away": "Dallas Mavericks",
+  "away_id": "6",
+  "away_score": 124,
+  "fetched_at_utc": "2026-12-17T03:10:57.140899Z",
+  "game_id": "401910122",
+  "home": "Brooklyn Nets",
+  "home_id": "17",
+  "home_score": 118,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "aaeb26e738d11f72e09ff8a814f9bb0c454e6b9cac89aaf123db66e87f7077f2",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910122",
+  "team_stats": {
+    "17": {
+      "drb": 23,
+      "fga": 87,
+      "fgm": 40,
+      "fta": 18,
+      "ftm": 18,
+      "orb": 15,
+      "tov": 18,
+      "tpa": 48,
+      "tpm": 20
+    },
+    "6": {
+      "drb": 24,
+      "fga": 75,
+      "fgm": 40,
+      "fta": 42,
+      "ftm": 34,
+      "orb": 10,
+      "tov": 9,
+      "tpa": 29,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-12-17T00:30:00Z",
+  "verified": true
+}

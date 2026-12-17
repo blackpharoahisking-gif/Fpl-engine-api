@@ -1,0 +1,39 @@
+{
+  "away": "LA Clippers",
+  "away_id": "12",
+  "away_score": 86,
+  "fetched_at_utc": "2026-12-17T03:10:56.202456Z",
+  "game_id": "401910118",
+  "home": "Charlotte Hornets",
+  "home_id": "30",
+  "home_score": 109,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "005d548c91dfb9152f6155fff327358c1492a18841e92a48139922fd9b0be68b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910118",
+  "team_stats": {
+    "12": {
+      "drb": 29,
+      "fga": 86,
+      "fgm": 30,
+      "fta": 21,
+      "ftm": 14,
+      "orb": 11,
+      "tov": 11,
+      "tpa": 38,
+      "tpm": 12
+    },
+    "30": {
+      "drb": 42,
+      "fga": 85,
+      "fgm": 39,
+      "fta": 19,
+      "ftm": 16,
+      "orb": 16,
+      "tov": 15,
+      "tpa": 37,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-12-17T00:00:00Z",
+  "verified": true
+}

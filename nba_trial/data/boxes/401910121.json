@@ -1,0 +1,39 @@
+{
+  "away": "Cleveland Cavaliers",
+  "away_id": "5",
+  "away_score": 130,
+  "fetched_at_utc": "2026-12-17T03:10:56.898662Z",
+  "game_id": "401910121",
+  "home": "Orlando Magic",
+  "home_id": "19",
+  "home_score": 112,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "09c3ffbaa7aec7a779346822cb8aebbc07c031b3b191691c959f5eb87419b9da",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910121",
+  "team_stats": {
+    "19": {
+      "drb": 27,
+      "fga": 85,
+      "fgm": 38,
+      "fta": 25,
+      "ftm": 19,
+      "orb": 13,
+      "tov": 14,
+      "tpa": 42,
+      "tpm": 17
+    },
+    "5": {
+      "drb": 31,
+      "fga": 87,
+      "fgm": 45,
+      "fta": 25,
+      "ftm": 21,
+      "orb": 11,
+      "tov": 12,
+      "tpa": 37,
+      "tpm": 19
+    }
+  },
+  "tipoff_utc": "2026-12-17T00:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "San Antonio Spurs",
+  "away_id": "24",
+  "away_score": 106,
+  "fetched_at_utc": "2026-12-17T03:10:57.281600Z",
+  "game_id": "401910123",
+  "home": "Toronto Raptors",
+  "home_id": "28",
+  "home_score": 93,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "0249f68352938f194c54f8048d38978d9944293de95d051aa0bf3a1d22b32293",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910123",
+  "team_stats": {
+    "24": {
+      "drb": 34,
+      "fga": 91,
+      "fgm": 41,
+      "fta": 15,
+      "ftm": 14,
+      "orb": 15,
+      "tov": 15,
+      "tpa": 37,
+      "tpm": 10
+    },
+    "28": {
+      "drb": 27,
+      "fga": 82,
+      "fgm": 33,
+      "fta": 29,
+      "ftm": 20,
+      "orb": 11,
+      "tov": 13,
+      "tpa": 22,
+      "tpm": 7
+    }
+  },
+  "tipoff_utc": "2026-12-17T00:30:00Z",
+  "verified": true
+}

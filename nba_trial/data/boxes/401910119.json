@@ -1,0 +1,39 @@
+{
+  "away": "Phoenix Suns",
+  "away_id": "21",
+  "away_score": 120,
+  "fetched_at_utc": "2026-12-17T03:10:56.453222Z",
+  "game_id": "401910119",
+  "home": "Detroit Pistons",
+  "home_id": "8",
+  "home_score": 108,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "db55a21e311873a62968f45aa895265aeb93039b4194ba2049bad8791ab4909b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910119",
+  "team_stats": {
+    "21": {
+      "drb": 31,
+      "fga": 88,
+      "fgm": 43,
+      "fta": 27,
+      "ftm": 24,
+      "orb": 14,
+      "tov": 11,
+      "tpa": 25,
+      "tpm": 10
+    },
+    "8": {
+      "drb": 29,
+      "fga": 85,
+      "fgm": 37,
+      "fta": 23,
+      "ftm": 18,
+      "orb": 14,
+      "tov": 17,
+      "tpa": 37,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-12-17T00:00:00Z",
+  "verified": true
+}
