@@ -13,6 +13,7 @@ import math
 import os
 import random
 import statistics
+import subprocess
 import sys
 import time
 from collections import Counter, defaultdict
@@ -403,16 +404,82 @@ def validated_forecast(f):
     except (KeyError,ValueError,TypeError): return False
 
 
-def record_outcomes(schedule):
+def forecast_commit_evidence(gid, forecast, deadline):
+    """Find the unchanged forecast in Git history, before the earlier cutoff."""
+    path = ROOT/'forecasts'/f'{gid}.json'
+    try:
+        def git(*args):
+            return subprocess.check_output(['git', *args], cwd=ROOT.parent.parent,
+                                           text=True, stderr=subprocess.PIPE, timeout=60).strip()
+        rel = path.relative_to(ROOT.parent.parent).as_posix()
+        # The private workflow checks out only one commit by default.
+        if git('rev-parse', '--is-shallow-repository') == 'true':
+            git('fetch', '--unshallow', 'origin', 'main')
+        if json.loads(git('show', 'HEAD:'+rel)) != forecast:
+            return None
+        entries = git('log', '--first-parent', '--diff-filter=A', '--format=%H%x09%cI',
+                      'HEAD', '--', rel).splitlines()
+        if len(entries) != 1:
+            return None
+        commit, stamp = entries[0].split('\t')
+        if dt(stamp) >= deadline or dt(stamp) < dt(forecast['captured_at_utc']).replace(microsecond=0):
+            return None
+        if json.loads(git('show', commit+':'+rel)) != forecast:
+            return None
+        return {'commit':commit, 'committed_at_utc':iso(dt(stamp))}
+    except (OSError, subprocess.SubprocessError, ValueError, KeyError, TypeError):
+        return None
+
+
+def record_outcomes(schedule, warnings=None):
+    if warnings is None:
+        warnings = []
     forecasts = read_json_folder('forecasts')
     n=0
     for gid,f in forecasts.items():
         if not validated_forecast(f): continue
         game = schedule.get(gid)
         if not game or not game['is_final']: continue
-        if (game['home_id'],game['away_id'],game['tipoff_utc']) != (f['home_id'],f['away_id'],f['tipoff_utc']):
-            raise ValueError('venue or tipoff conflict: '+gid)
+        # A changed timestamp is not a changed fixture; team identity is strict.
+        if (str(game['game_id']),game['home_id'],game['away_id']) != (gid,f['home_id'],f['away_id']):
+            warnings.append(f'{gid}: quarantined outcome: fixture identity conflict')
+            continue
+        reconciliation = None
+        original, revised = dt(f['tipoff_utc']), dt(game['tipoff_utc'])
         bpath = ROOT/'boxes'/f'{gid}.json'
+        if original != revised:
+            deadline = min(original,revised)-timedelta(minutes=EARLIEST_LEAD_MIN)
+            if (abs(revised-original)>timedelta(minutes=30)
+                    or dt(f['captured_at_utc'])>=deadline
+                    or dt(f['max_input_tipoff_utc'])>=min(original,revised)):
+                warnings.append(f'{gid}: quarantined outcome: unsafe tipoff change {iso(original)} -> {iso(revised)}')
+                continue
+            if not bpath.exists():
+                warnings.append(f'{gid}: quarantined outcome: missing verified box for revised tipoff')
+                continue
+            box=json.loads(bpath.read_text(encoding='utf8'))
+            if (not box.get('verified') or
+                    (str(box.get('game_id')),box.get('home_id'),box.get('away_id'),box.get('tipoff_utc')) !=
+                    (gid,game['home_id'],game['away_id'],game['tipoff_utc'])):
+                warnings.append(f'{gid}: quarantined outcome: revised fixture not confirmed by verified box')
+                continue
+            # Reuse previously verified evidence only for the same immutable inputs.
+            opath = ROOT/'outcomes'/f'{gid}.json'
+            prior = json.loads(opath.read_text(encoding='utf8')) if opath.exists() else {}
+            audit = prior.get('tipoff_reconciliation') or {}
+            evidence = None
+            if (prior.get('forecast_sha256')==sha_obj(f) and prior.get('box_sha256')==sha_obj(box)
+                    and audit.get('original_tipoff_utc')==iso(original)
+                    and audit.get('revised_tipoff_utc')==iso(revised)):
+                evidence = audit.get('forecast_commit_evidence')
+            if not evidence:
+                evidence = forecast_commit_evidence(gid,f,deadline)
+            if not evidence:
+                warnings.append(f'{gid}: quarantined outcome: pretip Git commit evidence unavailable')
+                continue
+            reconciliation = {'original_tipoff_utc':iso(original),
+                              'revised_tipoff_utc':iso(revised),
+                              'forecast_commit_evidence':evidence}
         if not bpath.exists(): continue
         box=json.loads(bpath.read_text(encoding='utf8'))
         if (game['home_score'],game['away_score']) != (box['home_score'],box['away_score']):
@@ -422,6 +489,8 @@ def record_outcomes(schedule):
              'home_win':int(game['home_score']>game['away_score']),
              'verified_at_utc':iso(now_utc()), 'source':box['source_url'],
              'forecast_sha256':sha_obj(f), 'box_sha256':sha_obj(box)}
+        if reconciliation is not None:
+            obj['tipoff_reconciliation']=reconciliation
         if atomic_new_json(ROOT/'outcomes'/f'{gid}.json',obj): n+=1
     return n
 
@@ -565,7 +634,7 @@ def run():
                 print('FORECAST',f['game_id'],f['home'],'vs',f['away'],f['probability_home'])
         except Exception as e:
             status['warnings'].append(f'{gid} no forecast: {e}')
-    status['new_outcomes']=record_outcomes(schedule)
+    status['new_outcomes']=record_outcomes(schedule,status['warnings'])
     status['metrics']=metrics()
     status['status']=('complete' if status['metrics']['complete'] else
                       'ok' if not status['warnings'] else 'blocked_or_partial')

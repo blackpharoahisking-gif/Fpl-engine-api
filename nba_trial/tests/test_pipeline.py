@@ -128,4 +128,82 @@ class NBAProspectiveTests(unittest.TestCase):
         hist['bad']={'tipoff_utc':'2026-12-15T02:00:00Z','fetched_at_utc':'2026-12-15T03:00:00Z'}
         with self.assertRaises(ValueError):p.forecast_new(game,hist,pre,save=False)
 
+
+    def _reconciliation_fixture(self, gid, shift=17, capture_lead=120):
+        tip=datetime(2026,12,15,1,tzinfo=UTC)
+        game={'game_id':gid,'tipoff_utc':p.iso(tip),'home_id':'0','away_id':'15',
+              'home':'A','away':'B','schedule_url':'source',
+              'home_score':103,'away_score':110,'is_final':True}
+        f=p.forecast_new(game,league_history(),tip-timedelta(minutes=capture_lead),save=True)
+        game['tipoff_utc']=p.iso(tip+timedelta(minutes=shift))
+        box=p.parse_boxscore(fake_summary(game),game,tip+timedelta(hours=4))
+        p.atomic_new_json(p.ROOT/'boxes'/f'{gid}.json',box)
+        return game,f
+
+    def test_verified_tipoff_shift_preserves_forecast_and_scores_loss(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(p,'ROOT',Path(tmp)):
+            game,f=self._reconciliation_fixture('shift')
+            path=p.ROOT/'forecasts'/'shift.json'
+            before=path.read_bytes()
+            evidence={'commit':'test-commit','committed_at_utc':'2026-12-14T23:01:00Z'}
+            with patch.object(p,'forecast_commit_evidence',return_value=evidence) as proof:
+                warnings=[]
+                self.assertEqual(p.record_outcomes({'shift':game},warnings),1)
+                self.assertEqual(warnings,[])
+                self.assertEqual(proof.call_args.args[2],p.dt(f['tipoff_utc'])-timedelta(minutes=5))
+                self.assertEqual(p.record_outcomes({'shift':game},warnings),0)
+                self.assertEqual(proof.call_count,1)
+            self.assertEqual(path.read_bytes(),before)
+            out=p.read_json_folder('outcomes')['shift']
+            self.assertEqual(out['home_win'],0)
+            self.assertEqual(out['forecast_sha256'],p.sha_obj(f))
+            self.assertEqual(out['tipoff_reconciliation']['original_tipoff_utc'],f['tipoff_utc'])
+            self.assertEqual(out['tipoff_reconciliation']['revised_tipoff_utc'],game['tipoff_utc'])
+            self.assertEqual(p.metrics()['eligible_completed_games'],1)
+
+    def test_conflicts_quarantined_without_blocking_other_games(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(p,'ROOT',Path(tmp)):
+            late,_=self._reconciliation_fixture('late',shift=-17,capture_lead=10)
+            large,_=self._reconciliation_fixture('large',shift=31)
+            wrong,_=self._reconciliation_fixture('wrong')
+            wrong['home_id'],wrong['away_id']=wrong['away_id'],wrong['home_id']
+            unproven,_=self._reconciliation_fixture('unproven')
+            valid,_=self._reconciliation_fixture('valid',shift=0)
+            warnings=[]
+            with patch.object(p,'forecast_commit_evidence',return_value=None):
+                self.assertEqual(p.record_outcomes({g['game_id']:g for g in
+                    (late,large,wrong,unproven,valid)},warnings),1)
+            self.assertEqual(set(p.read_json_folder('outcomes')),{'valid'})
+            self.assertEqual(len(warnings),4)
+            self.assertTrue(all('quarantined' in w for w in warnings))
+
+    def test_shift_requires_matching_verified_box(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(p,'ROOT',Path(tmp)):
+            game,_=self._reconciliation_fixture('badbox')
+            path=p.ROOT/'boxes'/'badbox.json'
+            box=json.loads(path.read_text())
+            box['tipoff_utc']='2026-12-15T01:00:00Z'
+            path.write_text(json.dumps(box))
+            warnings=[]
+            with patch.object(p,'forecast_commit_evidence') as proof:
+                self.assertEqual(p.record_outcomes({'badbox':game},warnings),0)
+                proof.assert_not_called()
+            self.assertIn('verified box',warnings[0])
+
+    def test_git_commit_evidence_requires_unchanged_pretip_record(self):
+        with tempfile.TemporaryDirectory() as tmp, patch.object(p,'ROOT',Path(tmp)/'nba_trial'/'data'):
+            game,f=self._reconciliation_fixture('proof')
+            cutoff=p.dt(f['tipoff_utc'])-timedelta(minutes=5)
+            f['captured_at_utc']='2026-12-14T23:00:00.123456Z'
+            content=json.dumps(f)
+            for stamp,expected in [('2026-12-14T23:00:00+00:00',True),
+                                   ('2026-12-14T22:59:59+00:00',False),
+                                   ('2026-12-15T00:56:00+00:00',False)]:
+                with patch.object(p.subprocess,'check_output',side_effect=[
+                    'false',content,'abc\t'+stamp,content]):
+                    self.assertEqual(bool(p.forecast_commit_evidence('proof',f,cutoff)),expected)
+            with patch.object(p.subprocess,'check_output',side_effect=['false',content,
+                    'abc\t2026-12-14T23:01:00+00:00',json.dumps({'changed':True})]):
+                self.assertIsNone(p.forecast_commit_evidence('proof',f,cutoff))
+
 if __name__=='__main__': unittest.main()
