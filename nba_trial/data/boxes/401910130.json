@@ -1,0 +1,39 @@
+{
+  "away": "Portland Trail Blazers",
+  "away_id": "22",
+  "away_score": 108,
+  "fetched_at_utc": "2026-12-18T10:46:56.178268Z",
+  "game_id": "401910130",
+  "home": "Indiana Pacers",
+  "home_id": "11",
+  "home_score": 100,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "f3dfe888b499835085d4d56eb0a0a59db3e56182ace9a103b3416d41e82ade4f",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910130",
+  "team_stats": {
+    "11": {
+      "drb": 25,
+      "fga": 84,
+      "fgm": 37,
+      "fta": 23,
+      "ftm": 16,
+      "orb": 10,
+      "tov": 12,
+      "tpa": 35,
+      "tpm": 10
+    },
+    "22": {
+      "drb": 34,
+      "fga": 84,
+      "fgm": 40,
+      "fta": 17,
+      "ftm": 12,
+      "orb": 12,
+      "tov": 18,
+      "tpa": 45,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-12-18T00:00:00Z",
+  "verified": true
+}

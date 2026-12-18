@@ -1,0 +1,39 @@
+{
+  "away": "Atlanta Hawks",
+  "away_id": "1",
+  "away_score": 122,
+  "fetched_at_utc": "2026-12-18T10:46:56.375746Z",
+  "game_id": "401910132",
+  "home": "Denver Nuggets",
+  "home_id": "7",
+  "home_score": 115,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "01324bd1feb7afd97fc9deef2b084493f3fa72abe0007ed76714ccf2535dda87",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910132",
+  "team_stats": {
+    "1": {
+      "drb": 33,
+      "fga": 98,
+      "fgm": 43,
+      "fta": 28,
+      "ftm": 22,
+      "orb": 18,
+      "tov": 14,
+      "tpa": 47,
+      "tpm": 14
+    },
+    "7": {
+      "drb": 35,
+      "fga": 90,
+      "fgm": 43,
+      "fta": 21,
+      "ftm": 18,
+      "orb": 8,
+      "tov": 18,
+      "tpa": 36,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-12-18T02:00:00Z",
+  "verified": true
+}

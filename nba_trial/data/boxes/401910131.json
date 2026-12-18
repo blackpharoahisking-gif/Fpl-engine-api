@@ -1,0 +1,39 @@
+{
+  "away": "Dallas Mavericks",
+  "away_id": "6",
+  "away_score": 108,
+  "fetched_at_utc": "2026-12-18T10:46:56.261808Z",
+  "game_id": "401910131",
+  "home": "Philadelphia 76ers",
+  "home_id": "20",
+  "home_score": 111,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "4a82f2d1634016248efef210599a8d94096182bbc27a4f6ce1f8316b0a7481e3",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910131",
+  "team_stats": {
+    "20": {
+      "drb": 24,
+      "fga": 81,
+      "fgm": 39,
+      "fta": 23,
+      "ftm": 20,
+      "orb": 7,
+      "tov": 8,
+      "tpa": 34,
+      "tpm": 13
+    },
+    "6": {
+      "drb": 34,
+      "fga": 91,
+      "fgm": 42,
+      "fta": 14,
+      "ftm": 13,
+      "orb": 19,
+      "tov": 18,
+      "tpa": 32,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-12-18T00:00:00Z",
+  "verified": true
+}

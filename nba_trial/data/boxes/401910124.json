@@ -1,0 +1,39 @@
+{
+  "away": "Utah Jazz",
+  "away_id": "26",
+  "away_score": 96,
+  "fetched_at_utc": "2026-12-18T10:46:55.286056Z",
+  "game_id": "401910124",
+  "home": "Chicago Bulls",
+  "home_id": "4",
+  "home_score": 131,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "1c7b8de63069ae058987df15f7a0eb91563640886ba3a032f20e76c604a72413",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910124",
+  "team_stats": {
+    "26": {
+      "drb": 27,
+      "fga": 90,
+      "fgm": 36,
+      "fta": 22,
+      "ftm": 12,
+      "orb": 9,
+      "tov": 17,
+      "tpa": 35,
+      "tpm": 12
+    },
+    "4": {
+      "drb": 42,
+      "fga": 92,
+      "fgm": 50,
+      "fta": 19,
+      "ftm": 15,
+      "orb": 10,
+      "tov": 14,
+      "tpa": 38,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-12-17T01:00:00Z",
+  "verified": true
+}

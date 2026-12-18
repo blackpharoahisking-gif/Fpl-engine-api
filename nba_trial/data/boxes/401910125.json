@@ -1,0 +1,39 @@
+{
+  "away": "Miami Heat",
+  "away_id": "14",
+  "away_score": 106,
+  "fetched_at_utc": "2026-12-18T10:46:55.445262Z",
+  "game_id": "401910125",
+  "home": "Memphis Grizzlies",
+  "home_id": "29",
+  "home_score": 113,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "282e4c0e816cdb58b0a9a039be2e80d9087da655fded0437e7c34814c83742cf",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910125",
+  "team_stats": {
+    "14": {
+      "drb": 34,
+      "fga": 90,
+      "fgm": 39,
+      "fta": 15,
+      "ftm": 11,
+      "orb": 10,
+      "tov": 16,
+      "tpa": 45,
+      "tpm": 17
+    },
+    "29": {
+      "drb": 32,
+      "fga": 94,
+      "fgm": 42,
+      "fta": 18,
+      "ftm": 14,
+      "orb": 13,
+      "tov": 16,
+      "tpa": 43,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-12-17T01:00:00Z",
+  "verified": true
+}

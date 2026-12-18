@@ -1,6 +1,6 @@
 {
-  "count_boxes": 390,
-  "count_forecasts": 25,
+  "count_boxes": 399,
+  "count_forecasts": 37,
   "games": [
     {
       "away": "Toronto Raptors",
@@ -330,6 +330,11 @@
       "captured_at_utc": "2026-12-16T15:30:51.773673Z",
       "game_id": "401910124",
       "home": "Chicago Bulls",
+      "outcome": {
+        "away_score": 96,
+        "home_score": 131,
+        "winner": null
+      },
       "probability_home": {
         "v2": 0.49442649518759096,
         "v3_recency": 0.5099864404422495,
@@ -342,6 +347,11 @@
       "captured_at_utc": "2026-12-16T15:30:51.789594Z",
       "game_id": "401910125",
       "home": "Memphis Grizzlies",
+      "outcome": {
+        "away_score": 106,
+        "home_score": 113,
+        "winner": null
+      },
       "probability_home": {
         "v2": 0.5740315087942334,
         "v3_recency": 0.5350329011221737,
@@ -354,6 +364,11 @@
       "captured_at_utc": "2026-12-16T15:30:51.805522Z",
       "game_id": "401910126",
       "home": "New Orleans Pelicans",
+      "outcome": {
+        "away_score": 114,
+        "home_score": 113,
+        "winner": null
+      },
       "probability_home": {
         "v2": 0.3497953217470975,
         "v3_recency": 0.37665390774420043,
@@ -366,6 +381,11 @@
       "captured_at_utc": "2026-12-16T15:30:51.821298Z",
       "game_id": "401910127",
       "home": "Oklahoma City Thunder",
+      "outcome": {
+        "away_score": 102,
+        "home_score": 113,
+        "winner": null
+      },
       "probability_home": {
         "v2": 0.8130163013363283,
         "v3_recency": 0.8162097305825168,
@@ -378,6 +398,11 @@
       "captured_at_utc": "2026-12-16T15:30:51.836951Z",
       "game_id": "401910128",
       "home": "Houston Rockets",
+      "outcome": {
+        "away_score": 111,
+        "home_score": 122,
+        "winner": null
+      },
       "probability_home": {
         "v2": 0.859798853855119,
         "v3_recency": 0.8643706496146386,
@@ -390,21 +415,170 @@
       "captured_at_utc": "2026-12-16T15:30:51.852638Z",
       "game_id": "401910129",
       "home": "Minnesota Timberwolves",
+      "outcome": {
+        "away_score": 121,
+        "home_score": 118,
+        "winner": null
+      },
       "probability_home": {
         "v2": 0.6479188927898607,
         "v3_recency": 0.6583242375128208,
         "v3_shot": 0.6396354433890946
       },
       "tipoff_utc": "2026-12-17T02:30:00Z"
+    },
+    {
+      "away": "Oklahoma City Thunder",
+      "captured_at_utc": "2026-12-18T10:46:56.417068Z",
+      "game_id": "401910133",
+      "home": "Charlotte Hornets",
+      "probability_home": {
+        "v2": 0.3005771455645595,
+        "v3_recency": 0.33651364003686673,
+        "v3_shot": 0.3174426657705723
+      },
+      "tipoff_utc": "2026-12-19T00:00:00Z"
+    },
+    {
+      "away": "LA Clippers",
+      "captured_at_utc": "2026-12-18T10:46:56.520279Z",
+      "game_id": "401910134",
+      "home": "Miami Heat",
+      "probability_home": {
+        "v2": 0.7399955641993695,
+        "v3_recency": 0.7739209138444889,
+        "v3_shot": 0.7206100890755215
+      },
+      "tipoff_utc": "2026-12-19T01:00:00Z"
+    },
+    {
+      "away": "New York Knicks",
+      "captured_at_utc": "2026-12-18T10:46:56.434620Z",
+      "game_id": "401910135",
+      "home": "Washington Wizards",
+      "probability_home": {
+        "v2": 0.3687751288105882,
+        "v3_recency": 0.3653706663388923,
+        "v3_shot": 0.32152566156970547
+      },
+      "tipoff_utc": "2026-12-19T00:00:00Z"
+    },
+    {
+      "away": "Utah Jazz",
+      "captured_at_utc": "2026-12-18T10:46:56.468876Z",
+      "game_id": "401910136",
+      "home": "Boston Celtics",
+      "probability_home": {
+        "v2": 0.7890314810329763,
+        "v3_recency": 0.8137100918496001,
+        "v3_shot": 0.8040390837732658
+      },
+      "tipoff_utc": "2026-12-19T00:30:00Z"
+    },
+    {
+      "away": "Orlando Magic",
+      "captured_at_utc": "2026-12-18T10:46:56.485908Z",
+      "game_id": "401910137",
+      "home": "Brooklyn Nets",
+      "probability_home": {
+        "v2": 0.40103483014371794,
+        "v3_recency": 0.3682970305550753,
+        "v3_shot": 0.39112063153790844
+      },
+      "tipoff_utc": "2026-12-19T00:30:00Z"
+    },
+    {
+      "away": "Cleveland Cavaliers",
+      "captured_at_utc": "2026-12-18T10:46:56.503198Z",
+      "game_id": "401910138",
+      "home": "Detroit Pistons",
+      "probability_home": {
+        "v2": 0.6403697337039682,
+        "v3_recency": 0.6627185378617038,
+        "v3_shot": 0.6589154117595444
+      },
+      "tipoff_utc": "2026-12-19T00:30:00Z"
+    },
+    {
+      "away": "Golden State Warriors",
+      "captured_at_utc": "2026-12-18T10:46:56.451738Z",
+      "game_id": "401910139",
+      "home": "Toronto Raptors",
+      "probability_home": {
+        "v2": 0.5016027948158371,
+        "v3_recency": 0.49797128908313976,
+        "v3_shot": 0.5034081946565012
+      },
+      "tipoff_utc": "2026-12-19T00:00:00Z"
+    },
+    {
+      "away": "Houston Rockets",
+      "captured_at_utc": "2026-12-18T10:46:56.537797Z",
+      "game_id": "401910140",
+      "home": "Memphis Grizzlies",
+      "probability_home": {
+        "v2": 0.4216080720941239,
+        "v3_recency": 0.4157909886132073,
+        "v3_shot": 0.44070064455775565
+      },
+      "tipoff_utc": "2026-12-19T01:00:00Z"
+    },
+    {
+      "away": "Phoenix Suns",
+      "captured_at_utc": "2026-12-18T10:46:56.554986Z",
+      "game_id": "401910141",
+      "home": "Milwaukee Bucks",
+      "probability_home": {
+        "v2": 0.3423397495633132,
+        "v3_recency": 0.3154059535677132,
+        "v3_shot": 0.32889973367716924
+      },
+      "tipoff_utc": "2026-12-19T01:00:00Z"
+    },
+    {
+      "away": "Los Angeles Lakers",
+      "captured_at_utc": "2026-12-18T10:46:56.572407Z",
+      "game_id": "401910142",
+      "home": "Minnesota Timberwolves",
+      "probability_home": {
+        "v2": 0.647743805586596,
+        "v3_recency": 0.6532393602892076,
+        "v3_shot": 0.6348589857762017
+      },
+      "tipoff_utc": "2026-12-19T01:00:00Z"
+    },
+    {
+      "away": "Sacramento Kings",
+      "captured_at_utc": "2026-12-18T10:46:56.589492Z",
+      "game_id": "401910143",
+      "home": "New Orleans Pelicans",
+      "probability_home": {
+        "v2": 0.6709666608624745,
+        "v3_recency": 0.6927451839399316,
+        "v3_shot": 0.6595434718477564
+      },
+      "tipoff_utc": "2026-12-19T01:00:00Z"
+    },
+    {
+      "away": "Chicago Bulls",
+      "captured_at_utc": "2026-12-18T10:46:56.606958Z",
+      "game_id": "401910144",
+      "home": "San Antonio Spurs",
+      "probability_home": {
+        "v2": 0.7635946579941318,
+        "v3_recency": 0.7230302333865154,
+        "v3_shot": 0.8008293676919436
+      },
+      "tipoff_utc": "2026-12-19T01:00:00Z"
     }
   ],
   "metrics": {
     "complete": false,
-    "eligible_completed_games": 19,
+    "eligible_completed_games": 25,
     "models": {
       "v2": {
-        "accuracy": 0.5789473684210527,
-        "brier": 0.22244887429294735,
+        "accuracy": 0.6,
+        "brier": 0.21041429038123596,
         "calibration_bins": [
           {
             "actual_home_win_rate": null,
@@ -425,28 +599,28 @@
             "n": 2
           },
           {
-            "actual_home_win_rate": 0.3333333333333333,
+            "actual_home_win_rate": 0.25,
             "bin": "30-40%",
-            "forecast_avg": 0.3236105131444197,
-            "n": 3
+            "forecast_avg": 0.33015671529508916,
+            "n": 4
           },
           {
-            "actual_home_win_rate": 0.75,
+            "actual_home_win_rate": 0.8,
             "bin": "40-50%",
-            "forecast_avg": 0.4538346223454369,
-            "n": 4
+            "forecast_avg": 0.46195299691386776,
+            "n": 5
           },
           {
             "actual_home_win_rate": 1,
             "bin": "50-60%",
-            "forecast_avg": 0.5371590674460508,
-            "n": 1
+            "forecast_avg": 0.555595288120142,
+            "n": 2
           },
           {
-            "actual_home_win_rate": 0.25,
+            "actual_home_win_rate": 0.2,
             "bin": "60-70%",
-            "forecast_avg": 0.6465365206669612,
-            "n": 4
+            "forecast_avg": 0.6468129950915411,
+            "n": 5
           },
           {
             "actual_home_win_rate": 0.8,
@@ -455,10 +629,10 @@
             "n": 5
           },
           {
-            "actual_home_win_rate": null,
+            "actual_home_win_rate": 1,
             "bin": "80-90%",
-            "forecast_avg": null,
-            "n": 0
+            "forecast_avg": 0.8364075775957236,
+            "n": 2
           },
           {
             "actual_home_win_rate": null,
@@ -467,13 +641,13 @@
             "n": 0
           }
         ],
-        "correct": 11,
-        "log_loss": 0.6318596165140222,
-        "n": 19
+        "correct": 15,
+        "log_loss": 0.6038873281101914,
+        "n": 25
       },
       "v3_recency": {
-        "accuracy": 0.6842105263157895,
-        "brier": 0.21974522853541323,
+        "accuracy": 0.72,
+        "brier": 0.21035600741985963,
         "calibration_bins": [
           {
             "actual_home_win_rate": null,
@@ -494,10 +668,10 @@
             "n": 2
           },
           {
-            "actual_home_win_rate": 0.5,
+            "actual_home_win_rate": 0.4,
             "bin": "30-40%",
-            "forecast_avg": 0.3406290253049704,
-            "n": 4
+            "forecast_avg": 0.3478340017928164,
+            "n": 5
           },
           {
             "actual_home_win_rate": 0,
@@ -508,14 +682,14 @@
           {
             "actual_home_win_rate": 1,
             "bin": "50-60%",
-            "forecast_avg": 0.5492178083527164,
-            "n": 3
+            "forecast_avg": 0.5385345533245145,
+            "n": 5
           },
           {
-            "actual_home_win_rate": 0.3333333333333333,
+            "actual_home_win_rate": 0.25,
             "bin": "60-70%",
-            "forecast_avg": 0.6482436646646373,
-            "n": 3
+            "forecast_avg": 0.6507638078766832,
+            "n": 4
           },
           {
             "actual_home_win_rate": 0.6,
@@ -526,8 +700,8 @@
           {
             "actual_home_win_rate": 1,
             "bin": "80-90%",
-            "forecast_avg": 0.8191470284804624,
-            "n": 1
+            "forecast_avg": 0.8332424695592059,
+            "n": 3
           },
           {
             "actual_home_win_rate": null,
@@ -536,13 +710,13 @@
             "n": 0
           }
         ],
-        "correct": 13,
-        "log_loss": 0.6262446991993018,
-        "n": 19
+        "correct": 18,
+        "log_loss": 0.6037132579929605,
+        "n": 25
       },
       "v3_shot": {
-        "accuracy": 0.5789473684210527,
-        "brier": 0.22576554810370084,
+        "accuracy": 0.6,
+        "brier": 0.21076714910345476,
         "calibration_bins": [
           {
             "actual_home_win_rate": null,
@@ -563,16 +737,16 @@
             "n": 3
           },
           {
-            "actual_home_win_rate": 0.25,
+            "actual_home_win_rate": 0.2,
             "bin": "30-40%",
-            "forecast_avg": 0.35679434585099423,
-            "n": 4
+            "forecast_avg": 0.3462758277023442,
+            "n": 5
           },
           {
             "actual_home_win_rate": 1,
             "bin": "40-50%",
-            "forecast_avg": 0.457947301755964,
-            "n": 2
+            "forecast_avg": 0.46536541790078007,
+            "n": 3
           },
           {
             "actual_home_win_rate": 1,
@@ -581,10 +755,10 @@
             "n": 1
           },
           {
-            "actual_home_win_rate": 0.25,
+            "actual_home_win_rate": 0.3333333333333333,
             "bin": "60-70%",
-            "forecast_avg": 0.6542514908967497,
-            "n": 4
+            "forecast_avg": 0.6433767246463694,
+            "n": 6
           },
           {
             "actual_home_win_rate": 0.6666666666666666,
@@ -595,8 +769,8 @@
           {
             "actual_home_win_rate": 1,
             "bin": "80-90%",
-            "forecast_avg": 0.8205855349565151,
-            "n": 2
+            "forecast_avg": 0.8317193640054419,
+            "n": 4
           },
           {
             "actual_home_win_rate": null,
@@ -605,29 +779,47 @@
             "n": 0
           }
         ],
-        "correct": 11,
-        "log_loss": 0.6364285821508531,
-        "n": 19
+        "correct": 15,
+        "log_loss": 0.6022661219671445,
+        "n": 25
       }
     },
     "paired": {
       "v3_recency": {
-        "accuracy_delta_ci95": null,
-        "accuracy_minus_v2": 0.10526315789473684,
-        "brier_delta_ci95": null,
-        "brier_minus_v2": -0.0027036457575341038,
-        "different_winner_picks": 2,
-        "log_loss_delta_ci95": null,
-        "log_loss_minus_v2": -0.005614917314720351
+        "accuracy_delta_ci95": [
+          0.0,
+          0.28
+        ],
+        "accuracy_minus_v2": 0.12,
+        "brier_delta_ci95": [
+          -0.012514600427240166,
+          0.015862671271746967
+        ],
+        "brier_minus_v2": -5.828296137634678e-05,
+        "different_winner_picks": 3,
+        "log_loss_delta_ci95": [
+          -0.02788866261174109,
+          0.03550255631105284
+        ],
+        "log_loss_minus_v2": -0.00017407011723097443
       },
       "v3_shot": {
-        "accuracy_delta_ci95": null,
+        "accuracy_delta_ci95": [
+          0.0,
+          0.0
+        ],
         "accuracy_minus_v2": 0,
-        "brier_delta_ci95": null,
-        "brier_minus_v2": 0.0033166738107534956,
+        "brier_delta_ci95": [
+          -0.008288585368297767,
+          0.009866419358763867
+        ],
+        "brier_minus_v2": 0.00035285872221877746,
         "different_winner_picks": 0,
-        "log_loss_delta_ci95": null,
-        "log_loss_minus_v2": 0.004568965636830909
+        "log_loss_delta_ci95": [
+          -0.021395847058664222,
+          0.020518835049923738
+        ],
+        "log_loss_minus_v2": -0.0016212061430469348
       }
     },
     "sample_game_ids": [
@@ -649,13 +841,19 @@
       "401910120",
       "401910121",
       "401910122",
-      "401910123"
+      "401910123",
+      "401910124",
+      "401910125",
+      "401910126",
+      "401910127",
+      "401910128",
+      "401910129"
     ],
     "target": 300
   },
   "missing_boxes": [],
-  "published_at_utc": "2026-12-17T03:10:57.399028+00:00",
-  "run_at_utc": "2026-12-17T03:10:53.943061Z",
+  "published_at_utc": "2026-12-18T10:46:56.830671+00:00",
+  "run_at_utc": "2026-12-18T10:46:53.888329Z",
   "status": "ok",
   "warnings": []
 }

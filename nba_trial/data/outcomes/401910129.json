@@ -1,0 +1,18 @@
+{
+  "away_score": 121,
+  "box_sha256": "45dda1b8dada10ac7ded5d80642cf73c5cbf4ed5034b446bb3a34ca25bc7565b",
+  "forecast_sha256": "a47c675701d10a7e1d6d59a58bc722a176df326fa5a401969d7d345e4dedcca1",
+  "game_id": "401910129",
+  "home_score": 118,
+  "home_win": 0,
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910129",
+  "tipoff_reconciliation": {
+    "forecast_commit_evidence": {
+      "commit": "b0f6c0e5ff334f690b716f6e85aa7b1c8b4ff60f",
+      "committed_at_utc": "2026-12-16T15:30:52Z"
+    },
+    "original_tipoff_utc": "2026-12-17T02:30:00Z",
+    "revised_tipoff_utc": "2026-12-17T02:47:00Z"
+  },
+  "verified_at_utc": "2026-12-18T10:46:56.660568Z"
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Sacramento Kings",
+  "away_id": "23",
+  "away_score": 102,
+  "fetched_at_utc": "2026-12-18T10:46:55.711954Z",
+  "game_id": "401910127",
+  "home": "Oklahoma City Thunder",
+  "home_id": "25",
+  "home_score": 113,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "0828eae8eb61127bfa6faf602968528104c2db2308af5da82b1bbaa38ab098ef",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910127",
+  "team_stats": {
+    "23": {
+      "drb": 34,
+      "fga": 88,
+      "fgm": 38,
+      "fta": 17,
+      "ftm": 14,
+      "orb": 12,
+      "tov": 19,
+      "tpa": 34,
+      "tpm": 12
+    },
+    "25": {
+      "drb": 32,
+      "fga": 92,
+      "fgm": 43,
+      "fta": 27,
+      "ftm": 19,
+      "orb": 13,
+      "tov": 12,
+      "tpa": 35,
+      "tpm": 8
+    }
+  },
+  "tipoff_utc": "2026-12-17T01:00:00Z",
+  "verified": true
+}
