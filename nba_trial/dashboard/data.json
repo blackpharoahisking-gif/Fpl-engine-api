@@ -1,6 +1,6 @@
 {
   "count_boxes": 411,
-  "count_forecasts": 40,
+  "count_forecasts": 41,
   "games": [
     {
       "away": "Toronto Raptors",
@@ -666,6 +666,18 @@
         "v3_shot": 0.635115893210243
       },
       "tipoff_utc": "2026-12-20T01:00:00Z"
+    },
+    {
+      "away": "Los Angeles Lakers",
+      "captured_at_utc": "2026-12-19T13:08:10.206971Z",
+      "game_id": "401910148",
+      "home": "Denver Nuggets",
+      "probability_home": {
+        "v2": 0.3599992424032317,
+        "v3_recency": 0.34385616004138436,
+        "v3_shot": 0.35589612975118656
+      },
+      "tipoff_utc": "2026-12-20T02:00:00Z"
     }
   ],
   "metrics": {
@@ -960,8 +972,8 @@
     "target": 300
   },
   "missing_boxes": [],
-  "published_at_utc": "2026-12-19T07:01:31.678440+00:00",
-  "run_at_utc": "2026-12-19T07:01:28.993572Z",
+  "published_at_utc": "2026-12-19T13:08:10.516223+00:00",
+  "run_at_utc": "2026-12-19T13:08:09.220885Z",
   "status": "ok",
   "warnings": []
 }
