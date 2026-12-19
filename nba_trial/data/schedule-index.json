@@ -5007,11 +5007,11 @@
   "401910145": {
     "away": "Portland Trail Blazers",
     "away_id": "22",
-    "away_score": 0,
+    "away_score": 41,
     "game_id": "401910145",
     "home": "Charlotte Hornets",
     "home_id": "30",
-    "home_score": 0,
+    "home_score": 44,
     "is_final": false,
     "schedule_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261219",
     "season_type": 2,
