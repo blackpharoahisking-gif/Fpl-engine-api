@@ -1,0 +1,39 @@
+{
+  "away": "Utah Jazz",
+  "away_id": "26",
+  "away_score": 129,
+  "fetched_at_utc": "2026-12-19T07:01:30.430203Z",
+  "game_id": "401910136",
+  "home": "Boston Celtics",
+  "home_id": "2",
+  "home_score": 144,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "1f1cfd6f6f000cf0b6bbb9d89edafbe605765ed865e62102aedd25838e51b63b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910136",
+  "team_stats": {
+    "2": {
+      "drb": 28,
+      "fga": 104,
+      "fgm": 53,
+      "fta": 15,
+      "ftm": 10,
+      "orb": 12,
+      "tov": 6,
+      "tpa": 57,
+      "tpm": 28
+    },
+    "26": {
+      "drb": 34,
+      "fga": 75,
+      "fgm": 41,
+      "fta": 41,
+      "ftm": 28,
+      "orb": 4,
+      "tov": 19,
+      "tpa": 42,
+      "tpm": 19
+    }
+  },
+  "tipoff_utc": "2026-12-19T00:30:00Z",
+  "verified": true
+}

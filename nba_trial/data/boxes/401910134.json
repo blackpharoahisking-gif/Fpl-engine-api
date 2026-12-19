@@ -1,0 +1,39 @@
+{
+  "away": "LA Clippers",
+  "away_id": "12",
+  "away_score": 106,
+  "fetched_at_utc": "2026-12-19T07:01:30.752157Z",
+  "game_id": "401910134",
+  "home": "Miami Heat",
+  "home_id": "14",
+  "home_score": 117,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "cd01f0e96facd09f3cf3e01404e0a8d07f14841bc60e5363c406508196c943bb",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910134",
+  "team_stats": {
+    "12": {
+      "drb": 30,
+      "fga": 87,
+      "fgm": 39,
+      "fta": 17,
+      "ftm": 13,
+      "orb": 5,
+      "tov": 18,
+      "tpa": 40,
+      "tpm": 15
+    },
+    "14": {
+      "drb": 38,
+      "fga": 89,
+      "fgm": 42,
+      "fta": 29,
+      "ftm": 19,
+      "orb": 11,
+      "tov": 18,
+      "tpa": 43,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-12-19T01:00:00Z",
+  "verified": true
+}

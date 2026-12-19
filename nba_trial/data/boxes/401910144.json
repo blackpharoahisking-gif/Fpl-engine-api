@@ -1,0 +1,39 @@
+{
+  "away": "Chicago Bulls",
+  "away_id": "4",
+  "away_score": 111,
+  "fetched_at_utc": "2026-12-19T07:01:31.332083Z",
+  "game_id": "401910144",
+  "home": "San Antonio Spurs",
+  "home_id": "24",
+  "home_score": 107,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "a87671468e417e9f57e1c91419fd42456e84e0cfc8e3c22fc48094a6a2333580",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910144",
+  "team_stats": {
+    "24": {
+      "drb": 33,
+      "fga": 90,
+      "fgm": 38,
+      "fta": 25,
+      "ftm": 20,
+      "orb": 13,
+      "tov": 14,
+      "tpa": 36,
+      "tpm": 11
+    },
+    "4": {
+      "drb": 30,
+      "fga": 79,
+      "fgm": 41,
+      "fta": 22,
+      "ftm": 15,
+      "orb": 4,
+      "tov": 16,
+      "tpa": 29,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-12-19T01:00:00Z",
+  "verified": true
+}

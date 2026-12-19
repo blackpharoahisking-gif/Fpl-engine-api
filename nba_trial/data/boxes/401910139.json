@@ -1,0 +1,39 @@
+{
+  "away": "Golden State Warriors",
+  "away_id": "9",
+  "away_score": 112,
+  "fetched_at_utc": "2026-12-19T07:01:30.326885Z",
+  "game_id": "401910139",
+  "home": "Toronto Raptors",
+  "home_id": "28",
+  "home_score": 115,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "c739d96aa22837c118e64b0ed99525010b39ee5f0f2d4ce6c8a56c0a9026a826",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910139",
+  "team_stats": {
+    "28": {
+      "drb": 28,
+      "fga": 85,
+      "fgm": 37,
+      "fta": 35,
+      "ftm": 31,
+      "orb": 15,
+      "tov": 11,
+      "tpa": 33,
+      "tpm": 10
+    },
+    "9": {
+      "drb": 26,
+      "fga": 84,
+      "fgm": 44,
+      "fta": 12,
+      "ftm": 11,
+      "orb": 8,
+      "tov": 17,
+      "tpa": 34,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-19T00:00:00Z",
+  "verified": true
+}

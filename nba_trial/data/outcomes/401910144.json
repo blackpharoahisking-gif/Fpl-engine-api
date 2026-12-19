@@ -1,0 +1,10 @@
+{
+  "away_score": 111,
+  "box_sha256": "b7af50e093041a5a8746d9abed980ea1c3521ff23e6a2c71824f6569ca2b6aae",
+  "forecast_sha256": "2c31d07bf9e2613c752cb2dcfe379eab6a8c79a9dc366f1348b4fb045f03a47a",
+  "game_id": "401910144",
+  "home_score": 107,
+  "home_win": 0,
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910144",
+  "verified_at_utc": "2026-12-19T07:01:31.501422Z"
+}

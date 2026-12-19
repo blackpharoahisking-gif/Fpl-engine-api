@@ -1,0 +1,39 @@
+{
+  "away": "Cleveland Cavaliers",
+  "away_id": "5",
+  "away_score": 109,
+  "fetched_at_utc": "2026-12-19T07:01:30.677697Z",
+  "game_id": "401910138",
+  "home": "Detroit Pistons",
+  "home_id": "8",
+  "home_score": 118,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "36fcc9389bd22489e1e78d75f84e6bd01c5befd33e5d4ebb96b221e720cd2488",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910138",
+  "team_stats": {
+    "5": {
+      "drb": 26,
+      "fga": 75,
+      "fgm": 38,
+      "fta": 34,
+      "ftm": 21,
+      "orb": 10,
+      "tov": 13,
+      "tpa": 29,
+      "tpm": 12
+    },
+    "8": {
+      "drb": 29,
+      "fga": 84,
+      "fgm": 42,
+      "fta": 22,
+      "ftm": 18,
+      "orb": 9,
+      "tov": 14,
+      "tpa": 33,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-12-19T00:30:00Z",
+  "verified": true
+}

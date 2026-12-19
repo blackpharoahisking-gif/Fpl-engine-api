@@ -1,0 +1,39 @@
+{
+  "away": "New York Knicks",
+  "away_id": "18",
+  "away_score": 105,
+  "fetched_at_utc": "2026-12-19T07:01:30.216152Z",
+  "game_id": "401910135",
+  "home": "Washington Wizards",
+  "home_id": "27",
+  "home_score": 108,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "b79c9147f4aa2465c1e7305a4730092b170180b52487153b84c7d261189d8f11",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910135",
+  "team_stats": {
+    "18": {
+      "drb": 33,
+      "fga": 82,
+      "fgm": 36,
+      "fta": 24,
+      "ftm": 18,
+      "orb": 11,
+      "tov": 16,
+      "tpa": 37,
+      "tpm": 15
+    },
+    "27": {
+      "drb": 31,
+      "fga": 81,
+      "fgm": 33,
+      "fta": 30,
+      "ftm": 26,
+      "orb": 9,
+      "tov": 11,
+      "tpa": 40,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-12-19T00:00:00Z",
+  "verified": true
+}
