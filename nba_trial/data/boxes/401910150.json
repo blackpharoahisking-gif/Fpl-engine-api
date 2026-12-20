@@ -1,0 +1,39 @@
+{
+  "away": "Houston Rockets",
+  "away_id": "10",
+  "away_score": 106,
+  "fetched_at_utc": "2026-12-20T23:23:02.848529Z",
+  "game_id": "401910150",
+  "home": "Toronto Raptors",
+  "home_id": "28",
+  "home_score": 108,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "7bcfe7f711765c0a3347e7edb544c873d9a3a41ee52ae5807f353dbd597d2ea3",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910150",
+  "team_stats": {
+    "10": {
+      "drb": 34,
+      "fga": 90,
+      "fgm": 38,
+      "fta": 19,
+      "ftm": 15,
+      "orb": 17,
+      "tov": 18,
+      "tpa": 38,
+      "tpm": 15
+    },
+    "28": {
+      "drb": 30,
+      "fga": 89,
+      "fgm": 38,
+      "fta": 25,
+      "ftm": 21,
+      "orb": 12,
+      "tov": 13,
+      "tpa": 41,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-12-20T20:30:00Z",
+  "verified": true
+}
