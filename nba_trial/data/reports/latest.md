@@ -1,8 +1,8 @@
-# NBA 300-Game Trial — 2026-12-20 06:44 AST
+# NBA 300-Game Trial — 2026-12-20 12:03 AST
 
 **Verified scored games: 41/300.**
 **Operational health:** ok
-**New this run:** 7 forecasts, 0 outcomes, 0 boxes.
+**New this run:** 0 forecasts, 0 outcomes, 0 boxes.
 **Unresolved historical game boxes:** 0.
 
 Model coefficients unchanged; injury penalty OFF. No retrospective forecasts.
