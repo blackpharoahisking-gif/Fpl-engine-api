@@ -1,0 +1,39 @@
+{
+  "away": "Orlando Magic",
+  "away_id": "19",
+  "away_score": 91,
+  "fetched_at_utc": "2026-12-20T04:46:28.180963Z",
+  "game_id": "401910146",
+  "home": "Atlanta Hawks",
+  "home_id": "1",
+  "home_score": 99,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "e449b5489f94431d696137a89bfe0195b6c86e38d3bd60c3c40ef107b71aee26",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910146",
+  "team_stats": {
+    "1": {
+      "drb": 30,
+      "fga": 92,
+      "fgm": 38,
+      "fta": 16,
+      "ftm": 10,
+      "orb": 12,
+      "tov": 7,
+      "tpa": 43,
+      "tpm": 13
+    },
+    "19": {
+      "drb": 36,
+      "fga": 87,
+      "fgm": 33,
+      "fta": 17,
+      "ftm": 13,
+      "orb": 19,
+      "tov": 15,
+      "tpa": 44,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-12-20T00:00:00Z",
+  "verified": true
+}

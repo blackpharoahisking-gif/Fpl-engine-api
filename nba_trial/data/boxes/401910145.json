@@ -1,0 +1,39 @@
+{
+  "away": "Portland Trail Blazers",
+  "away_id": "22",
+  "away_score": 119,
+  "fetched_at_utc": "2026-12-20T04:46:27.951655Z",
+  "game_id": "401910145",
+  "home": "Charlotte Hornets",
+  "home_id": "30",
+  "home_score": 108,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "7f061f6f62004b336c83213696f6a1cff5c6d338eb2aa6afccd277d8911f99bc",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910145",
+  "team_stats": {
+    "22": {
+      "drb": 36,
+      "fga": 90,
+      "fgm": 43,
+      "fta": 24,
+      "ftm": 15,
+      "orb": 20,
+      "tov": 20,
+      "tpa": 41,
+      "tpm": 18
+    },
+    "30": {
+      "drb": 28,
+      "fga": 93,
+      "fgm": 39,
+      "fta": 18,
+      "ftm": 17,
+      "orb": 8,
+      "tov": 11,
+      "tpa": 38,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-19T23:00:00Z",
+  "verified": true
+}

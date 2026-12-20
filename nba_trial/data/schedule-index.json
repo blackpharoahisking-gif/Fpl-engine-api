@@ -5007,12 +5007,12 @@
   "401910145": {
     "away": "Portland Trail Blazers",
     "away_id": "22",
-    "away_score": 41,
+    "away_score": 119,
     "game_id": "401910145",
     "home": "Charlotte Hornets",
     "home_id": "30",
-    "home_score": 44,
-    "is_final": false,
+    "home_score": 108,
+    "is_final": true,
     "schedule_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261219",
     "season_type": 2,
     "tipoff_utc": "2026-12-19T23:00:00Z"
@@ -5020,12 +5020,12 @@
   "401910146": {
     "away": "Orlando Magic",
     "away_id": "19",
-    "away_score": 0,
+    "away_score": 91,
     "game_id": "401910146",
     "home": "Atlanta Hawks",
     "home_id": "1",
-    "home_score": 0,
-    "is_final": false,
+    "home_score": 99,
+    "is_final": true,
     "schedule_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261219",
     "season_type": 2,
     "tipoff_utc": "2026-12-20T00:00:00Z"
@@ -5033,12 +5033,12 @@
   "401910147": {
     "away": "Chicago Bulls",
     "away_id": "4",
-    "away_score": 0,
+    "away_score": 107,
     "game_id": "401910147",
     "home": "Dallas Mavericks",
     "home_id": "6",
-    "home_score": 0,
-    "is_final": false,
+    "home_score": 128,
+    "is_final": true,
     "schedule_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261219",
     "season_type": 2,
     "tipoff_utc": "2026-12-20T01:00:00Z"
@@ -5046,12 +5046,12 @@
   "401910148": {
     "away": "Los Angeles Lakers",
     "away_id": "13",
-    "away_score": 0,
+    "away_score": 114,
     "game_id": "401910148",
     "home": "Denver Nuggets",
     "home_id": "7",
-    "home_score": 0,
-    "is_final": false,
+    "home_score": 106,
+    "is_final": true,
     "schedule_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20261219",
     "season_type": 2,
     "tipoff_utc": "2026-12-20T02:00:00Z"
