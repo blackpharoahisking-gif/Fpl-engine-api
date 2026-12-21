@@ -305,10 +305,10 @@
     "target": 300
   },
   "missing_boxes": [],
-  "new_boxes": 3,
-  "new_forecasts": 10,
-  "new_outcomes": 3,
-  "run_at_utc": "2026-12-21T09:43:10.310353Z",
+  "new_boxes": 0,
+  "new_forecasts": 0,
+  "new_outcomes": 0,
+  "run_at_utc": "2026-12-21T19:31:42.861255Z",
   "status": "ok",
   "warnings": []
 }
