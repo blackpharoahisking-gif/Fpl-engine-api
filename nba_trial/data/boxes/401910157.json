@@ -1,0 +1,39 @@
+{
+  "away": "Golden State Warriors",
+  "away_id": "9",
+  "away_score": 116,
+  "fetched_at_utc": "2026-12-21T09:43:11.217291Z",
+  "game_id": "401910157",
+  "home": "Milwaukee Bucks",
+  "home_id": "15",
+  "home_score": 101,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "4b3137498e250c32d45fb732333a95514f68cec49d49e488cfa314da2b266ed2",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910157",
+  "team_stats": {
+    "15": {
+      "drb": 29,
+      "fga": 94,
+      "fgm": 37,
+      "fta": 17,
+      "ftm": 12,
+      "orb": 13,
+      "tov": 11,
+      "tpa": 41,
+      "tpm": 15
+    },
+    "9": {
+      "drb": 39,
+      "fga": 87,
+      "fgm": 41,
+      "fta": 27,
+      "ftm": 21,
+      "orb": 12,
+      "tov": 14,
+      "tpa": 46,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-21T01:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Detroit Pistons",
+  "away_id": "8",
+  "away_score": 115,
+  "fetched_at_utc": "2026-12-21T09:43:11.141840Z",
+  "game_id": "401910156",
+  "home": "Boston Celtics",
+  "home_id": "2",
+  "home_score": 118,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "e21f3ad77cc015a90dfa47739b6161102c3595be80ea5a92245960b539b7e324",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910156",
+  "team_stats": {
+    "2": {
+      "drb": 40,
+      "fga": 88,
+      "fgm": 41,
+      "fta": 24,
+      "ftm": 18,
+      "orb": 12,
+      "tov": 15,
+      "tpa": 43,
+      "tpm": 18
+    },
+    "8": {
+      "drb": 28,
+      "fga": 92,
+      "fgm": 41,
+      "fta": 20,
+      "ftm": 15,
+      "orb": 9,
+      "tov": 11,
+      "tpa": 42,
+      "tpm": 18
+    }
+  },
+  "tipoff_utc": "2026-12-21T01:00:00Z",
+  "verified": true
+}
