@@ -1,0 +1,39 @@
+{
+  "away": "Sacramento Kings",
+  "away_id": "23",
+  "away_score": 107,
+  "fetched_at_utc": "2026-12-21T02:27:55.979591Z",
+  "game_id": "401910153",
+  "home": "Miami Heat",
+  "home_id": "14",
+  "home_score": 119,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "12b2315b35bed5e40b1c911fe4db06ae891e5101cc21c5c17ea73a21dd13cb13",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910153",
+  "team_stats": {
+    "14": {
+      "drb": 36,
+      "fga": 90,
+      "fgm": 39,
+      "fta": 37,
+      "ftm": 29,
+      "orb": 14,
+      "tov": 11,
+      "tpa": 42,
+      "tpm": 12
+    },
+    "23": {
+      "drb": 33,
+      "fga": 97,
+      "fgm": 42,
+      "fta": 15,
+      "ftm": 12,
+      "orb": 13,
+      "tov": 11,
+      "tpa": 29,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-12-20T23:00:00Z",
+  "verified": true
+}

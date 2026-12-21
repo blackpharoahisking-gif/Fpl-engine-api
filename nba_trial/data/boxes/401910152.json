@@ -1,0 +1,39 @@
+{
+  "away": "Utah Jazz",
+  "away_id": "26",
+  "away_score": 115,
+  "fetched_at_utc": "2026-12-21T02:27:55.908952Z",
+  "game_id": "401910152",
+  "home": "Cleveland Cavaliers",
+  "home_id": "5",
+  "home_score": 119,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "04cc612f30757fd1d0665f20b59d282d66f5eaca99a411a9db25578eb5421fcd",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910152",
+  "team_stats": {
+    "26": {
+      "drb": 33,
+      "fga": 93,
+      "fgm": 42,
+      "fta": 26,
+      "ftm": 18,
+      "orb": 18,
+      "tov": 15,
+      "tpa": 41,
+      "tpm": 13
+    },
+    "5": {
+      "drb": 32,
+      "fga": 79,
+      "fgm": 39,
+      "fta": 30,
+      "ftm": 24,
+      "orb": 6,
+      "tov": 13,
+      "tpa": 36,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-12-20T23:00:00Z",
+  "verified": true
+}
