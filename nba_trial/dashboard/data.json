@@ -1,6 +1,6 @@
 {
   "count_boxes": 435,
-  "count_forecasts": 63,
+  "count_forecasts": 64,
   "games": [
     {
       "away": "Toronto Raptors",
@@ -1062,6 +1062,18 @@
         "v3_shot": 0.5107988913680692
       },
       "tipoff_utc": "2026-12-23T01:00:00Z"
+    },
+    {
+      "away": "Dallas Mavericks",
+      "captured_at_utc": "2026-12-22T16:39:00.395889Z",
+      "game_id": "401910171",
+      "home": "Golden State Warriors",
+      "probability_home": {
+        "v2": 0.4818749844543843,
+        "v3_recency": 0.4357222137369383,
+        "v3_shot": 0.4785726360402769
+      },
+      "tipoff_utc": "2026-12-23T03:30:00Z"
     }
   ],
   "metrics": {
@@ -1380,8 +1392,8 @@
     "target": 300
   },
   "missing_boxes": [],
-  "published_at_utc": "2026-12-22T08:44:33.494134+00:00",
-  "run_at_utc": "2026-12-22T08:44:31.825878Z",
+  "published_at_utc": "2026-12-22T16:39:01.136699+00:00",
+  "run_at_utc": "2026-12-22T16:38:59.571006Z",
   "status": "ok",
   "warnings": []
 }
