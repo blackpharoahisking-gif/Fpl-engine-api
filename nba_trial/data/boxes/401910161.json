@@ -1,0 +1,39 @@
+{
+  "away": "Sacramento Kings",
+  "away_id": "23",
+  "away_score": 103,
+  "fetched_at_utc": "2026-12-22T08:44:32.457972Z",
+  "game_id": "401910161",
+  "home": "Orlando Magic",
+  "home_id": "19",
+  "home_score": 136,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "cc318d782bb58383fa64a47e636f171507eb718f191627f98a542ac8498df907",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910161",
+  "team_stats": {
+    "19": {
+      "drb": 36,
+      "fga": 81,
+      "fgm": 44,
+      "fta": 39,
+      "ftm": 30,
+      "orb": 6,
+      "tov": 11,
+      "tpa": 39,
+      "tpm": 18
+    },
+    "23": {
+      "drb": 29,
+      "fga": 90,
+      "fgm": 38,
+      "fta": 28,
+      "ftm": 19,
+      "orb": 12,
+      "tov": 16,
+      "tpa": 27,
+      "tpm": 8
+    }
+  },
+  "tipoff_utc": "2026-12-22T00:00:00Z",
+  "verified": true
+}

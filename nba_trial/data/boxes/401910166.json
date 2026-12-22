@@ -1,0 +1,39 @@
+{
+  "away": "Milwaukee Bucks",
+  "away_id": "15",
+  "away_score": 103,
+  "fetched_at_utc": "2026-12-22T08:44:32.728536Z",
+  "game_id": "401910166",
+  "home": "San Antonio Spurs",
+  "home_id": "24",
+  "home_score": 118,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "51f4113356ae0c0239cb48a573dc0ab41752e3c66b37682ad28a45fff0ac44ef",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910166",
+  "team_stats": {
+    "15": {
+      "drb": 28,
+      "fga": 89,
+      "fgm": 38,
+      "fta": 19,
+      "ftm": 15,
+      "orb": 12,
+      "tov": 14,
+      "tpa": 44,
+      "tpm": 12
+    },
+    "24": {
+      "drb": 32,
+      "fga": 90,
+      "fgm": 43,
+      "fta": 19,
+      "ftm": 16,
+      "orb": 14,
+      "tov": 15,
+      "tpa": 41,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-12-22T01:00:00Z",
+  "verified": true
+}

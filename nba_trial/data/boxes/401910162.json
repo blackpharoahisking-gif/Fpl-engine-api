@@ -1,0 +1,39 @@
+{
+  "away": "Portland Trail Blazers",
+  "away_id": "22",
+  "away_score": 95,
+  "fetched_at_utc": "2026-12-22T08:44:32.508671Z",
+  "game_id": "401910162",
+  "home": "Brooklyn Nets",
+  "home_id": "17",
+  "home_score": 112,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "a0cbc0d16b378e8c7234df8a7826137b7187abba70946f53b8b02dd76c1037c9",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910162",
+  "team_stats": {
+    "17": {
+      "drb": 39,
+      "fga": 79,
+      "fgm": 33,
+      "fta": 32,
+      "ftm": 29,
+      "orb": 9,
+      "tov": 17,
+      "tpa": 40,
+      "tpm": 17
+    },
+    "22": {
+      "drb": 27,
+      "fga": 94,
+      "fgm": 36,
+      "fta": 25,
+      "ftm": 13,
+      "orb": 12,
+      "tov": 11,
+      "tpa": 43,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-12-22T00:30:00Z",
+  "verified": true
+}

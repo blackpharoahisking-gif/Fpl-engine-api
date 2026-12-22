@@ -1,11 +1,11 @@
 {
   "metrics": {
     "complete": false,
-    "eligible_completed_games": 51,
+    "eligible_completed_games": 61,
     "models": {
       "v2": {
-        "accuracy": 0.6666666666666666,
-        "brier": 0.21843355226653274,
+        "accuracy": 0.6557377049180327,
+        "brier": 0.21885862402993067,
         "calibration_bins": [
           {
             "actual_home_win_rate": null,
@@ -20,22 +20,22 @@
             "n": 0
           },
           {
-            "actual_home_win_rate": 0.25,
+            "actual_home_win_rate": 0.2,
             "bin": "20-30%",
-            "forecast_avg": 0.24311986775131553,
-            "n": 4
+            "forecast_avg": 0.2520555398704626,
+            "n": 5
           },
           {
-            "actual_home_win_rate": 0.2727272727272727,
+            "actual_home_win_rate": 0.3076923076923077,
             "bin": "30-40%",
-            "forecast_avg": 0.33123696621232,
-            "n": 11
+            "forecast_avg": 0.33448262755647384,
+            "n": 13
           },
           {
-            "actual_home_win_rate": 0.5,
+            "actual_home_win_rate": 0.6,
             "bin": "40-50%",
-            "forecast_avg": 0.45040392462905837,
-            "n": 8
+            "forecast_avg": 0.4445105116924962,
+            "n": 10
           },
           {
             "actual_home_win_rate": 1,
@@ -44,22 +44,22 @@
             "n": 6
           },
           {
-            "actual_home_win_rate": 0.36363636363636365,
+            "actual_home_win_rate": 0.46153846153846156,
             "bin": "60-70%",
-            "forecast_avg": 0.6461226606914358,
-            "n": 11
+            "forecast_avg": 0.6482917043909543,
+            "n": 13
           },
           {
-            "actual_home_win_rate": 0.75,
+            "actual_home_win_rate": 0.7,
             "bin": "70-80%",
-            "forecast_avg": 0.752043361646985,
-            "n": 8
+            "forecast_avg": 0.7550806931927743,
+            "n": 10
           },
           {
             "actual_home_win_rate": 1,
             "bin": "80-90%",
-            "forecast_avg": 0.8281004374706405,
-            "n": 3
+            "forecast_avg": 0.8357236143740885,
+            "n": 4
           },
           {
             "actual_home_win_rate": null,
@@ -68,13 +68,13 @@
             "n": 0
           }
         ],
-        "correct": 34,
-        "log_loss": 0.6243094594292322,
-        "n": 51
+        "correct": 40,
+        "log_loss": 0.6251955713069507,
+        "n": 61
       },
       "v3_recency": {
-        "accuracy": 0.6862745098039216,
-        "brier": 0.21645686202982675,
+        "accuracy": 0.6721311475409836,
+        "brier": 0.21507881737541995,
         "calibration_bins": [
           {
             "actual_home_win_rate": null,
@@ -95,16 +95,16 @@
             "n": 5
           },
           {
-            "actual_home_win_rate": 0.36363636363636365,
+            "actual_home_win_rate": 0.35714285714285715,
             "bin": "30-40%",
-            "forecast_avg": 0.34277840821343597,
-            "n": 11
+            "forecast_avg": 0.34523168463193,
+            "n": 14
           },
           {
-            "actual_home_win_rate": 0.3333333333333333,
+            "actual_home_win_rate": 0.5,
             "bin": "40-50%",
-            "forecast_avg": 0.4505585157053111,
-            "n": 6
+            "forecast_avg": 0.4499041197941935,
+            "n": 8
           },
           {
             "actual_home_win_rate": 1,
@@ -113,22 +113,22 @@
             "n": 8
           },
           {
-            "actual_home_win_rate": 0.3333333333333333,
+            "actual_home_win_rate": 0.45454545454545453,
             "bin": "60-70%",
-            "forecast_avg": 0.6583297386347616,
-            "n": 9
+            "forecast_avg": 0.6565844762754889,
+            "n": 11
           },
           {
-            "actual_home_win_rate": 0.5714285714285714,
+            "actual_home_win_rate": 0.5555555555555556,
             "bin": "70-80%",
-            "forecast_avg": 0.7418524234052738,
-            "n": 7
+            "forecast_avg": 0.7449510966082699,
+            "n": 9
           },
           {
             "actual_home_win_rate": 1,
             "bin": "80-90%",
-            "forecast_avg": 0.8284403014617255,
-            "n": 5
+            "forecast_avg": 0.835551016446293,
+            "n": 6
           },
           {
             "actual_home_win_rate": null,
@@ -137,13 +137,13 @@
             "n": 0
           }
         ],
-        "correct": 35,
-        "log_loss": 0.6188119202229062,
-        "n": 51
+        "correct": 41,
+        "log_loss": 0.6155222610625044,
+        "n": 61
       },
       "v3_shot": {
-        "accuracy": 0.6470588235294118,
-        "brier": 0.21967489006474766,
+        "accuracy": 0.639344262295082,
+        "brier": 0.22070030597566193,
         "calibration_bins": [
           {
             "actual_home_win_rate": null,
@@ -158,22 +158,22 @@
             "n": 0
           },
           {
-            "actual_home_win_rate": 0.2857142857142857,
+            "actual_home_win_rate": 0.3333333333333333,
             "bin": "20-30%",
-            "forecast_avg": 0.2555991629253178,
-            "n": 7
+            "forecast_avg": 0.26061480258187497,
+            "n": 9
           },
           {
-            "actual_home_win_rate": 0.2727272727272727,
+            "actual_home_win_rate": 0.3076923076923077,
             "bin": "30-40%",
-            "forecast_avg": 0.3448303574477261,
-            "n": 11
+            "forecast_avg": 0.3495303516353407,
+            "n": 13
           },
           {
-            "actual_home_win_rate": 0.75,
+            "actual_home_win_rate": 0.8,
             "bin": "40-50%",
-            "forecast_avg": 0.45919922456502393,
-            "n": 4
+            "forecast_avg": 0.4506869316927753,
+            "n": 5
           },
           {
             "actual_home_win_rate": 0.8333333333333334,
@@ -182,22 +182,22 @@
             "n": 6
           },
           {
-            "actual_home_win_rate": 0.4166666666666667,
+            "actual_home_win_rate": 0.5,
             "bin": "60-70%",
-            "forecast_avg": 0.6468133958022103,
-            "n": 12
+            "forecast_avg": 0.6489084009340137,
+            "n": 14
           },
           {
-            "actual_home_win_rate": 0.75,
+            "actual_home_win_rate": 0.6666666666666666,
             "bin": "70-80%",
-            "forecast_avg": 0.7446144684111625,
-            "n": 4
+            "forecast_avg": 0.7471847240997793,
+            "n": 6
           },
           {
-            "actual_home_win_rate": 0.8571428571428571,
+            "actual_home_win_rate": 0.875,
             "bin": "80-90%",
-            "forecast_avg": 0.8201366307145088,
-            "n": 7
+            "forecast_avg": 0.8277716813564026,
+            "n": 8
           },
           {
             "actual_home_win_rate": null,
@@ -206,47 +206,47 @@
             "n": 0
           }
         ],
-        "correct": 33,
-        "log_loss": 0.6265278634775305,
-        "n": 51
+        "correct": 39,
+        "log_loss": 0.6282564460139459,
+        "n": 61
       }
     },
     "paired": {
       "v3_recency": {
         "accuracy_delta_ci95": [
-          -0.058823529411764705,
-          0.11764705882352941
+          -0.04918032786885246,
+          0.09836065573770492
         ],
-        "accuracy_minus_v2": 0.0196078431372549,
+        "accuracy_minus_v2": 0.01639344262295082,
         "brier_delta_ci95": [
-          -0.010358012637769877,
-          0.00727278155701742
+          -0.011962395250053248,
+          0.004972597468581688
         ],
-        "brier_minus_v2": -0.0019766902367060104,
+        "brier_minus_v2": -0.0037798066545107166,
         "different_winner_picks": 5,
         "log_loss_delta_ci95": [
-          -0.02428927316768743,
-          0.015501565973399516
+          -0.02850289574639435,
+          0.009826818158031254
         ],
-        "log_loss_minus_v2": -0.005497539206326094
+        "log_loss_minus_v2": -0.00967331024444629
       },
       "v3_shot": {
         "accuracy_delta_ci95": [
-          -0.058823529411764705,
+          -0.04918032786885246,
           0.0
         ],
-        "accuracy_minus_v2": -0.0196078431372549,
+        "accuracy_minus_v2": -0.01639344262295082,
         "brier_delta_ci95": [
-          -0.004911078188346776,
-          0.008265118426595367
+          -0.0037933022969997574,
+          0.008206451950276363
         ],
-        "brier_minus_v2": 0.001241337798214924,
+        "brier_minus_v2": 0.0018416819457312582,
         "different_winner_picks": 1,
         "log_loss_delta_ci95": [
-          -0.012473466265438148,
-          0.018661144136391954
+          -0.010417694115471506,
+          0.01786668943128316
         ],
-        "log_loss_minus_v2": 0.0022184040482983013
+        "log_loss_minus_v2": 0.0030608747069953116
       }
     },
     "sample_game_ids": [
@@ -300,15 +300,25 @@
       "401910155",
       "401910156",
       "401910157",
-      "401910158"
+      "401910158",
+      "401910159",
+      "401910160",
+      "401910161",
+      "401910162",
+      "401910163",
+      "401910164",
+      "401910165",
+      "401910166",
+      "401910167",
+      "401910168"
     ],
     "target": 300
   },
   "missing_boxes": [],
-  "new_boxes": 0,
-  "new_forecasts": 0,
-  "new_outcomes": 0,
-  "run_at_utc": "2026-12-22T01:53:11.708724Z",
+  "new_boxes": 10,
+  "new_forecasts": 2,
+  "new_outcomes": 10,
+  "run_at_utc": "2026-12-22T08:44:31.825878Z",
   "status": "ok",
   "warnings": []
 }

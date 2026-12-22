@@ -1,0 +1,39 @@
+{
+  "away": "Phoenix Suns",
+  "away_id": "21",
+  "away_score": 119,
+  "fetched_at_utc": "2026-12-22T08:44:32.614858Z",
+  "game_id": "401910164",
+  "home": "Minnesota Timberwolves",
+  "home_id": "16",
+  "home_score": 113,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "bcbf99cd19893fed75116e9fee70d5b6294fc8a389c32193e8ca872b3a4be5fc",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910164",
+  "team_stats": {
+    "16": {
+      "drb": 27,
+      "fga": 85,
+      "fgm": 41,
+      "fta": 30,
+      "ftm": 21,
+      "orb": 11,
+      "tov": 12,
+      "tpa": 23,
+      "tpm": 10
+    },
+    "21": {
+      "drb": 34,
+      "fga": 86,
+      "fgm": 38,
+      "fta": 36,
+      "ftm": 33,
+      "orb": 10,
+      "tov": 10,
+      "tpa": 32,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-12-22T01:00:00Z",
+  "verified": true
+}
