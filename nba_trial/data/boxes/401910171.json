@@ -1,0 +1,39 @@
+{
+  "away": "Dallas Mavericks",
+  "away_id": "6",
+  "away_score": 128,
+  "fetched_at_utc": "2026-12-23T08:41:23.838753Z",
+  "game_id": "401910171",
+  "home": "Golden State Warriors",
+  "home_id": "9",
+  "home_score": 118,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "c64f770eb857d2e2f6f187ec13b56fc1a7ad4ae7ab307b9099d83ec724400a58",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910171",
+  "team_stats": {
+    "6": {
+      "drb": 32,
+      "fga": 87,
+      "fgm": 47,
+      "fta": 22,
+      "ftm": 16,
+      "orb": 16,
+      "tov": 16,
+      "tpa": 41,
+      "tpm": 18
+    },
+    "9": {
+      "drb": 21,
+      "fga": 100,
+      "fgm": 45,
+      "fta": 16,
+      "ftm": 13,
+      "orb": 18,
+      "tov": 10,
+      "tpa": 39,
+      "tpm": 15
+    }
+  },
+  "tipoff_utc": "2026-12-23T03:30:00Z",
+  "verified": true
+}

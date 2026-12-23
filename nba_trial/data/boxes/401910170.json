@@ -1,0 +1,39 @@
+{
+  "away": "Detroit Pistons",
+  "away_id": "8",
+  "away_score": 127,
+  "fetched_at_utc": "2026-12-23T08:41:23.807902Z",
+  "game_id": "401910170",
+  "home": "Oklahoma City Thunder",
+  "home_id": "25",
+  "home_score": 117,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "62d9a805fce102b4f7a14b28cd3a3a4642128e834deb0e34779c573797ec8924",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910170",
+  "team_stats": {
+    "25": {
+      "drb": 24,
+      "fga": 80,
+      "fgm": 44,
+      "fta": 21,
+      "ftm": 18,
+      "orb": 14,
+      "tov": 19,
+      "tpa": 22,
+      "tpm": 11
+    },
+    "8": {
+      "drb": 20,
+      "fga": 85,
+      "fgm": 46,
+      "fta": 16,
+      "ftm": 15,
+      "orb": 13,
+      "tov": 13,
+      "tpa": 42,
+      "tpm": 20
+    }
+  },
+  "tipoff_utc": "2026-12-23T01:00:00Z",
+  "verified": true
+}
