@@ -1,6 +1,6 @@
 {
   "count_boxes": 438,
-  "count_forecasts": 76,
+  "count_forecasts": 79,
   "games": [
     {
       "away": "Toronto Raptors",
@@ -1233,6 +1233,42 @@
         "v3_shot": 0.48122589944136834
       },
       "tipoff_utc": "2026-12-24T02:00:00Z"
+    },
+    {
+      "away": "Denver Nuggets",
+      "captured_at_utc": "2026-12-23T16:01:40.724834Z",
+      "game_id": "401910184",
+      "home": "Los Angeles Lakers",
+      "probability_home": {
+        "v2": 0.6404797548209905,
+        "v3_recency": 0.6301187036752349,
+        "v3_shot": 0.645069929665258
+      },
+      "tipoff_utc": "2026-12-24T03:00:00Z"
+    },
+    {
+      "away": "Dallas Mavericks",
+      "captured_at_utc": "2026-12-23T16:01:40.744659Z",
+      "game_id": "401910185",
+      "home": "Sacramento Kings",
+      "probability_home": {
+        "v2": 0.21925520083725783,
+        "v3_recency": 0.19288338169151203,
+        "v3_shot": 0.20201757390949457
+      },
+      "tipoff_utc": "2026-12-24T03:00:00Z"
+    },
+    {
+      "away": "Golden State Warriors",
+      "captured_at_utc": "2026-12-23T16:01:40.763622Z",
+      "game_id": "401910186",
+      "home": "LA Clippers",
+      "probability_home": {
+        "v2": 0.3292297437586522,
+        "v3_recency": 0.3224935844972184,
+        "v3_shot": 0.3389321059785064
+      },
+      "tipoff_utc": "2026-12-24T03:30:00Z"
     }
   ],
   "metrics": {
@@ -1554,8 +1590,8 @@
     "target": 300
   },
   "missing_boxes": [],
-  "published_at_utc": "2026-12-23T08:41:24.921406+00:00",
-  "run_at_utc": "2026-12-23T08:41:23.118916Z",
+  "published_at_utc": "2026-12-23T16:01:41.459676+00:00",
+  "run_at_utc": "2026-12-23T16:01:39.623298Z",
   "status": "ok",
   "warnings": []
 }
