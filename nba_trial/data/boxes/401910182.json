@@ -1,0 +1,39 @@
+{
+  "away": "Oklahoma City Thunder",
+  "away_id": "25",
+  "away_score": 108,
+  "fetched_at_utc": "2026-12-24T07:54:00.976239Z",
+  "game_id": "401910182",
+  "home": "New Orleans Pelicans",
+  "home_id": "3",
+  "home_score": 98,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "3ca35af95ef700bfe025f823c20b0ef7a1e2e2a448f9e1add663c47870fa3ac6",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910182",
+  "team_stats": {
+    "25": {
+      "drb": 38,
+      "fga": 84,
+      "fgm": 44,
+      "fta": 12,
+      "ftm": 8,
+      "orb": 9,
+      "tov": 10,
+      "tpa": 32,
+      "tpm": 12
+    },
+    "3": {
+      "drb": 29,
+      "fga": 89,
+      "fgm": 39,
+      "fta": 16,
+      "ftm": 11,
+      "orb": 12,
+      "tov": 10,
+      "tpa": 30,
+      "tpm": 9
+    }
+  },
+  "tipoff_utc": "2026-12-24T01:00:00Z",
+  "verified": true
+}

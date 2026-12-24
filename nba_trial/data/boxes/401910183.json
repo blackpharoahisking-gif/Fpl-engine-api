@@ -1,0 +1,39 @@
+{
+  "away": "Indiana Pacers",
+  "away_id": "11",
+  "away_score": 111,
+  "fetched_at_utc": "2026-12-24T07:54:01.030549Z",
+  "game_id": "401910183",
+  "home": "Phoenix Suns",
+  "home_id": "21",
+  "home_score": 82,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "3b49ddcfde986e5b888159e65bffa1df8e1db565c705bc6447564f5f764b7650",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910183",
+  "team_stats": {
+    "11": {
+      "drb": 36,
+      "fga": 83,
+      "fgm": 42,
+      "fta": 21,
+      "ftm": 16,
+      "orb": 13,
+      "tov": 16,
+      "tpa": 25,
+      "tpm": 11
+    },
+    "21": {
+      "drb": 27,
+      "fga": 78,
+      "fgm": 29,
+      "fta": 20,
+      "ftm": 17,
+      "orb": 8,
+      "tov": 17,
+      "tpa": 26,
+      "tpm": 7
+    }
+  },
+  "tipoff_utc": "2026-12-24T02:00:00Z",
+  "verified": true
+}

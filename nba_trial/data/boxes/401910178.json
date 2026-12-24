@@ -1,0 +1,39 @@
+{
+  "away": "Utah Jazz",
+  "away_id": "26",
+  "away_score": 127,
+  "fetched_at_utc": "2026-12-24T07:54:00.695985Z",
+  "game_id": "401910178",
+  "home": "New York Knicks",
+  "home_id": "18",
+  "home_score": 114,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "f42ed28a4e75d45cc0e26c455055ea757dd23b41232789e3ba9f38c71a68408e",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910178",
+  "team_stats": {
+    "18": {
+      "drb": 26,
+      "fga": 83,
+      "fgm": 41,
+      "fta": 20,
+      "ftm": 18,
+      "orb": 9,
+      "tov": 15,
+      "tpa": 44,
+      "tpm": 14
+    },
+    "26": {
+      "drb": 30,
+      "fga": 80,
+      "fgm": 41,
+      "fta": 30,
+      "ftm": 28,
+      "orb": 7,
+      "tov": 16,
+      "tpa": 46,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-12-24T00:30:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "San Antonio Spurs",
+  "away_id": "24",
+  "away_score": 94,
+  "fetched_at_utc": "2026-12-24T07:54:00.588770Z",
+  "game_id": "401910176",
+  "home": "Brooklyn Nets",
+  "home_id": "17",
+  "home_score": 90,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "ab85eda52e697cd80c2896e8075074f56e643689d1e40b7b86810d07398201e6",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910176",
+  "team_stats": {
+    "17": {
+      "drb": 30,
+      "fga": 86,
+      "fgm": 31,
+      "fta": 20,
+      "ftm": 15,
+      "orb": 17,
+      "tov": 15,
+      "tpa": 52,
+      "tpm": 13
+    },
+    "24": {
+      "drb": 34,
+      "fga": 73,
+      "fgm": 30,
+      "fta": 39,
+      "ftm": 25,
+      "orb": 12,
+      "tov": 13,
+      "tpa": 28,
+      "tpm": 9
+    }
+  },
+  "tipoff_utc": "2026-12-24T00:30:00Z",
+  "verified": true
+}

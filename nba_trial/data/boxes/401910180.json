@@ -1,0 +1,39 @@
+{
+  "away": "Toronto Raptors",
+  "away_id": "28",
+  "away_score": 104,
+  "fetched_at_utc": "2026-12-24T07:54:00.840942Z",
+  "game_id": "401910180",
+  "home": "Memphis Grizzlies",
+  "home_id": "29",
+  "home_score": 141,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "3204fa507b035d00dc66657610165b65af25d418bfa3e635bbf14e9272efe117",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910180",
+  "team_stats": {
+    "28": {
+      "drb": 20,
+      "fga": 80,
+      "fgm": 34,
+      "fta": 26,
+      "ftm": 20,
+      "orb": 13,
+      "tov": 17,
+      "tpa": 42,
+      "tpm": 16
+    },
+    "29": {
+      "drb": 30,
+      "fga": 73,
+      "fgm": 47,
+      "fta": 30,
+      "ftm": 25,
+      "orb": 6,
+      "tov": 15,
+      "tpa": 40,
+      "tpm": 22
+    }
+  },
+  "tipoff_utc": "2026-12-24T01:00:00Z",
+  "verified": true
+}

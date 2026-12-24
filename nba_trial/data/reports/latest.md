@@ -1,14 +1,14 @@
-# NBA 300-Game Trial — 2026-12-23 21:37 AST
+# NBA 300-Game Trial — 2026-12-24 03:53 AST
 
-**Verified scored games: 64/300.**
+**Verified scored games: 79/300.**
 **Operational health:** ok
-**New this run:** 0 forecasts, 0 outcomes, 0 boxes.
+**New this run:** 0 forecasts, 15 outcomes, 15 boxes.
 **Unresolved historical game boxes:** 0.
 
 Model coefficients unchanged; injury penalty OFF. No retrospective forecasts.
 
 | Model | Wins | Accuracy | Brier | Log loss |
 |---|---:|---:|---:|---:|
-| v2 | 41 | 64.062% | 0.22166 | 0.63109 |
-| v3_recency | 42 | 65.625% | 0.21807 | 0.62190 |
-| v3_shot | 40 | 62.500% | 0.22375 | 0.63470 |
+| v2 | 50 | 63.291% | 0.22436 | 0.63605 |
+| v3_recency | 51 | 64.557% | 0.22118 | 0.62788 |
+| v3_shot | 49 | 62.025% | 0.22518 | 0.63678 |

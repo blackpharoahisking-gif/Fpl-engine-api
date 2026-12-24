@@ -1,0 +1,39 @@
+{
+  "away": "Denver Nuggets",
+  "away_id": "7",
+  "away_score": 132,
+  "fetched_at_utc": "2026-12-24T07:54:01.147732Z",
+  "game_id": "401910184",
+  "home": "Los Angeles Lakers",
+  "home_id": "13",
+  "home_score": 110,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "9efcf2219a4b661af635ff97b767807021709b43345f2006445c65ef3a56a20d",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910184",
+  "team_stats": {
+    "13": {
+      "drb": 32,
+      "fga": 89,
+      "fgm": 36,
+      "fta": 26,
+      "ftm": 21,
+      "orb": 12,
+      "tov": 16,
+      "tpa": 39,
+      "tpm": 17
+    },
+    "7": {
+      "drb": 39,
+      "fga": 93,
+      "fgm": 48,
+      "fta": 18,
+      "ftm": 14,
+      "orb": 8,
+      "tov": 11,
+      "tpa": 47,
+      "tpm": 22
+    }
+  },
+  "tipoff_utc": "2026-12-24T03:00:00Z",
+  "verified": true
+}

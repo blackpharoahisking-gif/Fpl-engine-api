@@ -1,0 +1,39 @@
+{
+  "away": "Chicago Bulls",
+  "away_id": "4",
+  "away_score": 143,
+  "fetched_at_utc": "2026-12-24T07:54:00.643559Z",
+  "game_id": "401910177",
+  "home": "Miami Heat",
+  "home_id": "14",
+  "home_score": 110,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8fe64868367a127d29350aabb2252335b65df55987513c42b5f5a0435ab6e2e9",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910177",
+  "team_stats": {
+    "14": {
+      "drb": 27,
+      "fga": 87,
+      "fgm": 39,
+      "fta": 23,
+      "ftm": 16,
+      "orb": 9,
+      "tov": 16,
+      "tpa": 42,
+      "tpm": 16
+    },
+    "4": {
+      "drb": 32,
+      "fga": 97,
+      "fgm": 51,
+      "fta": 25,
+      "ftm": 20,
+      "orb": 14,
+      "tov": 10,
+      "tpa": 41,
+      "tpm": 21
+    }
+  },
+  "tipoff_utc": "2026-12-24T00:30:00Z",
+  "verified": true
+}
