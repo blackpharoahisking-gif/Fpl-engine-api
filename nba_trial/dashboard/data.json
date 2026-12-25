@@ -1,7 +1,19 @@
 {
   "count_boxes": 453,
-  "count_forecasts": 79,
+  "count_forecasts": 80,
   "games": [
+    {
+      "away": "San Antonio Spurs",
+      "captured_at_utc": "2026-12-25T01:14:23.795887Z",
+      "game_id": "401909097",
+      "home": "New York Knicks",
+      "probability_home": {
+        "v2": 0.3465635560451735,
+        "v3_recency": 0.3219235290261185,
+        "v3_shot": 0.3308124008673385
+      },
+      "tipoff_utc": "2026-12-25T17:00:00Z"
+    },
     {
       "away": "Toronto Raptors",
       "captured_at_utc": "2026-12-14T11:39:17.412605Z",
@@ -1680,8 +1692,8 @@
     "target": 300
   },
   "missing_boxes": [],
-  "published_at_utc": "2026-12-24T20:52:52.470670+00:00",
-  "run_at_utc": "2026-12-24T20:52:50.406175Z",
+  "published_at_utc": "2026-12-25T01:14:24.362269+00:00",
+  "run_at_utc": "2026-12-25T01:14:22.435687Z",
   "status": "ok",
   "warnings": []
 }
