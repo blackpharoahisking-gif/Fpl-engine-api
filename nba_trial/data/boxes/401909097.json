@@ -1,0 +1,39 @@
+{
+  "away": "San Antonio Spurs",
+  "away_id": "24",
+  "away_score": 93,
+  "fetched_at_utc": "2026-12-25T20:53:52.678310Z",
+  "game_id": "401909097",
+  "home": "New York Knicks",
+  "home_id": "18",
+  "home_score": 91,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "c62919a0a0e27131a4fac9928da29a8a7547924cee13df005b381c3df40ac83b",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909097",
+  "team_stats": {
+    "18": {
+      "drb": 38,
+      "fga": 85,
+      "fgm": 36,
+      "fta": 17,
+      "ftm": 13,
+      "orb": 11,
+      "tov": 14,
+      "tpa": 29,
+      "tpm": 6
+    },
+    "24": {
+      "drb": 34,
+      "fga": 83,
+      "fgm": 28,
+      "fta": 33,
+      "ftm": 26,
+      "orb": 12,
+      "tov": 14,
+      "tpa": 40,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-12-25T17:00:00Z",
+  "verified": true
+}
