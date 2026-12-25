@@ -1,6 +1,6 @@
 {
   "count_boxes": 453,
-  "count_forecasts": 80,
+  "count_forecasts": 83,
   "games": [
     {
       "away": "San Antonio Spurs",
@@ -13,6 +13,42 @@
         "v3_shot": 0.3308124008673385
       },
       "tipoff_utc": "2026-12-25T17:00:00Z"
+    },
+    {
+      "away": "Miami Heat",
+      "captured_at_utc": "2026-12-25T07:48:31.324472Z",
+      "game_id": "401909098",
+      "home": "Boston Celtics",
+      "probability_home": {
+        "v2": 0.6411270234776348,
+        "v3_recency": 0.6482390820704168,
+        "v3_shot": 0.6678708457054938
+      },
+      "tipoff_utc": "2026-12-25T19:30:00Z"
+    },
+    {
+      "away": "Philadelphia 76ers",
+      "captured_at_utc": "2026-12-25T07:48:31.345158Z",
+      "game_id": "401909099",
+      "home": "Los Angeles Lakers",
+      "probability_home": {
+        "v2": 0.6881854563662175,
+        "v3_recency": 0.7055311996381114,
+        "v3_shot": 0.6889339958385471
+      },
+      "tipoff_utc": "2026-12-25T22:00:00Z"
+    },
+    {
+      "away": "Oklahoma City Thunder",
+      "captured_at_utc": "2026-12-25T07:48:31.365716Z",
+      "game_id": "401909100",
+      "home": "Minnesota Timberwolves",
+      "probability_home": {
+        "v2": 0.6861750408028583,
+        "v3_recency": 0.6633842873828059,
+        "v3_shot": 0.6365766302796537
+      },
+      "tipoff_utc": "2026-12-26T01:00:00Z"
     },
     {
       "away": "Toronto Raptors",
@@ -1692,8 +1728,8 @@
     "target": 300
   },
   "missing_boxes": [],
-  "published_at_utc": "2026-12-25T01:14:24.362269+00:00",
-  "run_at_utc": "2026-12-25T01:14:22.435687Z",
+  "published_at_utc": "2026-12-25T07:48:32.123155+00:00",
+  "run_at_utc": "2026-12-25T07:48:27.079137Z",
   "status": "ok",
   "warnings": []
 }
