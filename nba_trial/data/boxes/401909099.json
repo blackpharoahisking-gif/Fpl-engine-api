@@ -1,0 +1,39 @@
+{
+  "away": "Philadelphia 76ers",
+  "away_id": "20",
+  "away_score": 126,
+  "fetched_at_utc": "2026-12-26T01:03:39.756832Z",
+  "game_id": "401909099",
+  "home": "Los Angeles Lakers",
+  "home_id": "13",
+  "home_score": 104,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "1979e18e590ed4fada07abc0d5529e186a9b058077e50b5a63fe76496ec33db7",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909099",
+  "team_stats": {
+    "13": {
+      "drb": 26,
+      "fga": 87,
+      "fgm": 36,
+      "fta": 30,
+      "ftm": 20,
+      "orb": 21,
+      "tov": 18,
+      "tpa": 37,
+      "tpm": 12
+    },
+    "20": {
+      "drb": 32,
+      "fga": 91,
+      "fgm": 46,
+      "fta": 28,
+      "ftm": 23,
+      "orb": 14,
+      "tov": 12,
+      "tpa": 31,
+      "tpm": 11
+    }
+  },
+  "tipoff_utc": "2026-12-25T22:00:00Z",
+  "verified": true
+}

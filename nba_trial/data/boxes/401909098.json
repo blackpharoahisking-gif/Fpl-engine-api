@@ -1,0 +1,39 @@
+{
+  "away": "Miami Heat",
+  "away_id": "14",
+  "away_score": 85,
+  "fetched_at_utc": "2026-12-26T01:03:39.651874Z",
+  "game_id": "401909098",
+  "home": "Boston Celtics",
+  "home_id": "2",
+  "home_score": 131,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "aa4dc1bc21b26fd3e7db76d43cd6c1dc3348b6b6da216f44fc8de78505635f6d",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401909098",
+  "team_stats": {
+    "14": {
+      "drb": 25,
+      "fga": 82,
+      "fgm": 28,
+      "fta": 22,
+      "ftm": 16,
+      "orb": 9,
+      "tov": 19,
+      "tpa": 44,
+      "tpm": 13
+    },
+    "2": {
+      "drb": 40,
+      "fga": 94,
+      "fgm": 49,
+      "fta": 17,
+      "ftm": 12,
+      "orb": 14,
+      "tov": 12,
+      "tpa": 47,
+      "tpm": 21
+    }
+  },
+  "tipoff_utc": "2026-12-25T19:30:00Z",
+  "verified": true
+}
