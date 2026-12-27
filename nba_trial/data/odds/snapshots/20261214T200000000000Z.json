@@ -1,0 +1,32 @@
+{
+  "games": [
+    {
+      "away": "Toronto Raptors",
+      "bookmakers": [
+        {
+          "away_american": 125,
+          "bookmaker": "Example Book",
+          "bookmaker_key": "examplebook",
+          "home_american": -145,
+          "market_updated_at_utc": "2026-12-14T19:58:00Z"
+        }
+      ],
+      "game_id": "401910104",
+      "home": "Charlotte Hornets",
+      "odds_event_id": "odds-x123",
+      "provider_commence_at_utc": "2026-12-15T00:00:00Z",
+      "tipoff_utc": "2026-12-15T00:00:00Z"
+    }
+  ],
+  "market": "h2h",
+  "odds_format": "american",
+  "provider_endpoint": "https://api.the-odds-api.com/v4/sports/basketball_nba/odds",
+  "queried_at_utc": "2026-12-14T20:00:00Z",
+  "quota_remaining": 499,
+  "region": "us",
+  "retrieved_at_utc": "2026-12-14T20:00:00Z",
+  "source": "The Odds API (not Yahoo)",
+  "source_url": "https://the-odds-api.com/sports/nba-odds.html",
+  "status": "ok",
+  "timestamp_definition": "provider observed bookmaker market last_update"
+}
