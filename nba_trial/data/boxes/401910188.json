@@ -1,0 +1,39 @@
+{
+  "away": "Charlotte Hornets",
+  "away_id": "30",
+  "away_score": 111,
+  "fetched_at_utc": "2026-12-27T01:58:37.550831Z",
+  "game_id": "401910188",
+  "home": "Atlanta Hawks",
+  "home_id": "1",
+  "home_score": 107,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "360f3202bedebddfe98b3b1fc724b86579714fcfbdc9c109e3293dcc12d59564",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910188",
+  "team_stats": {
+    "1": {
+      "drb": 28,
+      "fga": 94,
+      "fgm": 44,
+      "fta": 10,
+      "ftm": 9,
+      "orb": 11,
+      "tov": 8,
+      "tpa": 37,
+      "tpm": 10
+    },
+    "30": {
+      "drb": 28,
+      "fga": 80,
+      "fgm": 40,
+      "fta": 17,
+      "ftm": 14,
+      "orb": 9,
+      "tov": 15,
+      "tpa": 37,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-12-26T20:30:00Z",
+  "verified": true
+}

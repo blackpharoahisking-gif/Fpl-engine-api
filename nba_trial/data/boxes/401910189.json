@@ -1,0 +1,39 @@
+{
+  "away": "Indiana Pacers",
+  "away_id": "11",
+  "away_score": 118,
+  "fetched_at_utc": "2026-12-27T01:58:37.684106Z",
+  "game_id": "401910189",
+  "home": "Utah Jazz",
+  "home_id": "26",
+  "home_score": 114,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "3ab466676446cf2f4c80a408861b4e6a90d6f0b606b582bab9cb7dda875e54a7",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910189",
+  "team_stats": {
+    "11": {
+      "drb": 37,
+      "fga": 82,
+      "fgm": 39,
+      "fta": 34,
+      "ftm": 27,
+      "orb": 11,
+      "tov": 15,
+      "tpa": 30,
+      "tpm": 13
+    },
+    "26": {
+      "drb": 29,
+      "fga": 93,
+      "fgm": 42,
+      "fta": 20,
+      "ftm": 16,
+      "orb": 10,
+      "tov": 10,
+      "tpa": 41,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-12-26T22:00:00Z",
+  "verified": true
+}
