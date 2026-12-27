@@ -1,0 +1,39 @@
+{
+  "away": "Detroit Pistons",
+  "away_id": "8",
+  "away_score": 115,
+  "fetched_at_utc": "2026-12-27T08:40:32.541332Z",
+  "game_id": "401910192",
+  "home": "Chicago Bulls",
+  "home_id": "4",
+  "home_score": 106,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "cbf42eeab04297cd990c1ec98ac775c8705424a05ec01335eb00e851f416efac",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910192",
+  "team_stats": {
+    "4": {
+      "drb": 36,
+      "fga": 80,
+      "fgm": 41,
+      "fta": 34,
+      "ftm": 19,
+      "orb": 13,
+      "tov": 14,
+      "tpa": 27,
+      "tpm": 5
+    },
+    "8": {
+      "drb": 26,
+      "fga": 87,
+      "fgm": 42,
+      "fta": 25,
+      "ftm": 18,
+      "orb": 6,
+      "tov": 6,
+      "tpa": 35,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-27T01:00:00Z",
+  "verified": true
+}

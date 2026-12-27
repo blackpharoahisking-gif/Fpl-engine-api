@@ -1,0 +1,39 @@
+{
+  "away": "Phoenix Suns",
+  "away_id": "21",
+  "away_score": 109,
+  "fetched_at_utc": "2026-12-27T08:40:32.715823Z",
+  "game_id": "401910193",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "home_score": 117,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "f9e488186708244f778e544fad06c96ca6649c1e947ac410568a68eebf234462",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910193",
+  "team_stats": {
+    "21": {
+      "drb": 17,
+      "fga": 86,
+      "fgm": 42,
+      "fta": 16,
+      "ftm": 10,
+      "orb": 14,
+      "tov": 11,
+      "tpa": 41,
+      "tpm": 15
+    },
+    "6": {
+      "drb": 29,
+      "fga": 71,
+      "fgm": 40,
+      "fta": 31,
+      "ftm": 27,
+      "orb": 10,
+      "tov": 18,
+      "tpa": 23,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-12-27T01:00:00Z",
+  "verified": true
+}
