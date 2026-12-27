@@ -73,12 +73,11 @@
 </section>
 
 <section class="panel" id="automated-bookmaker-odds">
-<h2>Verified bookmaker odds feed</h2>
-<p class="hint">Optional automated reference from <a href="https://the-odds-api.com/sports/nba-odds.html" target="_blank" rel="noopener">The Odds API</a> (not Yahoo). Each quote identifies the bookmaker and source update time. Prices are never invented; older quotes are marked stale and cannot pass the value gate.</p>
-<div id="odds-feed-status" class="odds-status warn">Checking live odds connection…</div>
-<p class="odds-small">Setup (one time): <a href="https://the-odds-api.com/" target="_blank" rel="noopener">Get a free odds API key</a>, then <a href="https://github.com/blackpharoahisking-gif/Fpl-engine-api/settings/secrets/actions" target="_blank" rel="noopener">add it as the GitHub Actions secret THE_ODDS_API_KEY</a>. Your key is never placed in the public HTML.</p>
-<div class="scroll"><table><thead><tr><th>Fixture</th><th>Best observed home moneyline</th><th>Best observed away moneyline</th><th>Source freshness</th></tr></thead><tbody id="odds-feed-rows"><tr><td colspan="4">Checking bookmaker feed…</td></tr></tbody></table></div>
-<p class="odds-note">Best observed prices may come from different sportsbooks, may not be available in Saint Lucia, and are not guaranteed executable. The API polling interval and bookmaker update time are shown separately. Verify your own bookmaker's price before constructing a ticket.</p>
+<h2>Observed bookmaker prices</h2>
+<p class="hint">Keyless public <a href="https://www.espn.com/nba/scoreboard" target="_blank" rel="noopener">ESPN</a> feed. Named bookmaker moneylines, spreads and totals are captured before tipoff. The observation time is not a bookmaker-issued quote timestamp.</p>
+<div id="odds-feed-status" class="odds-status warn">Checking odds observations…</div>
+<div class="scroll"><table><thead><tr><th>Fixture / bookmaker</th><th>Home ML</th><th>Away ML</th><th>Home / away spread</th><th>Total (O / U)</th><th>Observed</th></tr></thead><tbody id="odds-feed-rows"><tr><td colspan="6">Checking bookmaker feed…</td></tr></tbody></table></div>
+<p class="odds-note">These are source observations, not independently verified executable odds or a multi-book consensus. Missing markets are left blank. Verify your own bookmaker's prices before making decisions.</p>
 </section>
 <section class="panel" id="chatgpt-odds-search">
 <h2>Ask ChatGPT to verify current odds</h2>
@@ -144,52 +143,38 @@ const ODDS_FRESH_MS=90*60*1000;
 let savedResearchPrompt='';
 function amPrice(n){return Number(n)>0?'+'+Number(n):String(Number(n));}
 function quoteFresh(quote){
- const when=Date.parse(quote.market_updated_at_utc||'');
+ const when=Date.parse(quote.retrieved_at_utc||quote.market_updated_at_utc||'');
  return Number.isFinite(when) && Date.now()>=when-180000 && (Date.now()-when)<=ODDS_FRESH_MS;
 }
-function bestQuote(game,side){
- const providers=(game.bookmakers||[]).filter(b=>quoteFresh(b)&&Number.isFinite(Number(b[side+'_american'])));
- return providers.length?providers.reduce((a,b)=>{
-   const da=moneylineToDecimal(String(a[side+'_american']));
-   const db=moneylineToDecimal(String(b[side+'_american']));
-   return db!=null && (da==null || db>da)?b:a;
- }):null;
-}
+function showPrice(n){return typeof n==='number'&&Number.isFinite(n)?esc(amPrice(n)):'—';}
+function showPoint(n){return typeof n==='number'&&Number.isFinite(n)?esc(n>0?'+'+n:String(n)):'—';}
 async function loadOdds(){
  try{
   const res=await fetch(ODDS_RAW+'?v='+Date.now(),{cache:'no-store'});
   if(!res.ok)throw Error('HTTP '+res.status);
   const data=await res.json();
   const state=data.status||'unavailable';
-  const observed=Date.parse(data.queried_at_utc||'');
+  const observed=Date.parse(data.retrieved_at_utc||data.queried_at_utc||'');
   const age=Number.isFinite(observed)?Math.round((Date.now()-observed)/60000):null;
   const status=el('odds-feed-status');
-  if(state==='not_configured'){
-    status.className='odds-status warn';status.textContent='Not connected yet: a free The Odds API key must be added securely to the GitHub Actions secret THE_ODDS_API_KEY. Yahoo manual entry remains available.';
-  }else if(state!=='ok'){
-    status.className='odds-status warn';status.textContent='No verified current prices. Feed status: '+state+(age!=null?'; last attempted '+age+' minutes ago.':'.')+' Never substitute estimates for actual bookmaker prices.';
-  }else{
-    status.className='odds-status';
-    status.textContent='Source: The Odds API, US bookmaker region. Fetched '+(age!=null?age+' minutes ago':'at an unverified time')+'.'+(data.quota_remaining!=null?' API credits remaining: '+num(data.quota_remaining)+'.':'');
-  }
-  const games=Array.isArray(data.games)?data.games:[];
+  status.className='odds-status'+(state==='ok'?'':' warn');
+  status.textContent=state==='ok'?'Source: '+(data.source||'unknown')+' · observed '+(age==null?'at unknown time':age+' min ago')+'. Source observation is not an originating bookmaker timestamp.':'No new odds observations. Feed status: '+state+'.';
   const rows=[];
-  for(const g of games){
-    if(Date.parse(g.tipoff_utc||'')<=Date.now())continue;
-    const h=bestQuote(g,'home'),a=bestQuote(g,'away');
-    if(!h&&!a)continue;
-    const price=(obj,side)=>{
-      if(!obj)return '<span class="odds-tag">Stale / unavailable</span>';
-      const n=obj[side+'_american'];
-      return '<span class="odds-price">'+esc(amPrice(n))+'</span><span class="odds-tiny">'+esc(obj.bookmaker)+' · '+esc(local(obj.market_updated_at_utc))+'</span><button type="button" class="odds-btn" data-odds-id="'+esc(g.game_id)+'" data-odds-side="'+side+'" data-odds-value="'+esc(n)+'" data-odds-book="'+esc(obj.bookmaker)+'">Compare</button>';
-    };
-    rows.push('<tr><td><strong>'+esc(g.away)+' at '+esc(g.home)+'</strong><small>'+esc(local(g.tipoff_utc))+'</small></td><td>'+price(h,'home')+'</td><td>'+price(a,'away')+'</td><td>'+esc(String((g.bookmakers||[]).length))+' bookmakers checked</td></tr>');
+  for(const g of Array.isArray(data.games)?data.games:[]){
+    if(!(Date.parse(g.tipoff_utc||'')>Date.now()))continue;
+    for(const q of (g.bookmakers||[])){
+      if(!quoteFresh(q))continue;
+      const obs=q.retrieved_at_utc||q.market_updated_at_utc;
+      const time=obs?esc(local(obs)):'—';
+      const marketPair=(line1,price1,line2,price2)=>showPoint(line1)+' ('+showPrice(price1)+') / '+showPoint(line2)+' ('+showPrice(price2)+')';
+      rows.push('<tr><td><strong>'+esc(g.away)+' at '+esc(g.home)+'</strong><small>'+esc(q.bookmaker)+' · '+esc(local(g.tipoff_utc))+'</small></td><td>'+showPrice(q.home_american)+'</td><td>'+showPrice(q.away_american)+'</td><td>'+marketPair(q.home_spread,q.home_spread_american,q.away_spread,q.away_spread_american)+'</td><td>'+(typeof q.total==='number'?esc(q.total)+' ('+showPrice(q.over_american)+' / '+showPrice(q.under_american)+')':'—')+'</td><td>'+time+'<small>'+(q.market_updated_at_utc?'Source update':'Observation only')+'</small></td></tr>');
+    }
   }
-  el('odds-feed-rows').innerHTML=rows.length?rows.join(''):'<tr><td colspan="4">No fresh verified sportsbook quotes are available for upcoming archived games. Use the Yahoo manual reference or the ChatGPT research link.</td></tr>';
+  el('odds-feed-rows').innerHTML=rows.length?rows.join(''):'<tr><td colspan="6">No recent pretip bookmaker observations available. Use the manual Yahoo reference or ChatGPT research link.</td></tr>';
  }catch(e){
   el('odds-feed-status').className='odds-status warn';
   el('odds-feed-status').textContent='Bookmaker feed unavailable; no automatic odds are being claimed.';
-  el('odds-feed-rows').innerHTML='<tr><td colspan="4">No verified current prices.</td></tr>';
+  el('odds-feed-rows').innerHTML='<tr><td colspan="6">No recent odds observations.</td></tr>';
  }
 }
 function makeOddsPrompt(){
@@ -242,7 +227,7 @@ el('odds-feed-rows').addEventListener('click',e=>{
   el('yahoo-game').value=gId;
   el('yahoo-side').value=button.getAttribute('data-odds-side');
   el('yahoo-price').value=button.getAttribute('data-odds-value');
-  el('odds-origin').textContent='Quote from '+button.getAttribute('data-odds-book')+' via The Odds API. Verify before placing any wager.';
+  el('odds-origin').textContent='Quote from '+button.getAttribute('data-odds-book')+' via the public source. Verify independently.';
   updateYahooValue();
   location.hash='yahoo-moneyline';
 });
