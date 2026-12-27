@@ -18,11 +18,13 @@ import urllib.request
 HERE = Path(__file__).resolve().parent
 PREDICTIONS = HERE / "data.json"
 DEST = HERE / "odds.json"
+EVIDENCE_DIR = HERE.parent / "data" / "odds" / "snapshots"
 ODDS_URL = "https://api.the-odds-api.com/v4/sports/basketball_nba/odds"
 ALLOWED_HOURS_UTC = {0, 1, 2, 3, 12, 20, 21, 22, 23}
 POLL_INTERVAL = timedelta(minutes=56)
 MAX_GAME_DELTA = timedelta(hours=3)
 MAX_EVENT_HORIZON = timedelta(hours=36)
+MAX_QUOTE_AGE = timedelta(minutes=30)
 
 
 def utc(t=None):
@@ -91,6 +93,8 @@ def parse_events(events, forecast_games, now):
         raise ValueError("Unexpected odds API response type")
     for forecast in forecast_games:
         tip = parse_time(forecast["tipoff_utc"])
+        if not tip or now >= tip:
+            continue
         candidates = []
         home_key = normalized_team(forecast["home"])
         away_key = normalized_team(forecast["away"])
@@ -108,14 +112,20 @@ def parse_events(events, forecast_games, now):
             continue
         event = candidates[0]
         providers = []
+        seen_keys = set()
         for bookmaker in event.get("bookmakers", []):
             if not isinstance(bookmaker, dict):
                 continue
             for market in bookmaker.get("markets", []):
                 if not isinstance(market, dict) or market.get("key") != "h2h":
                     continue
-                updated = parse_time(market.get("last_update") or bookmaker.get("last_update"))
-                if not updated or updated > now + timedelta(minutes=3):
+                # Market timestamp is the provider\'s observation of the bookmaker quote.
+                # Do not substitute a bookmaker-wide timestamp for this specific market.
+                updated = parse_time(market.get("last_update"))
+                key_id = str(bookmaker.get("key") or "").strip().lower()
+                if (not key_id or not bookmaker.get("title") or key_id in seen_keys
+                    or not updated or updated > now or now - updated > MAX_QUOTE_AGE
+                    or updated >= tip or updated >= commence):
                     continue
                 outcomes = market.get("outcomes", [])
                 found = {}
@@ -132,9 +142,10 @@ def parse_events(events, forecast_games, now):
                     found[key] = int(val)
                 if set(found) != {home_key, away_key}:
                     continue
+                seen_keys.add(key_id)
                 providers.append({
                     "bookmaker": str(bookmaker.get("title") or bookmaker.get("key") or "Unknown")[:90],
-                    "bookmaker_key": str(bookmaker.get("key") or "")[:64],
+                    "bookmaker_key": key_id[:64],
                     "market_updated_at_utc": iso(updated),
                     "home_american": found[home_key],
                     "away_american": found[away_key],
@@ -147,12 +158,37 @@ def parse_events(events, forecast_games, now):
                 "away": forecast["away"],
                 "tipoff_utc": forecast["tipoff_utc"],
                 "odds_event_id": str(event.get("id") or "")[:80],
+                "provider_commence_at_utc": iso(parse_time(event["commence_time"])),
                 "bookmakers": providers,
             })
     return accepted
 
 
+def archive_snapshot(snapshot, captured):
+    """Persist each successful pretip poll independently of the rotating dashboard."""
+    if snapshot.get("status") != "ok" or not snapshot.get("games"):
+        return False
+    EVIDENCE_DIR.mkdir(parents=True, exist_ok=True)
+    path = EVIDENCE_DIR / (captured.strftime("%Y%m%dT%H%M%S%fZ") + ".json")
+    rendered = json.dumps(snapshot, indent=2, sort_keys=True, ensure_ascii=False) + "\n"
+    try:
+        with path.open("x", encoding="utf-8") as handle:
+            handle.write(rendered)
+    except FileExistsError:
+        if path.read_text(encoding="utf-8") != rendered:
+            raise ValueError("Conflicting odds snapshot; existing evidence preserved")
+        return False
+    return True
+
+
+def refresh_evidence_index():
+    """Small discovery index; individual snapshot files remain write-once."""
+    paths = sorted(p.name for p in EVIDENCE_DIR.glob("[0-9]*.json") if p.is_file())
+    write_if_changed({"snapshot_count": len(paths), "snapshots": paths}, EVIDENCE_DIR / "index.json")
+
+
 def publish(now=None, key=None, force=False, opener=None):
+    fixed_clock = now is not None
     now = utc(now)
     key = (os.environ.get("THE_ODDS_API_KEY", "") if key is None else key).strip()
     current = read(DEST)
@@ -185,14 +221,17 @@ def publish(now=None, key=None, force=False, opener=None):
     base = {
         "source": "The Odds API (not Yahoo)",
         "source_url": "https://the-odds-api.com/sports/nba-odds.html",
-        "queried_at_utc": iso(now), "region": os.environ.get("ODDS_REGION", "us"),
+        "queried_at_utc": iso(now), "timestamp_definition": "provider observed bookmaker market last_update",
+        "provider_endpoint": ODDS_URL, "region": os.environ.get("ODDS_REGION", "us"),
         "odds_format": "american", "market": "h2h",
         "status": "unavailable", "games": [],
     }
     try:
         with opener(request, timeout=20) as response:
             events = json.loads(response.read().decode("utf-8"))
-            base["games"] = parse_events(events, games, now)
+            captured = now if fixed_clock else utc()
+            base["retrieved_at_utc"] = iso(captured)
+            base["games"] = parse_events(events, games, captured)
             base["status"] = "ok" if base["games"] else "no_matching_live_prices"
             remaining = response.headers.get("x-requests-remaining")
             if remaining is not None and str(remaining).isdigit():
@@ -202,7 +241,16 @@ def publish(now=None, key=None, force=False, opener=None):
         base["error_http_status"] = int(error.code)
     except (urllib.error.URLError, TimeoutError, json.JSONDecodeError, ValueError):
         base["status"] = "provider_unavailable"
-    # No secrets, request URLs, or response bodies are written to Git.
+    # Keep timestamped evidence separate from the rotating latest view and frozen forecasts.
+    # Only the public endpoint (without authentication parameters) is persisted.
+    if base["status"] == "ok":
+        try:
+            archive_snapshot(base, captured)
+            refresh_evidence_index()
+        except (OSError, ValueError):
+            # An odds archive error must not prevent model records from being published.
+            base["status"] = "archive_error"
+            base["games"] = []
     write_if_changed(base)
     return {"status": base["status"], "games": len(base["games"])}
 
