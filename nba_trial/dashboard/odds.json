@@ -1,6 +1,354 @@
 {
-  "games": [],
-  "message": "Optional sportsbook feed awaits THE_ODDS_API_KEY GitHub Actions secret.",
-  "source": "The Odds API (not Yahoo)",
-  "status": "not_configured"
+  "evidence_class": "source_observed_pretip_only",
+  "failed_games": [],
+  "games": [
+    {
+      "away": "Oklahoma City Thunder",
+      "bookmakers": [
+        {
+          "away_american": 670,
+          "away_spread": 16.5,
+          "away_spread_american": -114,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": -1040,
+          "home_spread": -16.5,
+          "home_spread_american": -106,
+          "market_updated_at_utc": null,
+          "over_american": -110,
+          "retrieved_at_utc": "2026-12-27T13:05:34Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 219.5,
+          "under_american": -110
+        }
+      ],
+      "game_id": "401910195",
+      "home": "Houston Rockets",
+      "response_sha256": "19a70c57f654b9e37e5bfa2467f2243a460341d4a38d7beaad9852c7346c927f",
+      "retrieved_at_utc": "2026-12-27T13:05:34Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910195/competitions/401910195/odds",
+      "tipoff_utc": "2026-12-27T20:30:00Z"
+    },
+    {
+      "away": "Washington Wizards",
+      "bookmakers": [
+        {
+          "away_american": 389,
+          "away_spread": 11.5,
+          "away_spread_american": -105,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": -511,
+          "home_spread": -11.5,
+          "home_spread_american": -115,
+          "market_updated_at_utc": null,
+          "over_american": -110,
+          "retrieved_at_utc": "2026-12-27T13:05:34Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 228.5,
+          "under_american": -110
+        }
+      ],
+      "game_id": "401910196",
+      "home": "Cleveland Cavaliers",
+      "response_sha256": "0137254a01f71f75bb0f35360ae831fb7434237df352038ff3b03fc18ac53680",
+      "retrieved_at_utc": "2026-12-27T13:05:34Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910196/competitions/401910196/odds",
+      "tipoff_utc": "2026-12-27T23:00:00Z"
+    },
+    {
+      "away": "Charlotte Hornets",
+      "bookmakers": [
+        {
+          "away_american": 301,
+          "away_spread": 9.5,
+          "away_spread_american": -110,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": -380,
+          "home_spread": -9.5,
+          "home_spread_american": -110,
+          "market_updated_at_utc": null,
+          "over_american": -107,
+          "retrieved_at_utc": "2026-12-27T13:05:34Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 219.5,
+          "under_american": -113
+        }
+      ],
+      "game_id": "401910197",
+      "home": "Miami Heat",
+      "response_sha256": "ced7a2b5fabc761bc076a9a30e619fcfa84e1fa8e51a3e31c6fe0e7163ec77d0",
+      "retrieved_at_utc": "2026-12-27T13:05:34Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910197/competitions/401910197/odds",
+      "tipoff_utc": "2026-12-27T23:00:00Z"
+    },
+    {
+      "away": "Brooklyn Nets",
+      "bookmakers": [
+        {
+          "away_american": 396,
+          "away_spread": 11.5,
+          "away_spread_american": -112,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": -522,
+          "home_spread": -11.5,
+          "home_spread_american": -108,
+          "market_updated_at_utc": null,
+          "over_american": -113,
+          "retrieved_at_utc": "2026-12-27T13:05:34Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 212.5,
+          "under_american": -107
+        }
+      ],
+      "game_id": "401910198",
+      "home": "New York Knicks",
+      "response_sha256": "54085a9460f66c17f9b248ec3bdfbc1c0dd7c557b06b0ee246f4d00bffb0163a",
+      "retrieved_at_utc": "2026-12-27T13:05:34Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910198/competitions/401910198/odds",
+      "tipoff_utc": "2026-12-27T23:00:00Z"
+    },
+    {
+      "away": "Milwaukee Bucks",
+      "bookmakers": [
+        {
+          "away_american": 242,
+          "away_spread": 7.5,
+          "away_spread_american": -106,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": -298,
+          "home_spread": -7.5,
+          "home_spread_american": -114,
+          "market_updated_at_utc": null,
+          "over_american": -108,
+          "retrieved_at_utc": "2026-12-27T13:05:34Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 220.5,
+          "under_american": -112
+        }
+      ],
+      "game_id": "401910199",
+      "home": "Orlando Magic",
+      "response_sha256": "dcb84986caaedcad4a098866ea869d2f6893c00c671ef0f5c2da32be03037039",
+      "retrieved_at_utc": "2026-12-27T13:05:34Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910199/competitions/401910199/odds",
+      "tipoff_utc": "2026-12-27T23:00:00Z"
+    },
+    {
+      "away": "Utah Jazz",
+      "bookmakers": [
+        {
+          "away_american": -134,
+          "away_spread": -2.5,
+          "away_spread_american": -103,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": 114,
+          "home_spread": 2.5,
+          "home_spread_american": -117,
+          "market_updated_at_utc": null,
+          "over_american": -115,
+          "retrieved_at_utc": "2026-12-27T13:05:34Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 233.5,
+          "under_american": -105
+        }
+      ],
+      "game_id": "401910200",
+      "home": "Sacramento Kings",
+      "response_sha256": "90fa9a64c8df25358f8632aec8ac1b20917a69120d9f6dcc8d6aca6b35499148",
+      "retrieved_at_utc": "2026-12-27T13:05:34Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910200/competitions/401910200/odds",
+      "tipoff_utc": "2026-12-27T23:00:00Z"
+    },
+    {
+      "away": "Portland Trail Blazers",
+      "bookmakers": [
+        {
+          "away_american": 127,
+          "away_spread": 3.5,
+          "away_spread_american": -116,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": -151,
+          "home_spread": -3.5,
+          "home_spread_american": -105,
+          "market_updated_at_utc": null,
+          "over_american": -110,
+          "retrieved_at_utc": "2026-12-27T13:05:34Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 217.5,
+          "under_american": -110
+        }
+      ],
+      "game_id": "401910201",
+      "home": "Detroit Pistons",
+      "response_sha256": "106b9288b2a092f0d79120de72eca6428fa430db7fc48448acfa4512ec4087e8",
+      "retrieved_at_utc": "2026-12-27T13:05:34Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910201/competitions/401910201/odds",
+      "tipoff_utc": "2026-12-28T00:00:00Z"
+    },
+    {
+      "away": "Atlanta Hawks",
+      "bookmakers": [
+        {
+          "away_american": 188,
+          "away_spread": 5.5,
+          "away_spread_american": -110,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": -227,
+          "home_spread": -5.5,
+          "home_spread_american": -110,
+          "market_updated_at_utc": null,
+          "over_american": -105,
+          "retrieved_at_utc": "2026-12-27T13:05:34Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 221.5,
+          "under_american": -115
+        }
+      ],
+      "game_id": "401910202",
+      "home": "San Antonio Spurs",
+      "response_sha256": "575885b39c4eda783b93ddf3c7be258197fdf3e6d01b8ff03cf86bc75e626f9b",
+      "retrieved_at_utc": "2026-12-27T13:05:34Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910202/competitions/401910202/odds",
+      "tipoff_utc": "2026-12-28T00:00:00Z"
+    },
+    {
+      "away": "Indiana Pacers",
+      "bookmakers": [
+        {
+          "away_american": 319,
+          "away_spread": 9.5,
+          "away_spread_american": -106,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": -405,
+          "home_spread": -9.5,
+          "home_spread_american": -114,
+          "market_updated_at_utc": null,
+          "over_american": -112,
+          "retrieved_at_utc": "2026-12-27T13:05:34Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 232.5,
+          "under_american": -108
+        }
+      ],
+      "game_id": "401910203",
+      "home": "Denver Nuggets",
+      "response_sha256": "81c6ad0a7ec5db7b6b7dfaf7ab20eff5dce95af74cdb52fd0678a7159d64a060",
+      "retrieved_at_utc": "2026-12-27T13:05:34Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910203/competitions/401910203/odds",
+      "tipoff_utc": "2026-12-28T01:00:00Z"
+    },
+    {
+      "away": "Minnesota Timberwolves",
+      "bookmakers": [
+        {
+          "away_american": -119,
+          "away_spread": -1.5,
+          "away_spread_american": -108,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": 100,
+          "home_spread": 1.5,
+          "home_spread_american": -111,
+          "market_updated_at_utc": null,
+          "over_american": -112,
+          "retrieved_at_utc": "2026-12-27T13:05:34Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 225.5,
+          "under_american": -108
+        }
+      ],
+      "game_id": "401910204",
+      "home": "Golden State Warriors",
+      "response_sha256": "9892acd5c1cc7fbc5cdcdc359bd69f20f68397cf30e68daee4f071037d8dc8e3",
+      "retrieved_at_utc": "2026-12-27T13:05:34Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910204/competitions/401910204/odds",
+      "tipoff_utc": "2026-12-28T01:30:00Z"
+    },
+    {
+      "away": "Philadelphia 76ers",
+      "bookmakers": [
+        {
+          "away_american": -348,
+          "away_spread": -8.5,
+          "away_spread_american": -110,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": 279,
+          "home_spread": 8.5,
+          "home_spread_american": -110,
+          "market_updated_at_utc": null,
+          "over_american": -105,
+          "retrieved_at_utc": "2026-12-27T13:05:34Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 220.5,
+          "under_american": -115
+        }
+      ],
+      "game_id": "401910205",
+      "home": "LA Clippers",
+      "response_sha256": "b9429174c56363e89f12c55c751423454d5f3e09b13a11c2093000da5dc400af",
+      "retrieved_at_utc": "2026-12-27T13:05:34Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910205/competitions/401910205/odds",
+      "tipoff_utc": "2026-12-28T02:00:00Z"
+    },
+    {
+      "away": "Memphis Grizzlies",
+      "bookmakers": [
+        {
+          "away_american": 111,
+          "away_spread": 2.5,
+          "away_spread_american": -111,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": -131,
+          "home_spread": -2.5,
+          "home_spread_american": -109,
+          "market_updated_at_utc": null,
+          "over_american": -110,
+          "retrieved_at_utc": "2026-12-27T13:05:34Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 221.5,
+          "under_american": -110
+        }
+      ],
+      "game_id": "401910206",
+      "home": "Los Angeles Lakers",
+      "response_sha256": "6922792e600ce7fea6c768f3be966fedd24ddffa433081132cf96d050b777faf",
+      "retrieved_at_utc": "2026-12-27T13:05:34Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910206/competitions/401910206/odds",
+      "tipoff_utc": "2026-12-28T02:00:00Z"
+    }
+  ],
+  "markets": [
+    "h2h",
+    "spreads",
+    "totals"
+  ],
+  "queried_at_utc": "2026-12-27T13:05:34Z",
+  "requested_games": 12,
+  "retrieved_at_utc": "2026-12-27T13:05:34Z",
+  "source": "ESPN public game odds",
+  "source_url": "https://www.espn.com/nba/scoreboard",
+  "status": "ok",
+  "timestamp_definition": "source retrieval only, not originating bookmaker update"
 }

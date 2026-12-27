@@ -1,6 +1,7 @@
 {
-  "snapshot_count": 1,
+  "snapshot_count": 2,
   "snapshots": [
-    "20261214T200000000000Z.json"
+    "20261214T200000000000Z.json",
+    "20261227T130534670871Z.json"
   ]
 }
