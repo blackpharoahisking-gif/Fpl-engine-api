@@ -1,0 +1,39 @@
+{
+  "away": "Milwaukee Bucks",
+  "away_id": "15",
+  "away_score": 92,
+  "fetched_at_utc": "2026-12-28T07:05:59.947638Z",
+  "game_id": "401910199",
+  "home": "Orlando Magic",
+  "home_id": "19",
+  "home_score": 113,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "88be91155ad4fae3d4f0a32004c7f784b0af858bd2303ed1eff66e86742c5163",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910199",
+  "team_stats": {
+    "15": {
+      "drb": 26,
+      "fga": 80,
+      "fgm": 31,
+      "fta": 26,
+      "ftm": 20,
+      "orb": 11,
+      "tov": 15,
+      "tpa": 36,
+      "tpm": 10
+    },
+    "19": {
+      "drb": 29,
+      "fga": 81,
+      "fgm": 40,
+      "fta": 21,
+      "ftm": 19,
+      "orb": 12,
+      "tov": 14,
+      "tpa": 42,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-12-27T23:00:00Z",
+  "verified": true
+}

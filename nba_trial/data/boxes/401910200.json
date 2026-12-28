@@ -1,0 +1,39 @@
+{
+  "away": "Utah Jazz",
+  "away_id": "26",
+  "away_score": 122,
+  "fetched_at_utc": "2026-12-28T07:06:00.003936Z",
+  "game_id": "401910200",
+  "home": "Sacramento Kings",
+  "home_id": "23",
+  "home_score": 117,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "3f155b48e82acf7378d1e8cd5d205c2bf413f18c3e3661b09a34eb24d20c99f5",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910200",
+  "team_stats": {
+    "23": {
+      "drb": 31,
+      "fga": 85,
+      "fgm": 40,
+      "fta": 29,
+      "ftm": 26,
+      "orb": 12,
+      "tov": 11,
+      "tpa": 29,
+      "tpm": 11
+    },
+    "26": {
+      "drb": 25,
+      "fga": 91,
+      "fgm": 46,
+      "fta": 19,
+      "ftm": 16,
+      "orb": 11,
+      "tov": 10,
+      "tpa": 39,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-12-27T23:00:00Z",
+  "verified": true
+}

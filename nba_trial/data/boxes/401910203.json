@@ -1,0 +1,39 @@
+{
+  "away": "Indiana Pacers",
+  "away_id": "11",
+  "away_score": 102,
+  "fetched_at_utc": "2026-12-28T07:06:00.257229Z",
+  "game_id": "401910203",
+  "home": "Denver Nuggets",
+  "home_id": "7",
+  "home_score": 125,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "7e6cc3eeddaf18ea0c8acc3533f810249dc6c22e1d11d4a489ffb3be528b6b78",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910203",
+  "team_stats": {
+    "11": {
+      "drb": 34,
+      "fga": 79,
+      "fgm": 39,
+      "fta": 18,
+      "ftm": 11,
+      "orb": 9,
+      "tov": 19,
+      "tpa": 32,
+      "tpm": 13
+    },
+    "7": {
+      "drb": 35,
+      "fga": 93,
+      "fgm": 45,
+      "fta": 27,
+      "ftm": 25,
+      "orb": 12,
+      "tov": 9,
+      "tpa": 32,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-12-28T01:00:00Z",
+  "verified": true
+}

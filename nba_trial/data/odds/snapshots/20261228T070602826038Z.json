@@ -1,0 +1,74 @@
+{
+  "evidence_class": "source_observed_pretip_only",
+  "failed_games": [],
+  "games": [
+    {
+      "away": "New Orleans Pelicans",
+      "bookmakers": [
+        {
+          "away_american": 160,
+          "away_spread": 4.5,
+          "away_spread_american": -104,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": -191,
+          "home_spread": -4.5,
+          "home_spread_american": -116,
+          "market_updated_at_utc": null,
+          "over_american": -111,
+          "retrieved_at_utc": "2026-12-28T07:06:02Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 223.5,
+          "under_american": -109
+        }
+      ],
+      "game_id": "401910207",
+      "home": "Toronto Raptors",
+      "response_sha256": "09e0f61e9ff99620eccafd3bcc8d953411f7eb7303f34093958e26fc875c719d",
+      "retrieved_at_utc": "2026-12-28T07:06:02Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910207/competitions/401910207/odds",
+      "tipoff_utc": "2026-12-29T00:30:00Z"
+    },
+    {
+      "away": "Cleveland Cavaliers",
+      "bookmakers": [
+        {
+          "away_american": 326,
+          "away_spread": 10.5,
+          "away_spread_american": -115,
+          "bookmaker": "DraftKings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": -416,
+          "home_spread": -10.5,
+          "home_spread_american": -105,
+          "market_updated_at_utc": null,
+          "over_american": -111,
+          "retrieved_at_utc": "2026-12-28T07:06:02Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 222.5,
+          "under_american": -109
+        }
+      ],
+      "game_id": "401910208",
+      "home": "Boston Celtics",
+      "response_sha256": "45d0810b3433a22b1a200e1d9653d1f443d59f14c20882f82836fe080843b401",
+      "retrieved_at_utc": "2026-12-28T07:06:02Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910208/competitions/401910208/odds",
+      "tipoff_utc": "2026-12-29T01:00:00Z"
+    }
+  ],
+  "markets": [
+    "h2h",
+    "spreads",
+    "totals"
+  ],
+  "queried_at_utc": "2026-12-28T07:06:02Z",
+  "requested_games": 2,
+  "retrieved_at_utc": "2026-12-28T07:06:02Z",
+  "source": "ESPN public game odds",
+  "source_url": "https://www.espn.com/nba/scoreboard",
+  "status": "ok",
+  "timestamp_definition": "source retrieval only, not originating bookmaker update"
+}

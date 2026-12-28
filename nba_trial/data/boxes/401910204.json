@@ -1,0 +1,39 @@
+{
+  "away": "Minnesota Timberwolves",
+  "away_id": "16",
+  "away_score": 104,
+  "fetched_at_utc": "2026-12-28T07:06:00.341926Z",
+  "game_id": "401910204",
+  "home": "Golden State Warriors",
+  "home_id": "9",
+  "home_score": 105,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "070534e5625c7c5fa5ca89308c4f6e3fe83cb2b701e0d6a908e746a0d6d996e5",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910204",
+  "team_stats": {
+    "16": {
+      "drb": 42,
+      "fga": 87,
+      "fgm": 41,
+      "fta": 19,
+      "ftm": 12,
+      "orb": 10,
+      "tov": 19,
+      "tpa": 32,
+      "tpm": 10
+    },
+    "9": {
+      "drb": 34,
+      "fga": 96,
+      "fgm": 35,
+      "fta": 20,
+      "ftm": 18,
+      "orb": 16,
+      "tov": 11,
+      "tpa": 49,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-12-28T01:30:00Z",
+  "verified": true
+}
