@@ -1,0 +1,39 @@
+{
+  "away": "Minnesota Timberwolves",
+  "away_id": "16",
+  "away_score": 113,
+  "fetched_at_utc": "2026-12-29T09:24:31.201326Z",
+  "game_id": "401910210",
+  "home": "Denver Nuggets",
+  "home_id": "7",
+  "home_score": 101,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "47a86eb21ba0dad53caf21bc1ba3ec16c5595edd95ed7280b6f39978ea6056dc",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910210",
+  "team_stats": {
+    "16": {
+      "drb": 43,
+      "fga": 90,
+      "fgm": 44,
+      "fta": 18,
+      "ftm": 14,
+      "orb": 13,
+      "tov": 21,
+      "tpa": 35,
+      "tpm": 11
+    },
+    "7": {
+      "drb": 25,
+      "fga": 95,
+      "fgm": 37,
+      "fta": 18,
+      "ftm": 14,
+      "orb": 12,
+      "tov": 13,
+      "tpa": 35,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-29T03:30:00Z",
+  "verified": true
+}

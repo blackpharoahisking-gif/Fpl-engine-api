@@ -1,0 +1,39 @@
+{
+  "away": "Cleveland Cavaliers",
+  "away_id": "5",
+  "away_score": 120,
+  "fetched_at_utc": "2026-12-29T09:24:31.007363Z",
+  "game_id": "401910208",
+  "home": "Boston Celtics",
+  "home_id": "2",
+  "home_score": 134,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "d603fbf959a24d538789b015ff29166dd55f4749c214a9f1f7d652b5334deacc",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910208",
+  "team_stats": {
+    "2": {
+      "drb": 27,
+      "fga": 94,
+      "fgm": 47,
+      "fta": 29,
+      "ftm": 19,
+      "orb": 15,
+      "tov": 12,
+      "tpa": 51,
+      "tpm": 21
+    },
+    "5": {
+      "drb": 28,
+      "fga": 84,
+      "fgm": 39,
+      "fta": 33,
+      "ftm": 26,
+      "orb": 11,
+      "tov": 12,
+      "tpa": 45,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-12-29T01:00:00Z",
+  "verified": true
+}

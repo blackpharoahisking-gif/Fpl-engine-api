@@ -1,0 +1,39 @@
+{
+  "away": "New Orleans Pelicans",
+  "away_id": "3",
+  "away_score": 95,
+  "fetched_at_utc": "2026-12-29T09:24:30.827542Z",
+  "game_id": "401910207",
+  "home": "Toronto Raptors",
+  "home_id": "28",
+  "home_score": 108,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "f0758d4ab1628fee5cf43f1dfbeb71926d0990eec39253939a99039c62ae96d0",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910207",
+  "team_stats": {
+    "28": {
+      "drb": 32,
+      "fga": 90,
+      "fgm": 42,
+      "fta": 25,
+      "ftm": 14,
+      "orb": 15,
+      "tov": 16,
+      "tpa": 36,
+      "tpm": 10
+    },
+    "3": {
+      "drb": 29,
+      "fga": 75,
+      "fgm": 35,
+      "fta": 21,
+      "ftm": 16,
+      "orb": 9,
+      "tov": 21,
+      "tpa": 23,
+      "tpm": 9
+    }
+  },
+  "tipoff_utc": "2026-12-29T00:30:00Z",
+  "verified": true
+}
