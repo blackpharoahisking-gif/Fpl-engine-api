@@ -1,6 +1,6 @@
 {
   "count_boxes": 482,
-  "count_forecasts": 116,
+  "count_forecasts": 117,
   "games": [
     {
       "away": "San Antonio Spurs",
@@ -1933,6 +1933,18 @@
         "v3_shot": 0.28320628958059985
       },
       "tipoff_utc": "2026-12-30T03:00:00Z"
+    },
+    {
+      "away": "Houston Rockets",
+      "captured_at_utc": "2026-12-29T11:19:38.609250Z",
+      "game_id": "401910219",
+      "home": "Los Angeles Lakers",
+      "probability_home": {
+        "v2": 0.39895680555644686,
+        "v3_recency": 0.37027108345142595,
+        "v3_shot": 0.39163303157738255
+      },
+      "tipoff_utc": "2026-12-30T03:30:00Z"
     }
   ],
   "metrics": {
@@ -2298,8 +2310,8 @@
     "target": 300
   },
   "missing_boxes": [],
-  "published_at_utc": "2026-12-29T09:24:32.952619+00:00",
-  "run_at_utc": "2026-12-29T09:24:28.310895Z",
+  "published_at_utc": "2026-12-29T11:19:39.944013+00:00",
+  "run_at_utc": "2026-12-29T11:19:37.199005Z",
   "status": "ok",
   "warnings": []
 }
