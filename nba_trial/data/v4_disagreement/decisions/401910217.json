@@ -1,0 +1,49 @@
+{
+  "away": "Brooklyn Nets",
+  "decided_at_utc": "2026-12-29T11:19:42.058044Z",
+  "forecast_evidence": {
+    "commit": "22c3f6e118693a6a9095e263c46635391eb6226a",
+    "committed_at_utc": "2026-12-29T09:24:33Z"
+  },
+  "forecast_sha256": "115cb267c11939546baefbbc57efe4ebf3e5f8e50b1d2cbcf324a30827800271",
+  "game_id": "401910217",
+  "handicap": 6.5,
+  "home": "Portland Trail Blazers",
+  "home_margin_disagreement": -4.611857902444421,
+  "market_home_margin": 6.5,
+  "market_home_no_vig_probability": 0.6863438957696638,
+  "model_home_margin": 1.8881420975555787,
+  "model_home_probability": 0.5938029698840269,
+  "negative_shadow": false,
+  "observed_at_utc": "2026-12-29T11:19:40Z",
+  "price_american": -110,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": 206,
+    "away_spread": 6.5,
+    "away_spread_american": -110,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": -251,
+    "home_spread": -6.5,
+    "home_spread_american": -110,
+    "market_updated_at_utc": null,
+    "over_american": -112,
+    "retrieved_at_utc": "2026-12-29T11:19:40Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 221.5,
+    "under_american": -108
+  },
+  "reason": "positive handicap",
+  "side": "away",
+  "snapshot_evidence": {
+    "commit": "981dfc66ce7e86a650babbf3f22a8756b0c17516",
+    "committed_at_utc": "2026-12-29T11:19:40Z"
+  },
+  "snapshot_file": "20261229T111940332639Z.json",
+  "snapshot_sha256": "85a1e2ad90e9e1405fb767d6880d464a8fce4690c6080c3b59f4633cdd3ed52b",
+  "tipoff_utc": "2026-12-30T03:00:00Z"
+}

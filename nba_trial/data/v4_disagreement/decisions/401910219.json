@@ -1,0 +1,49 @@
+{
+  "away": "Houston Rockets",
+  "decided_at_utc": "2026-12-29T11:19:42.080480Z",
+  "forecast_evidence": {
+    "commit": "981dfc66ce7e86a650babbf3f22a8756b0c17516",
+    "committed_at_utc": "2026-12-29T11:19:40Z"
+  },
+  "forecast_sha256": "bce6b58d2d3ca575e3d179342e15d02ee75cfa290296bf15b2a0f4b67e4593d6",
+  "game_id": "401910219",
+  "handicap": 3.5,
+  "home": "Los Angeles Lakers",
+  "home_margin_disagreement": 0.8592806795087662,
+  "market_home_margin": -3.5,
+  "market_home_no_vig_probability": 0.4286110918303602,
+  "model_home_margin": -2.640719320491234,
+  "model_home_probability": 0.37027108345142595,
+  "negative_shadow": false,
+  "observed_at_utc": "2026-12-29T11:19:40Z",
+  "price_american": -118,
+  "primary": false,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": -147,
+    "away_spread": -3.5,
+    "away_spread_american": -103,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": 124,
+    "home_spread": 3.5,
+    "home_spread_american": -118,
+    "market_updated_at_utc": null,
+    "over_american": -115,
+    "retrieved_at_utc": "2026-12-29T11:19:40Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 225.5,
+    "under_american": -105
+  },
+  "reason": "below disagreement threshold",
+  "side": "home",
+  "snapshot_evidence": {
+    "commit": "981dfc66ce7e86a650babbf3f22a8756b0c17516",
+    "committed_at_utc": "2026-12-29T11:19:40Z"
+  },
+  "snapshot_file": "20261229T111940332639Z.json",
+  "snapshot_sha256": "85a1e2ad90e9e1405fb767d6880d464a8fce4690c6080c3b59f4633cdd3ed52b",
+  "tipoff_utc": "2026-12-30T03:30:00Z"
+}

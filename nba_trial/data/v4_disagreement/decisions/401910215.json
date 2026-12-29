@@ -1,0 +1,49 @@
+{
+  "away": "San Antonio Spurs",
+  "decided_at_utc": "2026-12-29T11:19:42.033510Z",
+  "forecast_evidence": {
+    "commit": "22c3f6e118693a6a9095e263c46635391eb6226a",
+    "committed_at_utc": "2026-12-29T09:24:33Z"
+  },
+  "forecast_sha256": "d9438e1f5838fe34db169a148dbaf9ea754a850a38617639fc3432deaa830f4b",
+  "game_id": "401910215",
+  "handicap": 4.5,
+  "home": "Memphis Grizzlies",
+  "home_margin_disagreement": 2.275527222982406,
+  "market_home_margin": -4.5,
+  "market_home_no_vig_probability": 0.37798126064735943,
+  "model_home_margin": -2.224472777017594,
+  "model_home_probability": 0.38999196055549096,
+  "negative_shadow": false,
+  "observed_at_utc": "2026-12-29T11:19:40Z",
+  "price_american": -112,
+  "primary": false,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": -184,
+    "away_spread": -4.5,
+    "away_spread_american": -108,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": 154,
+    "home_spread": 4.5,
+    "home_spread_american": -112,
+    "market_updated_at_utc": null,
+    "over_american": -108,
+    "retrieved_at_utc": "2026-12-29T11:19:40Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 217.5,
+    "under_american": -112
+  },
+  "reason": "below disagreement threshold",
+  "side": "home",
+  "snapshot_evidence": {
+    "commit": "981dfc66ce7e86a650babbf3f22a8756b0c17516",
+    "committed_at_utc": "2026-12-29T11:19:40Z"
+  },
+  "snapshot_file": "20261229T111940332639Z.json",
+  "snapshot_sha256": "85a1e2ad90e9e1405fb767d6880d464a8fce4690c6080c3b59f4633cdd3ed52b",
+  "tipoff_utc": "2026-12-30T01:00:00Z"
+}
