@@ -1,0 +1,24 @@
+{
+  "id": "v4-disagreement-paper-v1",
+  "purpose": "Prospective paper validation of whether positive handicaps with model–market margin disagreement outperform straight model winner picks at the same observed bookmaker prices.",
+  "source": "ESPN public game odds / DraftKings (espn:100)",
+  "model": "frozen V3 Recency home-win probability",
+  "margin_formula": "4.9726 * ln(p_home/(1-p_home))",
+  "margin_coefficient": 4.9726,
+  "minimum_disagreement_points": 3,
+  "minimum_decimal_price": 1.6,
+  "minimum_decision_lead_minutes": 10,
+  "maximum_observation_age_minutes": 90,
+  "selection": "Once per game, use first available qualifying committed post-activation snapshot. Lock either an eligible selection or no selection; never revise. Sign of projected home margin + signed home handicap determines side. Primary requires selected handicap >0. Negative-handicap qualifying cases are shadow only.",
+  "primary_target_settled": 100,
+  "checkpoints": [
+    25,
+    50,
+    100
+  ],
+  "max_original_trial_games": 300,
+  "settlement": "One hypothetical unit per qualifying selection; win +decimal-1, loss -1, push 0. No real bets. Compare matched same-team moneyline, Recency winner moneyline and observed market favorite moneyline. Use only verified final outcomes in frozen 300-game sample.",
+  "activation": "First-parent Git introduction commit timestamp of this exact protocol file. Neither preceding observations nor retrospective selections qualify.",
+  "uncertainty": "95% slate-cluster bootstrap intervals after at least 20 settled primary selections and 10 distinct local game dates. No threshold tuning before checkpoint 100. If frozen trial ends earlier, report incomplete.",
+  "limitations": "Single named bookmaker source-observed pretip prices; originating quote timestamp, actual local executable odds, and true closing line unavailable. Historical pre-launch analysis is exploratory only. Strict two-book consensus and frozen trial independent."
+}

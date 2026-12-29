@@ -14,6 +14,7 @@ on:
       - 'nba_trial/dashboard/index.html'
       - 'nba_trial/dashboard/odds_feed.py'
       - 'nba_trial/dashboard/espn_odds_feed.py'
+      - 'nba_trial/research/**'
 permissions:
   contents: write
 concurrency:
@@ -67,4 +68,23 @@ jobs:
             sleep 2
           done
           echo "Unable to publish verified NBA evidence after retries"
+          exit 1
+      - name: Lock and score separate V4 paper experiment against committed odds
+        run: python -m nba_trial.research.v4_disagreement
+      - name: Publish independent V4 paper ledger
+        run: |
+          set -euo pipefail
+          git add nba_trial/data/v4_disagreement
+          if git diff --cached --quiet; then
+            exit 0
+          fi
+          git commit -m "nba-v4: archive paper strategy decisions and results [skip ci]"
+          for attempt in 1 2 3 4; do
+            git fetch origin main
+            git -c rebase.autoStash=false rebase -X ours origin/main
+            if git push origin HEAD:main; then
+              exit 0
+            fi
+            sleep 2
+          done
           exit 1
