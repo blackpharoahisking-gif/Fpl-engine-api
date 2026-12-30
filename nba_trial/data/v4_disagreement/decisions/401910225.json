@@ -1,0 +1,49 @@
+{
+  "away": "Houston Rockets",
+  "decided_at_utc": "2026-12-30T11:18:05.386253Z",
+  "forecast_evidence": {
+    "commit": "51937b1b745a58058f17fe141c1aeefb1bedd4cc",
+    "committed_at_utc": "2026-12-30T11:18:03Z"
+  },
+  "forecast_sha256": "789d07020f90f3da12d3ee1988545a403528e42bb83cc77bd4f7735da3185ac7",
+  "game_id": "401910225",
+  "handicap": 7.5,
+  "home": "Golden State Warriors",
+  "home_margin_disagreement": 2.556115811978767,
+  "market_home_margin": -7.5,
+  "market_home_no_vig_probability": 0.2791623736459581,
+  "model_home_margin": -4.943884188021233,
+  "model_home_probability": 0.2700783314441125,
+  "negative_shadow": false,
+  "observed_at_utc": "2026-12-30T11:18:03Z",
+  "price_american": -117,
+  "primary": false,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": -301,
+    "away_spread": -7.5,
+    "away_spread_american": -103,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": 244,
+    "home_spread": 7.5,
+    "home_spread_american": -117,
+    "market_updated_at_utc": null,
+    "over_american": -105,
+    "retrieved_at_utc": "2026-12-30T11:18:03Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 220.5,
+    "under_american": -115
+  },
+  "reason": "below disagreement threshold",
+  "side": "home",
+  "snapshot_evidence": {
+    "commit": "51937b1b745a58058f17fe141c1aeefb1bedd4cc",
+    "committed_at_utc": "2026-12-30T11:18:03Z"
+  },
+  "snapshot_file": "20261230T111803347108Z.json",
+  "snapshot_sha256": "0b8b49f634f22c85b92561a025371e951d6e02efba7c6bec4417136d213b7cfd",
+  "tipoff_utc": "2026-12-31T03:00:00Z"
+}

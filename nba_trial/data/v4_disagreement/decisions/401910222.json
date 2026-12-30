@@ -1,0 +1,49 @@
+{
+  "away": "Boston Celtics",
+  "decided_at_utc": "2026-12-30T11:18:05.361806Z",
+  "forecast_evidence": {
+    "commit": "51937b1b745a58058f17fe141c1aeefb1bedd4cc",
+    "committed_at_utc": "2026-12-30T11:18:03Z"
+  },
+  "forecast_sha256": "abc91c60bdf2a378d97030e265de956e9e191cfe83e9ac6be254a58421b9f0bd",
+  "game_id": "401910222",
+  "handicap": 11.5,
+  "home": "Chicago Bulls",
+  "home_margin_disagreement": 6.087125683740661,
+  "market_home_margin": -11.5,
+  "market_home_no_vig_probability": 0.1833384642448764,
+  "model_home_margin": -5.412874316259339,
+  "model_home_probability": 0.25189329376548253,
+  "negative_shadow": false,
+  "observed_at_utc": "2026-12-30T11:18:03Z",
+  "price_american": -106,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": -567,
+    "away_spread": -11.5,
+    "away_spread_american": -114,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": 424,
+    "home_spread": 11.5,
+    "home_spread_american": -106,
+    "market_updated_at_utc": null,
+    "over_american": -110,
+    "retrieved_at_utc": "2026-12-30T11:18:03Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 224.5,
+    "under_american": -110
+  },
+  "reason": "positive handicap",
+  "side": "home",
+  "snapshot_evidence": {
+    "commit": "51937b1b745a58058f17fe141c1aeefb1bedd4cc",
+    "committed_at_utc": "2026-12-30T11:18:03Z"
+  },
+  "snapshot_file": "20261230T111803347108Z.json",
+  "snapshot_sha256": "0b8b49f634f22c85b92561a025371e951d6e02efba7c6bec4417136d213b7cfd",
+  "tipoff_utc": "2026-12-31T01:00:00Z"
+}

@@ -1,0 +1,49 @@
+{
+  "away": "New York Knicks",
+  "decided_at_utc": "2026-12-30T11:18:05.378115Z",
+  "forecast_evidence": {
+    "commit": "51937b1b745a58058f17fe141c1aeefb1bedd4cc",
+    "committed_at_utc": "2026-12-30T11:18:03Z"
+  },
+  "forecast_sha256": "4537267e6c7ede7fdd4b5e6c4129e9ddd7ba86c726f1d2dc948fb506715ac37e",
+  "game_id": "401910224",
+  "handicap": 5.5,
+  "home": "Utah Jazz",
+  "home_margin_disagreement": 3.3962174261738007,
+  "market_home_margin": -5.5,
+  "market_home_no_vig_probability": 0.3420481888710252,
+  "model_home_margin": -2.1037825738261993,
+  "model_home_probability": 0.39578117252608447,
+  "negative_shadow": false,
+  "observed_at_utc": "2026-12-30T11:18:03Z",
+  "price_american": -108,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": -217,
+    "away_spread": -5.5,
+    "away_spread_american": -112,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": 181,
+    "home_spread": 5.5,
+    "home_spread_american": -108,
+    "market_updated_at_utc": null,
+    "over_american": -110,
+    "retrieved_at_utc": "2026-12-30T11:18:03Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 226.5,
+    "under_american": -110
+  },
+  "reason": "positive handicap",
+  "side": "home",
+  "snapshot_evidence": {
+    "commit": "51937b1b745a58058f17fe141c1aeefb1bedd4cc",
+    "committed_at_utc": "2026-12-30T11:18:03Z"
+  },
+  "snapshot_file": "20261230T111803347108Z.json",
+  "snapshot_sha256": "0b8b49f634f22c85b92561a025371e951d6e02efba7c6bec4417136d213b7cfd",
+  "tipoff_utc": "2026-12-31T02:00:00Z"
+}

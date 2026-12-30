@@ -1,0 +1,49 @@
+{
+  "away": "New Orleans Pelicans",
+  "decided_at_utc": "2026-12-30T11:18:05.338837Z",
+  "forecast_evidence": {
+    "commit": "51937b1b745a58058f17fe141c1aeefb1bedd4cc",
+    "committed_at_utc": "2026-12-30T11:18:03Z"
+  },
+  "forecast_sha256": "3fee9c7357228a412c409e25e9db4bea5b080efcd357daa39bcfb8567c66d386",
+  "game_id": "401910220",
+  "handicap": 8.5,
+  "home": "Detroit Pistons",
+  "home_margin_disagreement": -4.811535649882211,
+  "market_home_margin": 8.5,
+  "market_home_no_vig_probability": 0.7567714116037079,
+  "model_home_margin": 3.688464350117789,
+  "model_home_probability": 0.6773800976828288,
+  "negative_shadow": false,
+  "observed_at_utc": "2026-12-30T11:18:03Z",
+  "price_american": -104,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": 295,
+    "away_spread": 8.5,
+    "away_spread_american": -104,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": -371,
+    "home_spread": -8.5,
+    "home_spread_american": -117,
+    "market_updated_at_utc": null,
+    "over_american": -106,
+    "retrieved_at_utc": "2026-12-30T11:18:03Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 220.5,
+    "under_american": -114
+  },
+  "reason": "positive handicap",
+  "side": "away",
+  "snapshot_evidence": {
+    "commit": "51937b1b745a58058f17fe141c1aeefb1bedd4cc",
+    "committed_at_utc": "2026-12-30T11:18:03Z"
+  },
+  "snapshot_file": "20261230T111803347108Z.json",
+  "snapshot_sha256": "0b8b49f634f22c85b92561a025371e951d6e02efba7c6bec4417136d213b7cfd",
+  "tipoff_utc": "2026-12-31T00:00:00Z"
+}
