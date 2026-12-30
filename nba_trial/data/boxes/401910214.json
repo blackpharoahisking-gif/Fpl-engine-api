@@ -1,0 +1,39 @@
+{
+  "away": "Miami Heat",
+  "away_id": "14",
+  "away_score": 99,
+  "fetched_at_utc": "2026-12-30T11:18:01.573398Z",
+  "game_id": "401910214",
+  "home": "Dallas Mavericks",
+  "home_id": "6",
+  "home_score": 115,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "dfc4fcea92b3e3cab590afb0aee39fda79d6ea9c31329dd22442081a63257bc5",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910214",
+  "team_stats": {
+    "14": {
+      "drb": 25,
+      "fga": 74,
+      "fgm": 34,
+      "fta": 22,
+      "ftm": 14,
+      "orb": 10,
+      "tov": 21,
+      "tpa": 37,
+      "tpm": 17
+    },
+    "6": {
+      "drb": 31,
+      "fga": 81,
+      "fgm": 39,
+      "fta": 27,
+      "ftm": 21,
+      "orb": 12,
+      "tov": 15,
+      "tpa": 30,
+      "tpm": 16
+    }
+  },
+  "tipoff_utc": "2026-12-30T01:00:00Z",
+  "verified": true
+}
