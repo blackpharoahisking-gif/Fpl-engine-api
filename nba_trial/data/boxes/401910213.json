@@ -1,0 +1,39 @@
+{
+  "away": "LA Clippers",
+  "away_id": "12",
+  "away_score": 118,
+  "fetched_at_utc": "2026-12-30T03:27:13.627962Z",
+  "game_id": "401910213",
+  "home": "Indiana Pacers",
+  "home_id": "11",
+  "home_score": 120,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "25453e83087e47189dbba54d02fd86bd17baad84ec775d0bc4098edc80291ed5",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910213",
+  "team_stats": {
+    "11": {
+      "drb": 29,
+      "fga": 89,
+      "fgm": 45,
+      "fta": 20,
+      "ftm": 16,
+      "orb": 8,
+      "tov": 7,
+      "tpa": 30,
+      "tpm": 14
+    },
+    "12": {
+      "drb": 34,
+      "fga": 89,
+      "fgm": 42,
+      "fta": 22,
+      "ftm": 20,
+      "orb": 12,
+      "tov": 12,
+      "tpa": 40,
+      "tpm": 14
+    }
+  },
+  "tipoff_utc": "2026-12-30T00:00:00Z",
+  "verified": true
+}

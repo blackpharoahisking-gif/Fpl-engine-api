@@ -1,0 +1,39 @@
+{
+  "away": "San Antonio Spurs",
+  "away_id": "24",
+  "away_score": 123,
+  "fetched_at_utc": "2026-12-30T03:27:13.733541Z",
+  "game_id": "401910215",
+  "home": "Memphis Grizzlies",
+  "home_id": "29",
+  "home_score": 104,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "5adb991255681542b73b0b8ceeda7e13311c7d86f5e30c39ae8ee9084c3aac9d",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910215",
+  "team_stats": {
+    "24": {
+      "drb": 38,
+      "fga": 87,
+      "fgm": 43,
+      "fta": 23,
+      "ftm": 21,
+      "orb": 10,
+      "tov": 9,
+      "tpa": 39,
+      "tpm": 16
+    },
+    "29": {
+      "drb": 26,
+      "fga": 94,
+      "fgm": 33,
+      "fta": 35,
+      "ftm": 28,
+      "orb": 21,
+      "tov": 4,
+      "tpa": 35,
+      "tpm": 10
+    }
+  },
+  "tipoff_utc": "2026-12-30T01:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Orlando Magic",
+  "away_id": "19",
+  "away_score": 79,
+  "fetched_at_utc": "2026-12-30T03:27:13.490990Z",
+  "game_id": "401910212",
+  "home": "Charlotte Hornets",
+  "home_id": "30",
+  "home_score": 102,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "07190bf93820a016ff2c8871a164f812b9d137851242affc80f4ad13b534e47c",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910212",
+  "team_stats": {
+    "19": {
+      "drb": 26,
+      "fga": 82,
+      "fgm": 30,
+      "fta": 25,
+      "ftm": 15,
+      "orb": 14,
+      "tov": 12,
+      "tpa": 32,
+      "tpm": 4
+    },
+    "30": {
+      "drb": 38,
+      "fga": 78,
+      "fgm": 39,
+      "fta": 15,
+      "ftm": 11,
+      "orb": 8,
+      "tov": 14,
+      "tpa": 33,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-30T00:00:00Z",
+  "verified": true
+}
