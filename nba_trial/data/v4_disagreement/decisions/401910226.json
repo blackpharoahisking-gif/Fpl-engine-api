@@ -1,0 +1,49 @@
+{
+  "away": "San Antonio Spurs",
+  "decided_at_utc": "2026-12-31T00:05:22.091813Z",
+  "forecast_evidence": {
+    "commit": "766ac89cbae593d95df6d08fa0a3bc66fe641f7b",
+    "committed_at_utc": "2026-12-31T00:05:19Z"
+  },
+  "forecast_sha256": "6723da37f2eace360daae61a577324cd5446e5ac67e8b265a7bfa81f91f35d01",
+  "game_id": "401910226",
+  "handicap": 9.5,
+  "home": "Charlotte Hornets",
+  "home_margin_disagreement": 4.960177800375755,
+  "market_home_margin": -9.5,
+  "market_home_no_vig_probability": 0.24692411483304624,
+  "model_home_margin": -4.539822199624245,
+  "model_home_probability": 0.2863929786130397,
+  "negative_shadow": false,
+  "observed_at_utc": "2026-12-31T00:05:19Z",
+  "price_american": -117,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": -363,
+    "away_spread": -9.5,
+    "away_spread_american": -104,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": 289,
+    "home_spread": 9.5,
+    "home_spread_american": -117,
+    "market_updated_at_utc": null,
+    "over_american": -110,
+    "retrieved_at_utc": "2026-12-31T00:05:19Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 209.5,
+    "under_american": -110
+  },
+  "reason": "positive handicap",
+  "side": "home",
+  "snapshot_evidence": {
+    "commit": "766ac89cbae593d95df6d08fa0a3bc66fe641f7b",
+    "committed_at_utc": "2026-12-31T00:05:19Z"
+  },
+  "snapshot_file": "20261231T000519674277Z.json",
+  "snapshot_sha256": "b9e76c614962c3e2f6fa4635c5af7c14f51f06ffbc394ee54fa912dbe6e186b1",
+  "tipoff_utc": "2026-12-31T18:00:00Z"
+}
