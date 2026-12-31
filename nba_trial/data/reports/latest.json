@@ -377,10 +377,10 @@
     "target": 300
   },
   "missing_boxes": [],
-  "new_boxes": 6,
-  "new_forecasts": 5,
-  "new_outcomes": 6,
-  "run_at_utc": "2026-12-31T06:58:02.636929Z",
+  "new_boxes": 0,
+  "new_forecasts": 3,
+  "new_outcomes": 0,
+  "run_at_utc": "2026-12-31T15:13:24.642594Z",
   "status": "ok",
   "warnings": []
 }
