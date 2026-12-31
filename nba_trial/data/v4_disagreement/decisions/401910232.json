@@ -1,0 +1,49 @@
+{
+  "away": "Los Angeles Lakers",
+  "decided_at_utc": "2026-12-31T15:13:31.971548Z",
+  "forecast_evidence": {
+    "commit": "b3a66c0e97792fb7d6a417ddc1cffa61f8c133d6",
+    "committed_at_utc": "2026-12-31T15:13:29Z"
+  },
+  "forecast_sha256": "e85b993aa2e1ff3fcb885815b90d1c5597ef07a8808432d1fd1fb81f9955a610",
+  "game_id": "401910232",
+  "handicap": 12.5,
+  "home": "New Orleans Pelicans",
+  "home_margin_disagreement": 7.326256274201449,
+  "market_home_margin": -12.5,
+  "market_home_no_vig_probability": 0.16588815645872443,
+  "model_home_margin": -5.173743725798551,
+  "model_home_probability": 0.2610630956915857,
+  "negative_shadow": false,
+  "observed_at_utc": "2026-12-31T15:13:29Z",
+  "price_american": -114,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": -660,
+    "away_spread": -12.5,
+    "away_spread_american": -106,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": 479,
+    "home_spread": 12.5,
+    "home_spread_american": -114,
+    "market_updated_at_utc": null,
+    "over_american": -113,
+    "retrieved_at_utc": "2026-12-31T15:13:29Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 226.5,
+    "under_american": -107
+  },
+  "reason": "positive handicap",
+  "side": "home",
+  "snapshot_evidence": {
+    "commit": "b3a66c0e97792fb7d6a417ddc1cffa61f8c133d6",
+    "committed_at_utc": "2026-12-31T15:13:29Z"
+  },
+  "snapshot_file": "20261231T151329345411Z.json",
+  "snapshot_sha256": "fc9e76724845c989c457dc7e6e822e20af1d99f23497082510ec1ae070782820",
+  "tipoff_utc": "2027-01-01T01:00:00Z"
+}

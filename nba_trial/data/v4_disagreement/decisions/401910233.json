@@ -1,0 +1,49 @@
+{
+  "away": "Miami Heat",
+  "decided_at_utc": "2026-12-31T15:13:31.993945Z",
+  "forecast_evidence": {
+    "commit": "b3a66c0e97792fb7d6a417ddc1cffa61f8c133d6",
+    "committed_at_utc": "2026-12-31T15:13:29Z"
+  },
+  "forecast_sha256": "ad40c6df6595163ce510e336c36dbbd2318a60647ea3da6c9957a2fb8afb140d",
+  "game_id": "401910233",
+  "handicap": 2.5,
+  "home": "Oklahoma City Thunder",
+  "home_margin_disagreement": -0.2115329180663883,
+  "market_home_margin": 2.5,
+  "market_home_no_vig_probability": 0.5494975164606677,
+  "model_home_margin": 2.2884670819336117,
+  "model_home_probability": 0.6130652729941621,
+  "negative_shadow": false,
+  "observed_at_utc": "2026-12-31T15:13:29Z",
+  "price_american": -112,
+  "primary": false,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": 113,
+    "away_spread": 2.5,
+    "away_spread_american": -112,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": -134,
+    "home_spread": -2.5,
+    "home_spread_american": -108,
+    "market_updated_at_utc": null,
+    "over_american": -108,
+    "retrieved_at_utc": "2026-12-31T15:13:29Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 228.5,
+    "under_american": -112
+  },
+  "reason": "below disagreement threshold",
+  "side": "away",
+  "snapshot_evidence": {
+    "commit": "b3a66c0e97792fb7d6a417ddc1cffa61f8c133d6",
+    "committed_at_utc": "2026-12-31T15:13:29Z"
+  },
+  "snapshot_file": "20261231T151329345411Z.json",
+  "snapshot_sha256": "fc9e76724845c989c457dc7e6e822e20af1d99f23497082510ec1ae070782820",
+  "tipoff_utc": "2027-01-01T01:00:00Z"
+}
