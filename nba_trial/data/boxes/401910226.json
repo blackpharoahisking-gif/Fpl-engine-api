@@ -1,0 +1,39 @@
+{
+  "away": "San Antonio Spurs",
+  "away_id": "24",
+  "away_score": 115,
+  "fetched_at_utc": "2026-12-31T21:28:02.384601Z",
+  "game_id": "401910226",
+  "home": "Charlotte Hornets",
+  "home_id": "30",
+  "home_score": 93,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "ea66b010fe1d46e69da6fba6abdb7045e13fe740948255e5922dc5cfe1dd909f",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910226",
+  "team_stats": {
+    "24": {
+      "drb": 34,
+      "fga": 81,
+      "fgm": 40,
+      "fta": 25,
+      "ftm": 21,
+      "orb": 9,
+      "tov": 9,
+      "tpa": 38,
+      "tpm": 14
+    },
+    "30": {
+      "drb": 28,
+      "fga": 78,
+      "fgm": 33,
+      "fta": 18,
+      "ftm": 15,
+      "orb": 8,
+      "tov": 12,
+      "tpa": 34,
+      "tpm": 12
+    }
+  },
+  "tipoff_utc": "2026-12-31T18:00:00Z",
+  "verified": true
+}
