@@ -1,0 +1,49 @@
+{
+  "away": "Denver Nuggets",
+  "decided_at_utc": "2026-12-31T06:58:08.368467Z",
+  "forecast_evidence": {
+    "commit": "d6335806567c8e9c8a66c7dfe70d8a94ee7aaa1a",
+    "committed_at_utc": "2026-12-31T06:58:06Z"
+  },
+  "forecast_sha256": "82a470c40701d15c3bc1ba7eb8d756e8f484c6ea6c4f82e7ccea53f5a416d287",
+  "game_id": "401910230",
+  "handicap": 2.5,
+  "home": "Minnesota Timberwolves",
+  "home_margin_disagreement": 5.398262266310036,
+  "market_home_margin": -2.5,
+  "market_home_no_vig_probability": 0.44855888528345106,
+  "model_home_margin": 2.8982622663100366,
+  "model_home_probability": 0.6417221115273528,
+  "negative_shadow": false,
+  "observed_at_utc": "2026-12-31T06:58:06Z",
+  "price_american": -112,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": -135,
+    "away_spread": -2.5,
+    "away_spread_american": -108,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": 114,
+    "home_spread": 2.5,
+    "home_spread_american": -112,
+    "market_updated_at_utc": null,
+    "over_american": -105,
+    "retrieved_at_utc": "2026-12-31T06:58:06Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 231.5,
+    "under_american": -115
+  },
+  "reason": "positive handicap",
+  "side": "home",
+  "snapshot_evidence": {
+    "commit": "d6335806567c8e9c8a66c7dfe70d8a94ee7aaa1a",
+    "committed_at_utc": "2026-12-31T06:58:06Z"
+  },
+  "snapshot_file": "20261231T065806185747Z.json",
+  "snapshot_sha256": "2e790845b055a1a0fb3265c7b2455b28cb40e206031e31320b273b4a17b31112",
+  "tipoff_utc": "2026-12-31T21:00:00Z"
+}

@@ -1,0 +1,49 @@
+{
+  "away": "Milwaukee Bucks",
+  "decided_at_utc": "2026-12-31T06:58:08.322777Z",
+  "forecast_evidence": {
+    "commit": "d6335806567c8e9c8a66c7dfe70d8a94ee7aaa1a",
+    "committed_at_utc": "2026-12-31T06:58:06Z"
+  },
+  "forecast_sha256": "a6db9a131210acac7330751b5a3d5cef9b4e804248241eca6ccb6737e4837bd9",
+  "game_id": "401910227",
+  "handicap": 10.5,
+  "home": "Atlanta Hawks",
+  "home_margin_disagreement": -4.406906844151567,
+  "market_home_margin": 10.5,
+  "market_home_no_vig_probability": 0.7770797014658183,
+  "model_home_margin": 6.093093155848433,
+  "model_home_probability": 0.7730007768822389,
+  "negative_shadow": false,
+  "observed_at_utc": "2026-12-31T06:58:06Z",
+  "price_american": -112,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": 331,
+    "away_spread": 10.5,
+    "away_spread_american": -112,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": -423,
+    "home_spread": -10.5,
+    "home_spread_american": -108,
+    "market_updated_at_utc": null,
+    "over_american": -105,
+    "retrieved_at_utc": "2026-12-31T06:58:06Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 229.5,
+    "under_american": -115
+  },
+  "reason": "positive handicap",
+  "side": "away",
+  "snapshot_evidence": {
+    "commit": "d6335806567c8e9c8a66c7dfe70d8a94ee7aaa1a",
+    "committed_at_utc": "2026-12-31T06:58:06Z"
+  },
+  "snapshot_file": "20261231T065806185747Z.json",
+  "snapshot_sha256": "2e790845b055a1a0fb3265c7b2455b28cb40e206031e31320b273b4a17b31112",
+  "tipoff_utc": "2026-12-31T20:00:00Z"
+}
