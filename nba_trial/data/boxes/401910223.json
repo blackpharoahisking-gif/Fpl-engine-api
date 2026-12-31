@@ -1,0 +1,39 @@
+{
+  "away": "Philadelphia 76ers",
+  "away_id": "20",
+  "away_score": 117,
+  "fetched_at_utc": "2026-12-31T06:58:03.442096Z",
+  "game_id": "401910223",
+  "home": "Phoenix Suns",
+  "home_id": "21",
+  "home_score": 123,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "7067b040f9d46aaff76c2c38b65cdf75a2426fdbbc483904c573a35d7433b9bb",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910223",
+  "team_stats": {
+    "20": {
+      "drb": 30,
+      "fga": 83,
+      "fgm": 43,
+      "fta": 24,
+      "ftm": 19,
+      "orb": 7,
+      "tov": 11,
+      "tpa": 36,
+      "tpm": 12
+    },
+    "21": {
+      "drb": 30,
+      "fga": 82,
+      "fgm": 40,
+      "fta": 25,
+      "ftm": 22,
+      "orb": 11,
+      "tov": 14,
+      "tpa": 40,
+      "tpm": 21
+    }
+  },
+  "tipoff_utc": "2026-12-31T02:00:00Z",
+  "verified": true
+}

@@ -1,0 +1,39 @@
+{
+  "away": "Washington Wizards",
+  "away_id": "27",
+  "away_score": 100,
+  "fetched_at_utc": "2026-12-31T06:58:03.332601Z",
+  "game_id": "401910221",
+  "home": "Toronto Raptors",
+  "home_id": "28",
+  "home_score": 113,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "8ca770845e6072916a60850817a706c0ba3364a63b9e866b9c4069f4d694b4f7",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910221",
+  "team_stats": {
+    "27": {
+      "drb": 24,
+      "fga": 72,
+      "fgm": 33,
+      "fta": 31,
+      "ftm": 24,
+      "orb": 5,
+      "tov": 13,
+      "tpa": 31,
+      "tpm": 10
+    },
+    "28": {
+      "drb": 33,
+      "fga": 83,
+      "fgm": 42,
+      "fta": 29,
+      "ftm": 21,
+      "orb": 11,
+      "tov": 11,
+      "tpa": 28,
+      "tpm": 8
+    }
+  },
+  "tipoff_utc": "2026-12-31T00:30:00Z",
+  "verified": true
+}
