@@ -1,6 +1,6 @@
 {
   "count_boxes": 491,
-  "count_forecasts": 123,
+  "count_forecasts": 124,
   "games": [
     {
       "away": "San Antonio Spurs",
@@ -2062,6 +2062,18 @@
         "v3_shot": 0.28783119828882375
       },
       "tipoff_utc": "2026-12-31T03:00:00Z"
+    },
+    {
+      "away": "San Antonio Spurs",
+      "captured_at_utc": "2026-12-31T00:05:17.603629Z",
+      "game_id": "401910226",
+      "home": "Charlotte Hornets",
+      "probability_home": {
+        "v2": 0.24171108101265318,
+        "v3_recency": 0.2863929786130397,
+        "v3_shot": 0.2117109568365101
+      },
+      "tipoff_utc": "2026-12-31T18:00:00Z"
     }
   ],
   "metrics": {
@@ -2436,8 +2448,8 @@
     "target": 300
   },
   "missing_boxes": [],
-  "published_at_utc": "2026-12-30T18:36:41.737917+00:00",
-  "run_at_utc": "2026-12-30T18:36:38.610168Z",
+  "published_at_utc": "2026-12-31T00:05:19.167616+00:00",
+  "run_at_utc": "2026-12-31T00:05:14.919086Z",
   "status": "ok",
   "warnings": []
 }
