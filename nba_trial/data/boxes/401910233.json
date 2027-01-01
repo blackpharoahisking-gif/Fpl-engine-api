@@ -1,0 +1,39 @@
+{
+  "away": "Miami Heat",
+  "away_id": "14",
+  "away_score": 109,
+  "fetched_at_utc": "2027-01-01T09:57:35.637614Z",
+  "game_id": "401910233",
+  "home": "Oklahoma City Thunder",
+  "home_id": "25",
+  "home_score": 114,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "d868e7a66ea322eba566f84f971cfdfe70f8048aab887f0e0b4c0e81c885b4e6",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910233",
+  "team_stats": {
+    "14": {
+      "drb": 33,
+      "fga": 75,
+      "fgm": 37,
+      "fta": 30,
+      "ftm": 20,
+      "orb": 7,
+      "tov": 15,
+      "tpa": 33,
+      "tpm": 15
+    },
+    "25": {
+      "drb": 30,
+      "fga": 84,
+      "fgm": 37,
+      "fta": 28,
+      "ftm": 22,
+      "orb": 7,
+      "tov": 7,
+      "tpa": 39,
+      "tpm": 18
+    }
+  },
+  "tipoff_utc": "2027-01-01T01:00:00Z",
+  "verified": true
+}
