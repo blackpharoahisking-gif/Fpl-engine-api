@@ -6242,11 +6242,11 @@
   "401910235": {
     "away": "San Antonio Spurs",
     "away_id": "24",
-    "away_score": 0,
+    "away_score": 103,
     "game_id": "401910235",
     "home": "Washington Wizards",
     "home_id": "27",
-    "home_score": 0,
+    "home_score": 76,
     "is_final": false,
     "schedule_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/scoreboard?dates=20270101",
     "season_type": 2,
