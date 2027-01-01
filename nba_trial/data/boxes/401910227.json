@@ -1,0 +1,39 @@
+{
+  "away": "Milwaukee Bucks",
+  "away_id": "15",
+  "away_score": 111,
+  "fetched_at_utc": "2027-01-01T02:11:15.423795Z",
+  "game_id": "401910227",
+  "home": "Atlanta Hawks",
+  "home_id": "1",
+  "home_score": 128,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "14125a0c85c3e55750618a9e17f30e95aa8882c933c053cd527da0a4a75e1ee5",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910227",
+  "team_stats": {
+    "1": {
+      "drb": 35,
+      "fga": 100,
+      "fgm": 50,
+      "fta": 13,
+      "ftm": 10,
+      "orb": 14,
+      "tov": 8,
+      "tpa": 39,
+      "tpm": 18
+    },
+    "15": {
+      "drb": 32,
+      "fga": 91,
+      "fgm": 41,
+      "fta": 15,
+      "ftm": 12,
+      "orb": 9,
+      "tov": 13,
+      "tpa": 41,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2026-12-31T20:00:00Z",
+  "verified": true
+}

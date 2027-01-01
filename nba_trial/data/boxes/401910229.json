@@ -1,0 +1,39 @@
+{
+  "away": "Orlando Magic",
+  "away_id": "19",
+  "away_score": 135,
+  "fetched_at_utc": "2027-01-01T02:11:15.880868Z",
+  "game_id": "401910229",
+  "home": "Indiana Pacers",
+  "home_id": "11",
+  "home_score": 110,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "5157d5c7b4d686af085237f7d7707f03f1dc0a006892e463885d3936ec29385a",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910229",
+  "team_stats": {
+    "11": {
+      "drb": 27,
+      "fga": 85,
+      "fgm": 43,
+      "fta": 23,
+      "ftm": 17,
+      "orb": 8,
+      "tov": 15,
+      "tpa": 25,
+      "tpm": 7
+    },
+    "19": {
+      "drb": 33,
+      "fga": 88,
+      "fgm": 50,
+      "fta": 22,
+      "ftm": 15,
+      "orb": 8,
+      "tov": 11,
+      "tpa": 42,
+      "tpm": 20
+    }
+  },
+  "tipoff_utc": "2026-12-31T20:00:00Z",
+  "verified": true
+}

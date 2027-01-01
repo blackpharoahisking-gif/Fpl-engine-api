@@ -1,0 +1,10 @@
+{
+  "away_score": 111,
+  "box_sha256": "1e66ce38c31a380e3d62ec33740d6b686154712ee1b8618fb48c48b3a249fa63",
+  "forecast_sha256": "a6db9a131210acac7330751b5a3d5cef9b4e804248241eca6ccb6737e4837bd9",
+  "game_id": "401910227",
+  "home_score": 128,
+  "home_win": 1,
+  "source": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910227",
+  "verified_at_utc": "2027-01-01T02:11:17.170355Z"
+}

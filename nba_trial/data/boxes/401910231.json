@@ -1,0 +1,39 @@
+{
+  "away": "Brooklyn Nets",
+  "away_id": "17",
+  "away_score": 129,
+  "fetched_at_utc": "2027-01-01T02:11:16.559551Z",
+  "game_id": "401910231",
+  "home": "Sacramento Kings",
+  "home_id": "23",
+  "home_score": 105,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "a022bac4618637b4b03e7c739f9ffdced9b5ead8fa457bb977b0ae17bbc5348d",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910231",
+  "team_stats": {
+    "17": {
+      "drb": 26,
+      "fga": 94,
+      "fgm": 46,
+      "fta": 20,
+      "ftm": 15,
+      "orb": 8,
+      "tov": 7,
+      "tpa": 52,
+      "tpm": 22
+    },
+    "23": {
+      "drb": 32,
+      "fga": 89,
+      "fgm": 41,
+      "fta": 18,
+      "ftm": 16,
+      "orb": 15,
+      "tov": 16,
+      "tpa": 27,
+      "tpm": 7
+    }
+  },
+  "tipoff_utc": "2026-12-31T23:00:00Z",
+  "verified": true
+}

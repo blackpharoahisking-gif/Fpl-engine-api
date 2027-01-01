@@ -1,0 +1,39 @@
+{
+  "away": "LA Clippers",
+  "away_id": "12",
+  "away_score": 123,
+  "fetched_at_utc": "2027-01-01T02:11:15.656213Z",
+  "game_id": "401910228",
+  "home": "Cleveland Cavaliers",
+  "home_id": "5",
+  "home_score": 135,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "698e0b94b17a5d8e0e72b3be48f39849f11221445475baf79b6d7eebc8ada6e2",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910228",
+  "team_stats": {
+    "12": {
+      "drb": 27,
+      "fga": 87,
+      "fgm": 43,
+      "fta": 27,
+      "ftm": 23,
+      "orb": 9,
+      "tov": 13,
+      "tpa": 36,
+      "tpm": 14
+    },
+    "5": {
+      "drb": 33,
+      "fga": 89,
+      "fgm": 51,
+      "fta": 24,
+      "ftm": 20,
+      "orb": 9,
+      "tov": 10,
+      "tpa": 33,
+      "tpm": 13
+    }
+  },
+  "tipoff_utc": "2026-12-31T20:00:00Z",
+  "verified": true
+}
