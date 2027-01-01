@@ -1,0 +1,49 @@
+{
+  "away": "Orlando Magic",
+  "decided_at_utc": "2027-01-01T18:06:28.593308Z",
+  "forecast_evidence": {
+    "commit": "66e41d16834e53dcf3b29a69400bd16c847d0f98",
+    "committed_at_utc": "2027-01-01T09:57:37Z"
+  },
+  "forecast_sha256": "ed002bd109cf5f476f996b72e53416090753977e92b5c97c0f9e6999ed267911",
+  "game_id": "401910236",
+  "handicap": 6.5,
+  "home": "Detroit Pistons",
+  "home_margin_disagreement": -7.675287438766311,
+  "market_home_margin": 6.5,
+  "market_home_no_vig_probability": 0.6923946944511088,
+  "model_home_margin": -1.175287438766311,
+  "model_home_probability": 0.44118536514941437,
+  "negative_shadow": false,
+  "observed_at_utc": "2027-01-01T18:06:26Z",
+  "price_american": -108,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": 212,
+    "away_spread": 6.5,
+    "away_spread_american": -108,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": -259,
+    "home_spread": -6.5,
+    "home_spread_american": -112,
+    "market_updated_at_utc": null,
+    "over_american": -112,
+    "retrieved_at_utc": "2027-01-01T18:06:26Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 211.5,
+    "under_american": -108
+  },
+  "reason": "positive handicap",
+  "side": "away",
+  "snapshot_evidence": {
+    "commit": "b71f6be83e7222c33f80db89fc41990290f0828a",
+    "committed_at_utc": "2027-01-01T18:06:26Z"
+  },
+  "snapshot_file": "20270101T180626277923Z.json",
+  "snapshot_sha256": "aed2a06981c17e56f1e34009e8560499390e91aa9866119319767c2a6467fc1b",
+  "tipoff_utc": "2027-01-02T00:30:00Z"
+}
