@@ -1,11 +1,11 @@
 {
   "metrics": {
     "complete": false,
-    "eligible_completed_games": 132,
+    "eligible_completed_games": 138,
     "models": {
       "v2": {
-        "accuracy": 0.6666666666666666,
-        "brier": 0.21823462610832942,
+        "accuracy": 0.6739130434782609,
+        "brier": 0.21553029517089345,
         "calibration_bins": [
           {
             "actual_home_win_rate": null,
@@ -20,10 +20,10 @@
             "n": 1
           },
           {
-            "actual_home_win_rate": 0.2,
+            "actual_home_win_rate": 0.16666666666666666,
             "bin": "20-30%",
-            "forecast_avg": 0.25506786901500744,
-            "n": 15
+            "forecast_avg": 0.25283937856484956,
+            "n": 18
           },
           {
             "actual_home_win_rate": 0.32,
@@ -38,16 +38,16 @@
             "n": 21
           },
           {
-            "actual_home_win_rate": 0.8823529411764706,
+            "actual_home_win_rate": 0.8888888888888888,
             "bin": "50-60%",
-            "forecast_avg": 0.5469439241019987,
-            "n": 17
+            "forecast_avg": 0.5455379355204879,
+            "n": 18
           },
           {
-            "actual_home_win_rate": 0.48484848484848486,
+            "actual_home_win_rate": 0.4857142857142857,
             "bin": "60-70%",
-            "forecast_avg": 0.6553271657833377,
-            "n": 33
+            "forecast_avg": 0.6557565412025387,
+            "n": 35
           },
           {
             "actual_home_win_rate": 0.8,
@@ -68,13 +68,13 @@
             "n": 0
           }
         ],
-        "correct": 88,
-        "log_loss": 0.6245850161843226,
-        "n": 132
+        "correct": 93,
+        "log_loss": 0.6186526104956869,
+        "n": 138
       },
       "v3_recency": {
         "accuracy": 0.6666666666666666,
-        "brier": 0.21495186888255688,
+        "brier": 0.21222948798616298,
         "calibration_bins": [
           {
             "actual_home_win_rate": null,
@@ -85,14 +85,14 @@
           {
             "actual_home_win_rate": 0,
             "bin": "10-20%",
-            "forecast_avg": 0.16551779513739945,
-            "n": 2
+            "forecast_avg": 0.1806902193872363,
+            "n": 4
           },
           {
-            "actual_home_win_rate": 0.23076923076923078,
+            "actual_home_win_rate": 0.21428571428571427,
             "bin": "20-30%",
-            "forecast_avg": 0.25194882097735655,
-            "n": 13
+            "forecast_avg": 0.25261638959094707,
+            "n": 14
           },
           {
             "actual_home_win_rate": 0.3333333333333333,
@@ -101,22 +101,22 @@
             "n": 27
           },
           {
-            "actual_home_win_rate": 0.5,
+            "actual_home_win_rate": 0.5238095238095238,
             "bin": "40-50%",
-            "forecast_avg": 0.4563600483478606,
-            "n": 20
+            "forecast_avg": 0.4556374443860298,
+            "n": 21
           },
           {
-            "actual_home_win_rate": 0.8333333333333334,
+            "actual_home_win_rate": 0.7894736842105263,
             "bin": "50-60%",
-            "forecast_avg": 0.556364117433699,
-            "n": 18
+            "forecast_avg": 0.558383352164693,
+            "n": 19
           },
           {
-            "actual_home_win_rate": 0.5357142857142857,
+            "actual_home_win_rate": 0.5517241379310345,
             "bin": "60-70%",
-            "forecast_avg": 0.6485929206161928,
-            "n": 28
+            "forecast_avg": 0.649641482874458,
+            "n": 29
           },
           {
             "actual_home_win_rate": 0.6470588235294118,
@@ -137,13 +137,13 @@
             "n": 0
           }
         ],
-        "correct": 88,
-        "log_loss": 0.6164892359971794,
-        "n": 132
+        "correct": 92,
+        "log_loss": 0.6103190852499564,
+        "n": 138
       },
       "v3_shot": {
-        "accuracy": 0.6515151515151515,
-        "brier": 0.2163468920340418,
+        "accuracy": 0.6594202898550725,
+        "brier": 0.2130686918258897,
         "calibration_bins": [
           {
             "actual_home_win_rate": null,
@@ -154,14 +154,14 @@
           {
             "actual_home_win_rate": 0,
             "bin": "10-20%",
-            "forecast_avg": 0.1380386371926314,
-            "n": 1
+            "forecast_avg": 0.16375049061052827,
+            "n": 2
           },
           {
-            "actual_home_win_rate": 0.25,
+            "actual_home_win_rate": 0.22727272727272727,
             "bin": "20-30%",
-            "forecast_avg": 0.2543630834843146,
-            "n": 20
+            "forecast_avg": 0.253113715367825,
+            "n": 22
           },
           {
             "actual_home_win_rate": 0.34615384615384615,
@@ -176,16 +176,16 @@
             "n": 15
           },
           {
-            "actual_home_win_rate": 0.7857142857142857,
+            "actual_home_win_rate": 0.8,
             "bin": "50-60%",
-            "forecast_avg": 0.5461741864533999,
-            "n": 14
+            "forecast_avg": 0.547973904934292,
+            "n": 15
           },
           {
-            "actual_home_win_rate": 0.5277777777777778,
+            "actual_home_win_rate": 0.5263157894736842,
             "bin": "60-70%",
-            "forecast_avg": 0.6510704362094227,
-            "n": 36
+            "forecast_avg": 0.6517038623832816,
+            "n": 38
           },
           {
             "actual_home_win_rate": 0.8333333333333334,
@@ -206,47 +206,47 @@
             "n": 0
           }
         ],
-        "correct": 86,
-        "log_loss": 0.6195230166191414,
-        "n": 132
+        "correct": 91,
+        "log_loss": 0.6122945840956275,
+        "n": 138
       }
     },
     "paired": {
       "v3_recency": {
         "accuracy_delta_ci95": [
-          -0.045454545454545456,
-          0.045454545454545456
+          -0.050724637681159424,
+          0.036231884057971016
         ],
-        "accuracy_minus_v2": 0,
+        "accuracy_minus_v2": -0.007246376811594203,
         "brier_delta_ci95": [
-          -0.008306494599755548,
-          0.0019987073127215355
+          -0.008498620294152449,
+          0.0017470565314080242
         ],
-        "brier_minus_v2": -0.003282757225772548,
-        "different_winner_picks": 8,
+        "brier_minus_v2": -0.0033008071847304855,
+        "different_winner_picks": 9,
         "log_loss_delta_ci95": [
-          -0.01915313787834072,
-          0.0034668429618192813
+          -0.0201455781081253,
+          0.002666402657802755
         ],
-        "log_loss_minus_v2": -0.008095780187143235
+        "log_loss_minus_v2": -0.008333525245730503
       },
       "v3_shot": {
         "accuracy_delta_ci95": [
-          -0.03787878787878788,
+          -0.036231884057971016,
           0.0
         ],
-        "accuracy_minus_v2": -0.015151515151515152,
+        "accuracy_minus_v2": -0.014492753623188406,
         "brier_delta_ci95": [
-          -0.005303892926656739,
-          0.0017255527777941702
+          -0.005899302388714636,
+          0.0011411777263420208
         ],
-        "brier_minus_v2": -0.0018877340742876254,
+        "brier_minus_v2": -0.002461603345003768,
         "different_winner_picks": 2,
         "log_loss_delta_ci95": [
-          -0.013073107363847732,
-          0.0032824895004716905
+          -0.014345032022207339,
+          0.0018908105736111498
         ],
-        "log_loss_minus_v2": -0.00506199956518118
+        "log_loss_minus_v2": -0.006358026400059384
       }
     },
     "sample_game_ids": [
@@ -381,15 +381,21 @@
       "401910231",
       "401910232",
       "401910233",
-      "401910234"
+      "401910234",
+      "401910235",
+      "401910236",
+      "401910237",
+      "401910238",
+      "401910239",
+      "401910240"
     ],
     "target": 300
   },
   "missing_boxes": [],
-  "new_boxes": 0,
-  "new_forecasts": 0,
-  "new_outcomes": 0,
-  "run_at_utc": "2027-01-01T23:55:03.933246Z",
+  "new_boxes": 6,
+  "new_forecasts": 2,
+  "new_outcomes": 6,
+  "run_at_utc": "2027-01-02T05:53:18.864223Z",
   "status": "ok",
   "warnings": []
 }

@@ -1,0 +1,74 @@
+{
+  "evidence_class": "source_observed_pretip_only",
+  "failed_games": [],
+  "games": [
+    {
+      "away": "Cleveland Cavaliers",
+      "bookmakers": [
+        {
+          "away_american": -147,
+          "away_spread": -2.5,
+          "away_spread_american": -115,
+          "bookmaker": "Draft Kings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": 124,
+          "home_spread": 2.5,
+          "home_spread_american": -105,
+          "market_updated_at_utc": null,
+          "over_american": -107,
+          "retrieved_at_utc": "2027-01-02T05:53:23Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 217.5,
+          "under_american": -113
+        }
+      ],
+      "game_id": "401910241",
+      "home": "Charlotte Hornets",
+      "response_sha256": "9c9a4d3c0539f18dd177b7d28e7d6c9a4601df8cecc2380d003252939b1782d0",
+      "retrieved_at_utc": "2027-01-02T05:53:23Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910241/competitions/401910241/odds",
+      "tipoff_utc": "2027-01-02T18:00:00Z"
+    },
+    {
+      "away": "New York Knicks",
+      "bookmakers": [
+        {
+          "away_american": 160,
+          "away_spread": 4.5,
+          "away_spread_american": -108,
+          "bookmaker": "Draft Kings",
+          "bookmaker_key": "espn:100",
+          "evidence_class": "source_observed_pretip_only",
+          "home_american": -191,
+          "home_spread": -4.5,
+          "home_spread_american": -112,
+          "market_updated_at_utc": null,
+          "over_american": -113,
+          "retrieved_at_utc": "2027-01-02T05:53:23Z",
+          "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+          "total": 225.5,
+          "under_american": -107
+        }
+      ],
+      "game_id": "401910242",
+      "home": "Denver Nuggets",
+      "response_sha256": "3d9587a1ef6360e279552c8c234bc80e30760b18c9ad7559de3e60960d02f175",
+      "retrieved_at_utc": "2027-01-02T05:53:23Z",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/basketball/leagues/nba/events/401910242/competitions/401910242/odds",
+      "tipoff_utc": "2027-01-02T22:00:00Z"
+    }
+  ],
+  "markets": [
+    "h2h",
+    "spreads",
+    "totals"
+  ],
+  "queried_at_utc": "2027-01-02T05:53:23Z",
+  "requested_games": 2,
+  "retrieved_at_utc": "2027-01-02T05:53:23Z",
+  "source": "ESPN public game odds",
+  "source_url": "https://www.espn.com/nba/scoreboard",
+  "status": "ok",
+  "timestamp_definition": "source retrieval only, not originating bookmaker update"
+}

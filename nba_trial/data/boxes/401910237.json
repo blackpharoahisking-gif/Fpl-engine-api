@@ -1,0 +1,39 @@
+{
+  "away": "LA Clippers",
+  "away_id": "12",
+  "away_score": 95,
+  "fetched_at_utc": "2027-01-02T05:53:20.665596Z",
+  "game_id": "401910237",
+  "home": "Toronto Raptors",
+  "home_id": "28",
+  "home_score": 130,
+  "source": "ESPN scoreboard + summary",
+  "source_sha256": "ece26f41dee95b1bb7b4ea4c6d29c7d9cfcaec0be7b3c665c20f30bd04ee94de",
+  "source_url": "https://site.api.espn.com/apis/site/v2/sports/basketball/nba/summary?event=401910237",
+  "team_stats": {
+    "12": {
+      "drb": 33,
+      "fga": 81,
+      "fgm": 33,
+      "fta": 23,
+      "ftm": 18,
+      "orb": 9,
+      "tov": 20,
+      "tpa": 34,
+      "tpm": 11
+    },
+    "28": {
+      "drb": 37,
+      "fga": 93,
+      "fgm": 45,
+      "fta": 27,
+      "ftm": 23,
+      "orb": 11,
+      "tov": 8,
+      "tpa": 44,
+      "tpm": 17
+    }
+  },
+  "tipoff_utc": "2027-01-02T00:30:00Z",
+  "verified": true
+}
