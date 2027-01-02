@@ -1,0 +1,49 @@
+{
+  "away": "Utah Jazz",
+  "decided_at_utc": "2027-01-02T13:29:15.569692Z",
+  "forecast_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "forecast_sha256": "84a3f4fc49a151879f03d051c1eb9a3ce8878d93b93a48927da464365bdd3d09",
+  "game_id": "401910247",
+  "handicap": 11.5,
+  "home": "Oklahoma City Thunder",
+  "home_margin_disagreement": -6.962890197469788,
+  "market_home_margin": 11.5,
+  "market_home_no_vig_probability": 0.8264474762570505,
+  "model_home_margin": 4.537109802530212,
+  "model_home_probability": 0.7134955298711503,
+  "negative_shadow": false,
+  "observed_at_utc": "2027-01-02T13:29:12Z",
+  "price_american": -106,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": 453,
+    "away_spread": 11.5,
+    "away_spread_american": -106,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": -620,
+    "home_spread": -11.5,
+    "home_spread_american": -115,
+    "market_updated_at_utc": null,
+    "over_american": -114,
+    "retrieved_at_utc": "2027-01-02T13:29:12Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 229.5,
+    "under_american": -106
+  },
+  "reason": "positive handicap",
+  "side": "away",
+  "snapshot_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "snapshot_file": "20270102T132912852965Z.json",
+  "snapshot_sha256": "2b82bc01c0d74fce3009bf9149db7af6b61c6081090266ecf85a9f085a40cadd",
+  "tipoff_utc": "2027-01-03T01:00:00Z"
+}

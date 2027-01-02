@@ -1,0 +1,49 @@
+{
+  "away": "Brooklyn Nets",
+  "decided_at_utc": "2027-01-02T13:29:15.580406Z",
+  "forecast_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "forecast_sha256": "4c6a3e81d257400e021f7381ad60b83aa621302764657c02b423718bf3528e60",
+  "game_id": "401910248",
+  "handicap": 7.5,
+  "home": "Golden State Warriors",
+  "home_margin_disagreement": -6.724188296610324,
+  "market_home_margin": 7.5,
+  "market_home_no_vig_probability": 0.7331140905641286,
+  "model_home_margin": 0.7758117033896761,
+  "model_home_probability": 0.5389254026638544,
+  "negative_shadow": false,
+  "observed_at_utc": "2027-01-02T13:29:12Z",
+  "price_american": -104,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": 260,
+    "away_spread": 7.5,
+    "away_spread_american": -104,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": -322,
+    "home_spread": -7.5,
+    "home_spread_american": -116,
+    "market_updated_at_utc": null,
+    "over_american": -115,
+    "retrieved_at_utc": "2027-01-02T13:29:12Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 225.5,
+    "under_american": -105
+  },
+  "reason": "positive handicap",
+  "side": "away",
+  "snapshot_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "snapshot_file": "20270102T132912852965Z.json",
+  "snapshot_sha256": "2b82bc01c0d74fce3009bf9149db7af6b61c6081090266ecf85a9f085a40cadd",
+  "tipoff_utc": "2027-01-03T01:30:00Z"
+}

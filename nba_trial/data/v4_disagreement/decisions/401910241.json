@@ -1,0 +1,49 @@
+{
+  "away": "Cleveland Cavaliers",
+  "decided_at_utc": "2027-01-02T13:29:15.497695Z",
+  "forecast_evidence": {
+    "commit": "3aca2e3192975199e0d742ee2bc849b1f858b958",
+    "committed_at_utc": "2027-01-02T05:53:23Z"
+  },
+  "forecast_sha256": "e99ab32cab68a28215f09e7b0e834f0f8bc7134ecda5196f4ad8f0ea064ccf92",
+  "game_id": "401910241",
+  "handicap": 2.5,
+  "home": "Charlotte Hornets",
+  "home_margin_disagreement": 1.3284620267081053,
+  "market_home_margin": -2.5,
+  "market_home_no_vig_probability": 0.43650793650793646,
+  "model_home_margin": -1.1715379732918947,
+  "model_home_probability": 0.4413712713786957,
+  "negative_shadow": false,
+  "observed_at_utc": "2027-01-02T13:29:12Z",
+  "price_american": -107,
+  "primary": false,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": -142,
+    "away_spread": -2.5,
+    "away_spread_american": -113,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": 120,
+    "home_spread": 2.5,
+    "home_spread_american": -107,
+    "market_updated_at_utc": null,
+    "over_american": -107,
+    "retrieved_at_utc": "2027-01-02T13:29:12Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 217.5,
+    "under_american": -113
+  },
+  "reason": "below disagreement threshold",
+  "side": "home",
+  "snapshot_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "snapshot_file": "20270102T132912852965Z.json",
+  "snapshot_sha256": "2b82bc01c0d74fce3009bf9149db7af6b61c6081090266ecf85a9f085a40cadd",
+  "tipoff_utc": "2027-01-02T18:00:00Z"
+}

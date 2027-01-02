@@ -1,0 +1,49 @@
+{
+  "away": "Minnesota Timberwolves",
+  "decided_at_utc": "2027-01-02T13:29:15.527352Z",
+  "forecast_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "forecast_sha256": "4df806416ac5c3ebf33149653f0e13c217b5a625c427f4206f9702456c6251b5",
+  "game_id": "401910243",
+  "handicap": 2.5,
+  "home": "Indiana Pacers",
+  "home_margin_disagreement": 0.35608035081651357,
+  "market_home_margin": -2.5,
+  "market_home_no_vig_probability": 0.43650793650793646,
+  "model_home_margin": -2.1439196491834864,
+  "model_home_probability": 0.39385256416933123,
+  "negative_shadow": false,
+  "observed_at_utc": "2027-01-02T13:29:12Z",
+  "price_american": -105,
+  "primary": false,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": -142,
+    "away_spread": -2.5,
+    "away_spread_american": -115,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": 120,
+    "home_spread": 2.5,
+    "home_spread_american": -105,
+    "market_updated_at_utc": null,
+    "over_american": -109,
+    "retrieved_at_utc": "2027-01-02T13:29:12Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 227.5,
+    "under_american": -110
+  },
+  "reason": "below disagreement threshold",
+  "side": "home",
+  "snapshot_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "snapshot_file": "20270102T132912852965Z.json",
+  "snapshot_sha256": "2b82bc01c0d74fce3009bf9149db7af6b61c6081090266ecf85a9f085a40cadd",
+  "tipoff_utc": "2027-01-03T00:00:00Z"
+}

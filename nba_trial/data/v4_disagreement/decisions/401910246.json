@@ -1,0 +1,49 @@
+{
+  "away": "Los Angeles Lakers",
+  "decided_at_utc": "2027-01-02T13:29:15.557688Z",
+  "forecast_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "forecast_sha256": "b20a2154d3df6f432da07a22c06a07a8547bb9f702fc334eae51b4e4c0973dea",
+  "game_id": "401910246",
+  "handicap": 7.5,
+  "home": "Chicago Bulls",
+  "home_margin_disagreement": 5.049279400686155,
+  "market_home_margin": -7.5,
+  "market_home_no_vig_probability": 0.29021087646715615,
+  "model_home_margin": -2.4507205993138457,
+  "model_home_probability": 0.37922360894143414,
+  "negative_shadow": false,
+  "observed_at_utc": "2027-01-02T13:29:12Z",
+  "price_american": -115,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": -283,
+    "away_spread": -7.5,
+    "away_spread_american": -105,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": 231,
+    "home_spread": 7.5,
+    "home_spread_american": -115,
+    "market_updated_at_utc": null,
+    "over_american": -107,
+    "retrieved_at_utc": "2027-01-02T13:29:12Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 232.5,
+    "under_american": -113
+  },
+  "reason": "positive handicap",
+  "side": "home",
+  "snapshot_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "snapshot_file": "20270102T132912852965Z.json",
+  "snapshot_sha256": "2b82bc01c0d74fce3009bf9149db7af6b61c6081090266ecf85a9f085a40cadd",
+  "tipoff_utc": "2027-01-03T01:00:00Z"
+}

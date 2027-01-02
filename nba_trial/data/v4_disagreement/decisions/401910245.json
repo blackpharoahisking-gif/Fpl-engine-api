@@ -1,0 +1,49 @@
+{
+  "away": "Dallas Mavericks",
+  "decided_at_utc": "2027-01-02T13:29:15.547622Z",
+  "forecast_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "forecast_sha256": "0fe36ac692272f0c9b94ec7bfcc91d6703b5da88cc5f00bcb127dc5e11fb027f",
+  "game_id": "401910245",
+  "handicap": 6.5,
+  "home": "Atlanta Hawks",
+  "home_margin_disagreement": -8.124077121318201,
+  "market_home_margin": 6.5,
+  "market_home_no_vig_probability": 0.6754997496437238,
+  "model_home_margin": -1.6240771213182017,
+  "model_home_probability": 0.419066853744662,
+  "negative_shadow": false,
+  "observed_at_utc": "2027-01-02T13:29:12Z",
+  "price_american": -105,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": 196,
+    "away_spread": 6.5,
+    "away_spread_american": -105,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": -237,
+    "home_spread": -6.5,
+    "home_spread_american": -115,
+    "market_updated_at_utc": null,
+    "over_american": -110,
+    "retrieved_at_utc": "2027-01-02T13:29:12Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 224.5,
+    "under_american": -110
+  },
+  "reason": "positive handicap",
+  "side": "away",
+  "snapshot_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "snapshot_file": "20270102T132912852965Z.json",
+  "snapshot_sha256": "2b82bc01c0d74fce3009bf9149db7af6b61c6081090266ecf85a9f085a40cadd",
+  "tipoff_utc": "2027-01-03T00:30:00Z"
+}

@@ -1,0 +1,49 @@
+{
+  "away": "Miami Heat",
+  "decided_at_utc": "2027-01-02T13:29:15.537503Z",
+  "forecast_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "forecast_sha256": "224e2d86b68fd83e75d1c06d1cf493ff3e00a589b70515410375f0ef51a2060e",
+  "game_id": "401910244",
+  "handicap": 7.5,
+  "home": "New Orleans Pelicans",
+  "home_margin_disagreement": 4.416659206026825,
+  "market_home_margin": -7.5,
+  "market_home_no_vig_probability": 0.303778875684337,
+  "model_home_margin": -3.083340793973175,
+  "model_home_probability": 0.34976641335490544,
+  "negative_shadow": false,
+  "observed_at_utc": "2027-01-02T13:29:12Z",
+  "price_american": -118,
+  "primary": true,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": -264,
+    "away_spread": -7.5,
+    "away_spread_american": -103,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": 216,
+    "home_spread": 7.5,
+    "home_spread_american": -118,
+    "market_updated_at_utc": null,
+    "over_american": -105,
+    "retrieved_at_utc": "2027-01-02T13:29:12Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 231.5,
+    "under_american": -115
+  },
+  "reason": "positive handicap",
+  "side": "home",
+  "snapshot_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "snapshot_file": "20270102T132912852965Z.json",
+  "snapshot_sha256": "2b82bc01c0d74fce3009bf9149db7af6b61c6081090266ecf85a9f085a40cadd",
+  "tipoff_utc": "2027-01-03T00:00:00Z"
+}

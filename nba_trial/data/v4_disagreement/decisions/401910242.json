@@ -1,0 +1,49 @@
+{
+  "away": "New York Knicks",
+  "decided_at_utc": "2027-01-02T13:29:15.516763Z",
+  "forecast_evidence": {
+    "commit": "3aca2e3192975199e0d742ee2bc849b1f858b958",
+    "committed_at_utc": "2027-01-02T05:53:23Z"
+  },
+  "forecast_sha256": "b2b0d48bbbb92c3e28b96f49cf5f80ffbc6455c3709972053b2243fb374ca27d",
+  "game_id": "401910242",
+  "handicap": 4.5,
+  "home": "Denver Nuggets",
+  "home_margin_disagreement": -2.5572481797550495,
+  "market_home_margin": 4.5,
+  "market_home_no_vig_probability": 0.609708848498661,
+  "model_home_margin": 1.9427518202449503,
+  "model_home_probability": 0.5964491172910852,
+  "negative_shadow": false,
+  "observed_at_utc": "2027-01-02T13:29:12Z",
+  "price_american": -115,
+  "primary": false,
+  "protocol_id": "v4-disagreement-paper-v1",
+  "protocol_sha256": "c9bb32a6e7676bbb4c33b5c1df8b88b999b0ceb559638e41bc6c1f0753a726a1",
+  "quote": {
+    "away_american": 146,
+    "away_spread": 4.5,
+    "away_spread_american": -115,
+    "bookmaker": "DraftKings",
+    "bookmaker_key": "espn:100",
+    "evidence_class": "source_observed_pretip_only",
+    "home_american": -174,
+    "home_spread": -4.5,
+    "home_spread_american": -105,
+    "market_updated_at_utc": null,
+    "over_american": -105,
+    "retrieved_at_utc": "2027-01-02T13:29:12Z",
+    "timestamp_definition": "observed on ESPN, bookmaker update time unavailable",
+    "total": 226.5,
+    "under_american": -115
+  },
+  "reason": "below disagreement threshold",
+  "side": "away",
+  "snapshot_evidence": {
+    "commit": "9502da438e3aab28c26576c00ae5a076440c3b80",
+    "committed_at_utc": "2027-01-02T13:29:13Z"
+  },
+  "snapshot_file": "20270102T132912852965Z.json",
+  "snapshot_sha256": "2b82bc01c0d74fce3009bf9149db7af6b61c6081090266ecf85a9f085a40cadd",
+  "tipoff_utc": "2027-01-02T22:00:00Z"
+}
