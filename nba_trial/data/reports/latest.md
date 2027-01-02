@@ -1,8 +1,8 @@
-# NBA 300-Game Trial — 2027-01-02 01:53 AST
+# NBA 300-Game Trial — 2027-01-02 09:29 AST
 
 **Verified scored games: 138/300.**
 **Operational health:** ok
-**New this run:** 2 forecasts, 6 outcomes, 6 boxes.
+**New this run:** 8 forecasts, 0 outcomes, 0 boxes.
 **Unresolved historical game boxes:** 0.
 
 Model coefficients unchanged; injury penalty OFF. No retrospective forecasts.
